@@ -222,6 +222,7 @@ function nactiVydani(strany, telo, obsah) {
     const sv = strany.slice(0, 6).flatMap(s => [s.polozky.filter(p => p.rot).map(p => p.text).join('').replace(/\s+/g, '')]).join('\n').match(/(\d{1,3})[–-]([a-zá-ž]+\/[a-zá-ž]+)/i);
     if (sv) { v.cislo = +sv[1]; v.obdobi = sv[2].toLowerCase(); }
   }
+  m = vse.match(/číslo\s+vyšlo\s+(\d{1,2})\.\s*(\d{1,2})\.\s*(20\d\d)/i); if (m) v.vydano = `${+m[1]}. ${+m[2]}. ${m[3]}`;
   m = vse.match(/\b([IVX]+)\.\s*ročník/); if (m) v.rocnik = m[1];
   const ob = strany.find(s => s.jeObsah);
   if (obsah.tema) v.tema = obsah.tema;

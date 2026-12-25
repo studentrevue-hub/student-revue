@@ -39,6 +39,7 @@ const IK = {
   sipka: '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M4 12 12 4M5.500 4H12v6.500"/></svg>',
   zpet: '<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M10 2 4 8l6 6"/></svg>',
   vpred: '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="m6 2 6 6-6 6"/></svg>',
+  kalendar: '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M4 1h1.800v1.600h4.400V1H12v1.600h3V15H1V2.600h3zM2.800 6.600v6.600h10.400V6.600z"/></svg>',
   ig: '<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.200"/></g><circle cx="17.300" cy="6.700" r="1.300" fill="currentColor"/></svg>',
   fb: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.600 22v-8.300h2.900l.5-3.500h-3.400V8c0-1 .3-1.700 1.800-1.700H17V3.200C16.700 3.100 15.600 3 14.400 3c-2.700 0-4.500 1.600-4.500 4.600v2.600H7v3.500h2.900V22z"/></svg>',
 };
@@ -108,10 +109,10 @@ function aktualitaHtml(a, detail) {
 export const prvniObr = c => c.uvodka ? c.bloky.find(b => b.src === c.uvodka) || { src: c.uvodka } : c.bloky.find(b => b.t === 'obr');
 const RADKY = [['autor', 'Text', 'pero'], ['zdroj', 'Foto', 'foto'], ['spoluprace', 'Spolupráce', 'lide'], ['podklady', 'Zdroje', 'kniha']];
 // stejné ikony jako v časopise: pero text, foťák fotografie, skupina spolupráce
-function podpisy(k) {
-  const r = RADKY.filter(([x]) => k[x]); if (!r.length) return '';
+function podpisy(k, vyslo) {
+  const r = RADKY.filter(([x]) => k[x]); if (!r.length && !vyslo) return '';
   const spolu = k.autor && k.autor === k.zdroj;
-  return `<ul class="podpisy">${r.filter(([x]) => !(spolu && x === 'zdroj')).map(([x, t, i]) => `<li>${IK[i]}${spolu && x === 'autor' ? IK.foto : ''}<span class="co">${spolu && x === 'autor' ? 'Text a foto' : k.rubrika === 'KOMIKS' ? 'Autor' : t}</span><span>${esc(k[x])}</span></li>`).join('')}</ul>`;
+  return `<ul class="podpisy">${r.filter(([x]) => !(spolu && x === 'zdroj')).map(([x, t, i]) => `<li>${IK[i]}${spolu && x === 'autor' ? IK.foto : ''}<span class="co">${spolu && x === 'autor' ? 'Text a foto' : k.rubrika === 'KOMIKS' ? 'Autor' : t}</span><span>${esc(k[x])}</span></li>`).join('')}${vyslo ? `<li>${IK.kalendar}<span class="co">Vyšlo</span><time>${datum(vyslo)}</time></li>` : ''}</ul>`;
 }
 const autori = c => c.autor ? `<p class="podpis">${IK.pero}<span>${esc(c.autor)}</span></p>` : '';
 const rubrika = r => r ? `<p class="rubrika">${znak(22)}${esc(r)}</p>` : '';
@@ -202,6 +203,11 @@ function uvod() {
 }
 
 /* ---------- podstránky ---------- */
+// když datum u čísla chybí, odvodí se z období (září/říjen 2026 → 1. 11. 2026)
+const VYCHAZI = [['říj', '1. 11.'], ['prosin', '23. 12.'], ['únor', '1. 3.'], ['dub', '1. 5.'], ['červ', '30. 6.']];
+export function datumVydani(c) {
+  if (c.vydano) return c.vydano; const o = String(c.obdobi || '').toLowerCase(), r = o.match(/20\d\d/g)?.pop(), m = VYCHAZI.find(([k]) => o.split(/[/–-]/).pop().includes(k)); return r && m ? `${m[1]} ${r}` : '';
+}
 function strankaClanku(c, id) {
   if (!c) return nenalezeno('Tohle číslo na webu není.', '#/archiv', 'Otevřít archiv čísel');
   const i = c.clanky.findIndex(x => x.id === id), k = c.clanky[i];
@@ -224,14 +230,14 @@ function strankaClanku(c, id) {
   const seznam = c === data.cislo ? '#/clanky' : `#/cislo/${c.cislo}`;
   const zpet = `<a class="zpet" href="${seznam}">${IK.zpet}Všechny články čísla ${esc(c.cislo)}</a>`;
   return `<div class="obal podstranka"><article class="clanek">${zpet}
-    <header>${rubrika(k.rubrika)}<h1 class="tit t1">${titulek(k.nazev)}</h1>${k.podtitul ? `<p class="podtitul">${esc(k.podtitul)}</p>` : ''}${podpisy(k)}${k.uvodnik ? `<p class="uvodnik">${esc(k.uvodnik)}</p>` : ''}</header>
+    <header>${rubrika(k.rubrika)}<h1 class="tit t1">${titulek(k.nazev)}</h1>${k.podtitul ? `<p class="podtitul">${esc(k.podtitul)}</p>` : ''}${podpisy(k, datumVydani(c))}${k.uvodnik ? `<p class="uvodnik">${esc(k.uvodnik)}</p>` : ''}</header>
     ${o && !poTextu ? fig(o, jenObr ? 'uvodka strankova' : 'uvodka') : ''}<div class="telo ${b[0]?.t === 'p' && /^[A-ZÁ-Ž]/.test(b[0].h) && b[0].h.length > 200 ? 'inic' : ''}">${telo}</div>${poTextu ? fig(o, 'uvodka strankova') : ''}</article>
     <nav class="dal" aria-label="Další články">${pred ? `<a class="pred" href="#/clanek/${c.cislo}/${esc(pred.id)}"><span class="meta">${IK.zpet}Předchozí článek</span><span class="tit t3">${titulek(pred.nazev)}</span></a>` : ''}<a class="vse" href="${seznam}">Všechny články</a>${po ? `<a class="po" href="#/clanek/${c.cislo}/${esc(po.id)}"><span class="meta">Další článek${IK.vpred}</span><span class="tit t3">${titulek(po.nazev)}</span></a>` : ''}</nav></div>`;
 }
 function strankaCisla(n, c) {
   const a = data.archiv.find(x => String(x.cislo) === n); if (!a) return nenalezeno('Tohle číslo v archivu není.', '#/archiv', 'Otevřít archiv čísel');
   document.title = `Číslo ${a.cislo}: ${a.nazev} | Student revue`; zvolenyRocnik = a.rocnik;
-  return `<div class="obal podstranka"><a class="zpet" href="#/archiv">${IK.zpet}Archiv čísel</a><article class="detail"><img src="${adresa(a.obalka)}" alt="Titulní strana čísla ${a.cislo}"><div><p class="meta">Číslo ${a.cislo}, ${esc(a.rocnik)}. ročník, ${esc(a.rok)}</p><h1 class="tit t1"><b>${esc(a.nazev || `Číslo ${a.cislo}`)}</b></h1>
+  return `<div class="obal podstranka"><a class="zpet" href="#/archiv">${IK.zpet}Archiv čísel</a><article class="detail"><img src="${adresa(a.obalka)}" alt="Titulní strana čísla ${a.cislo}"><div><p class="meta">Číslo ${a.cislo}, ${esc(a.rocnik)}. ročník, ${esc(a.rok)}${c && datumVydani(c) ? `<br>Vyšlo <time>${datum(datumVydani(c))}</time>` : ''}</p><h1 class="tit t1"><b>${esc(a.nazev || `Číslo ${a.cislo}`)}</b></h1>
     <div class="tlacitka"><a class="tl" href="${adresa(a.odkaz)}" target="_blank" rel="noopener">Přečíst online${IK.sipka}</a><a class="tl druhe" href="${adresa(a.pdf)}" target="_blank" rel="noopener">Stáhnout PDF</a></div><div class="proza">${vycisti(a.popis)}</div></div></article>${c ? `<h2 class="tit t2 mezi">Články <b>z čísla ${a.cislo}</b></h2>${mrizka(c)}` : ''}</div>`;
 }
 

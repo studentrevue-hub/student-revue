@@ -213,7 +213,7 @@ function zCislo(m) {
     try { await prehled(); } catch {} ec = data.cislo; prekresli(); kresli();
   };
   m.append(vy); const c = ec; if (!c) return;
-  oddil(m, `Číslo ${esc(c.cislo ?? '')}`, '', formular(c, [['cislo', 'Číslo', 'cislo'], ['obdobi', 'Období', 'text', { ph: 'leden/únor 2027' }], ['tema', 'Hlavní téma'], ['temaText', 'Text pod tématem'], ['barva', 'Hlavní barva webu', 'color', { po: () => obarvi(c.barva, c.akcent) }], ['akcent', 'Doplňková barva', 'color', { po: () => obarvi(c.barva, c.akcent) }], ['temaObr', 'Velká fotka k tématu', 'obr', { slozka: () => `cislo/${c.cislo || 'nove'}`, jmeno: () => 'tema', max: 2400, siroke: true }]], 'cislo'));
+  oddil(m, `Číslo ${esc(c.cislo ?? '')}`, '', formular(c, [['cislo', 'Číslo', 'cislo'], ['obdobi', 'Období', 'text', { ph: 'leden/únor 2027' }], ['vydano', 'Datum vydání (prázdné se doplní podle období)', 'text', { ph: '1. 3. 2027' }], ['tema', 'Hlavní téma'], ['temaText', 'Text pod tématem'], ['barva', 'Hlavní barva webu', 'color', { po: () => obarvi(c.barva, c.akcent) }], ['akcent', 'Doplňková barva', 'color', { po: () => obarvi(c.barva, c.akcent) }], ['temaObr', 'Velká fotka k tématu', 'obr', { slozka: () => `cislo/${c.cislo || 'nove'}`, jmeno: () => 'tema', max: 2400, siroke: true }]], 'cislo'));
   const s = prvek('<ul class="a-clanky"></ul>');
   const kr = () => s.replaceChildren(...c.clanky.map((k, i) => {
     const o = prvniObr(k), txt = k.bloky.some(b => b.t !== 'obr');
