@@ -40,7 +40,7 @@ main:focus{outline:none}
 .uvodnik{font-weight:650;line-height:1.42;text-wrap:pretty}
 .rubrika{display:flex;align-items:center;gap:.5rem;font:450 1.02rem/1.1 Archivo,sans-serif;font-stretch:78%;text-transform:uppercase}
 .znak{display:block;flex:none;border-radius:16%}
-.znak-p{fill:var(--h)}.znak-t{fill:var(--h-na)}
+.znak-p{fill:var(--h)}.znak-t{fill:#fff}
 .podpis{display:flex;gap:.45rem;align-items:baseline;font-size:.95rem;color:var(--seda);line-height:1.4}
 .podpis svg{flex:none;width:.95em;height:.95em;transform:translateY(.1em)}
 .podpisy{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.35rem 1.8rem;font-size:1rem;line-height:1.45}
