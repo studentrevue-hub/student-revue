@@ -1,0 +1,51 @@
+name: Aktuality a archiv ze školního webu
+
+on:
+  schedule:
+    - cron: "17 */2 * * *" # každé dvě hodiny
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["data/obnovit.json"] # tlačítko v administraci
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: skolni-web
+  cancel-in-progress: false
+
+jobs:
+  aktualizace:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --no-package-lock --prefix /tmp/k sharp@0.34 && ln -s /tmp/k/node_modules node_modules
+        continue-on-error: true
+      - id: stahni
+        run: node skripty/skolni-web.mjs
+        continue-on-error: true
+      - name: Uložit změny
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rm -f node_modules
+          git config user.name "Školní web"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          # GitHub po 60 dnech bez změny plánované úlohy vypíná, proto se občas ozveme
+          posledni=$(git log -1 --format=%ct)
+          if [ $(( $(date +%s) - posledni )) -gt 3456000 ]; then date -u +%F > data/naposledy.txt; fi
+          git add data obrazky
+          if git diff --cached --quiet; then echo "Nic nového."; exit 0; fi
+          git commit -m "Aktualizace ze školního webu"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || true
+      - name: Ohlásit chybu
+        if: steps.stahni.outcome == 'failure'
+        run: echo "Školní web se nepodařilo načíst, podrobnosti jsou v předchozím kroku." && exit 1

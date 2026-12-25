@@ -1,0 +1,312 @@
+{
+ "odkazy": {
+  "instagram": "https://www.instagram.com/student.revue/",
+  "instagramNazev": "@student.revue",
+  "facebook": "https://www.facebook.com/profile.php?id=61567020946896",
+  "facebookNazev": "Student revue",
+  "skola": "https://www.pekargmb.cz/",
+  "odevzdani": "https://os-studentrevue.zite.so/",
+  "odevzdaniText": "Odevzdat článek",
+  "odevzdaniZpusob": "web"
+ },
+ "site": {
+  "nadpis": "Buďte v obraze!",
+  "text": "Sledujte nás na Instagramu nebo Facebooku, ať vám nic neunikne."
+ },
+ "redakce": {
+  "onas": "Student revue vychází na Gymnáziu Dr. Josefa Pekaře od roku 2017. Navázal na některá předchozí školní média, jako byly například Volfův revír nebo Bakery. Na rozdíl od nich ale vychází nepřetržitě, a to jak v elektronické, tak v tištěné podobě. Dohled nad časopisem drží předmětová komise českého jazyka, prvních pět ročníků vycházelo pod patronací Mgr. Věry Janečkové, nyní je garantem PhDr. Ladislav Futtera.",
+  "foto": "obrazky/redakce/redakce.jpg",
+  "fotoPopis": "Zástupci redakce na vyhlášení soutěže Školní časopis roku v Brně, listopad 2026",
+  "osa": [
+   {
+    "rok": "2017",
+    "nadpis": "Vychází první číslo",
+    "text": "Student revue navazuje na dřívější školní média Volfův revír a Bakery. První ročník vedou Zdeňka Protivánková a Tomáš Suchý, grafiku tvoří Filip Janeček.",
+    "obrazek": "obrazky/obalky/1.webp"
+   },
+   {
+    "rok": "2018",
+    "nadpis": "Druhý ročník",
+    "text": "Šéfredaktorem je Tomáš Suchý. Šesté číslo připomíná 100. výročí vzniku republiky.",
+    "obrazek": "obrazky/obalky/6.webp"
+   },
+   {
+    "rok": "2019",
+    "nadpis": "Pavlína Lenghartová",
+    "text": "Třetí ročník vede nová šéfredaktorka. Dvanácté číslo se vrací k 30 letům od sametové revoluce.",
+    "obrazek": "obrazky/obalky/12.webp"
+   },
+   {
+    "rok": "2020",
+    "nadpis": "Časopis z obrazovky",
+    "text": "Školy se zavírají a redakce píše na dálku. Čtvrtý ročník vede Jakub Škvrna.",
+    "obrazek": "obrazky/obalky/15.webp"
+   },
+   {
+    "rok": "2021",
+    "nadpis": "Klára Marková",
+    "text": "Šéfredaktorkou pátého ročníku se stává Klára Marková. Pátým rokem také končí patronát Mgr. Věry Janečkové.",
+    "obrazek": "obrazky/obalky/19.webp"
+   },
+   {
+    "rok": "2022",
+    "nadpis": "Nová éra",
+    "text": "Garantem časopisu je PhDr. Ladislav Futtera, šéfredaktorem Karel Schamberger a grafikem Daniel Křístek.",
+    "obrazek": "obrazky/obalky/24.webp"
+   },
+   {
+    "rok": "2024",
+    "nadpis": "Nová redakce",
+    "text": "Vedení i grafiku přebírá Jakub Křováček, skládá nový tým a mění podobu časopisu.",
+    "obrazek": "obrazky/obalky/31.webp"
+   },
+   {
+    "rok": "2025",
+    "nadpis": "Druzí v republice",
+    "text": "Po výhře v krajském kole soutěže Školní časopis roku končí Student revue v Brně jako druhý nejlepší středoškolský časopis v Česku.",
+    "obrazek": "obrazky/redakce/brno-2025.jpg"
+   },
+   {
+    "rok": "2026",
+    "nadpis": "Desátý ročník",
+    "text": "Časopis obhajuje vítězství v kraji a z Brna přiváží 2. místo za obsah a celkové 7. místo. Začíná celoroční soutěž pro čtenáře.",
+    "obrazek": "obrazky/obalky/42.webp"
+   }
+  ],
+  "uspechy": [
+   {
+    "misto": "2.",
+    "nadpis": "Školní časopis roku, celostátní kolo",
+    "text": "v kategorii Obsah",
+    "rok": "2026"
+   },
+   {
+    "misto": "7.",
+    "nadpis": "Školní časopis roku, celostátní kolo",
+    "text": "v celkovém pořadí",
+    "rok": "2026"
+   },
+   {
+    "misto": "1.",
+    "nadpis": "Školní časopis roku, Středočeský kraj",
+    "text": "v kategorii víceletých gymnázií",
+    "rok": "2026"
+   },
+   {
+    "misto": "2.",
+    "nadpis": "Školní časopis roku, celostátní kolo",
+    "text": "v kategorii střední školy",
+    "rok": "2025"
+   },
+   {
+    "misto": "3.",
+    "nadpis": "Školní časopis roku, celostátní kolo",
+    "text": "v hlasování redakcí školních časopisů",
+    "rok": "2025"
+   },
+   {
+    "misto": "1.",
+    "nadpis": "Školní časopis roku, Středočeský kraj",
+    "text": "v krajském kole",
+    "rok": "2025"
+   }
+  ],
+  "galerie": [
+   {
+    "obrazek": "obrazky/redakce/diplom-kraj-2026.jpg",
+    "popis": "1. místo ve Středočeském kraji, 2026"
+   },
+   {
+    "obrazek": "obrazky/redakce/diplom-2-2025.jpg",
+    "popis": "2. místo v celostátním kole, 2025"
+   },
+   {
+    "obrazek": "obrazky/redakce/diplom-3-2025.jpg",
+    "popis": "3. místo v celostátním kole, 2025"
+   },
+   {
+    "obrazek": "obrazky/redakce/kraj-2025.jpg",
+    "popis": "Vyhlášení krajského kola, 2025"
+   },
+   {
+    "obrazek": "obrazky/redakce/brno-2025.jpg",
+    "popis": "Vyhlášení v Brně, 2025"
+   }
+  ],
+  "clenove": [
+   {
+    "jmeno": "Jakub Křováček",
+    "trida": "8. O",
+    "role": "šéfredaktor a grafik",
+    "text": "Na našem gymnáziu studuji již sedmým rokem. Roli šéfredaktora jsem se začal intenzivně věnovat minulý školní rok, kdy jsem vedení časopisu i s tvorbou grafiky převzal. Museli jsme sestavit novou redakci, udělat velké změny v organizaci a zavést spoustu novinek, ale určitě to stálo za to! Kromě časopisu se věnuji například sborovému zpěvu a hře na klavír, jsem grafikem Pražské integrované dopravy a moderním technologiím se věnuji tak nějak každodenně. Mimo to se zajímám o horskou infrastrukturu, miluji lyžování, a když zrovna nelyžuji, tak běhám orienťák. Také velmi rád cestuji a velkým koníčkem je pro mě fotografování.",
+    "foto": "obrazky/redakce/jakub-krovacek.jpg"
+   },
+   {
+    "jmeno": "Anna Votočková",
+    "trida": "3. B",
+    "role": "správkyně sociálních sítí",
+    "text": "Do redakce jsem se s Aničkou Kindlovou přihlásila spíš ze zvědavosti – a teď bych do toho šla znovu klidně hned! Nejraději píšu rozhovory, díky kterým přijdu do kontaktu se spoustou zajímavých lidí a dozvím se o nich něco nového. Jsem také správkyně sociálních sítí, takže cokoliv ohledně Instagramu a Facebooku je na mně. :) Když zrovna nezpívám nebo nebrnkám na některý z nástrojů, běhám po hřišti s míčem v ruce – národní házená je totiž moje srdcovka. Hudba a sport jsou pro mě ten nejlepší způsob, jak vypnout a užít si každý den naplno.",
+    "foto": "obrazky/redakce/anna-votockova.jpg"
+   },
+   {
+    "jmeno": "Alena Gabryšová",
+    "trida": "4. B",
+    "role": "",
+    "text": "Jmenuji se Alena Gabryšová. V redakci Student revue působím druhým rokem. Převážně se věnuji tvorbě reportáží ze školních akcí, kterých se kvůli svým zájmům a kroužkům často účastním. Také občas dávám možnost čtenářům nahlédnout do zákulisí našeho školního dramatického kroužku. Čas od času taky přiložím ruku k dílu s obměnou časopisů na nástěnkách. K časopisu mě přivedl zájem vyzkoušet něco nového a taky to, že jsem členkou Akademie literární kreativity.",
+    "foto": "obrazky/redakce/alena-gabrysova.jpg"
+   },
+   {
+    "jmeno": "Anna Grofová",
+    "trida": "2. A",
+    "role": "",
+    "text": "Anna Grofová, studentka Gymnázia Dr. Josefa Pekaře v Mladé Boleslavi, což vám všem určitě došlo. Ráda hraju na kytaru anebo jen ležím, čtu si a poslouchám Spotify. Na gympl jsem šla, protože jsem ještě nevěděla, co chci v budoucnu dělat, a tady jsem potkala spoustu úžasných lidí, kteří to mají stejně. Do časopisu jsem šla, protože se mi ten nápad líbil a bavila mě ta pointa, že člověk může být slyšet i skrze řádky, díky tomu, že čtenář vždycky poslouchá.",
+    "foto": "obrazky/redakce/anna-grofova.jpg"
+   },
+   {
+    "jmeno": "Michaela Havrancová",
+    "trida": "",
+    "role": "",
+    "text": "",
+    "foto": ""
+   },
+   {
+    "jmeno": "Emma Hradiská",
+    "trida": "1. O",
+    "role": "",
+    "text": "",
+    "foto": ""
+   },
+   {
+    "jmeno": "Martin Janeček",
+    "trida": "3. O",
+    "role": "",
+    "text": "Ahoj, zajímám se o sport, světové dění a taky trochu zeměpis. Někdy píšu i o akcích na naší škole. Mimo školu dělám fotbal a hraju na kytaru. Našli byste mě také ve školním parlamentu. Se svými spolužáky nyní rozjíždíme jeden menší podcast.",
+    "foto": "obrazky/redakce/martin-janecek.jpg"
+   },
+   {
+    "jmeno": "Eliška Janoušková",
+    "trida": "1. O",
+    "role": "",
+    "text": "",
+    "foto": ""
+   },
+   {
+    "jmeno": "Anna Kameníková",
+    "trida": "3. O",
+    "role": "",
+    "text": "",
+    "foto": ""
+   },
+   {
+    "jmeno": "Anna Kindlová",
+    "trida": "3. B",
+    "role": "",
+    "text": "V redakci jsem hlavně pro zkušenost, ale i proto, že mě baví tvořit. Mám na starost Výtvarné okénko, kde se věnuji základům kresby a snažím se ukázat, že každý může něco nakreslit, když se do toho pustí. Kromě toho píšu reportáže ze školních akcí, většinou s Aničkou Votočkovou – jsme sehraná dvojka s foťákem, diktafonem a dávkou nadšení. Mimo redakci mě baví sport – hraji volejbal a badminton, běhám (momentálně i v rámci DofE), a kreslení je pro mě ideální způsob, jak si po tréninku odpočinout.",
+    "foto": "obrazky/redakce/anna-kindlova.jpg"
+   },
+   {
+    "jmeno": "Nela Krumpholcová",
+    "trida": "2. C",
+    "role": "",
+    "text": "",
+    "foto": ""
+   },
+   {
+    "jmeno": "Kristýna Křováčková",
+    "trida": "7. O",
+    "role": "",
+    "text": "V redakci jsem tento rok poprvé. Už dřív jsem do časopisu psala, ale chtěla bych se tomu teď věnovat pravidelně. Kromě psaní také ráda čtu, sleduji filmy a peču. Od tří let zpívám ve sboru a hraju na hudební nástroje.",
+    "foto": ""
+   },
+   {
+    "jmeno": "Dorota Kučerová",
+    "trida": "2. C",
+    "role": "",
+    "text": "Ahoj, jmenuju se Dorka! V psaní do časopisu jsem celkem nová, baví mě především vědecké reportáže! Také ráda kreslím, hlavně komiksy. Ke Student revue jsem se přidala, abych tyto koníčky více rozvíjela a také sdílela své zájmy s ostatními!",
+    "foto": "obrazky/redakce/dorota-kucerova.jpg"
+   },
+   {
+    "jmeno": "Eliška Poláková",
+    "trida": "2. C",
+    "role": "",
+    "text": "Ahoj, jmenuji se Eliška Poláková a jsem z 1. C! Mám moc ráda divadlo, o kterém bych i ráda psala, ale také ráda čtu. Mezi mé nejoblíbenější knížky patří Bídníci a Krysař. Také ráda pravidelně sleduji seriály, nejčastěji Simpsonovy a M*A*S*H. Moc mě baví psaní povídek, pokračování příběhů, scénářů… a sem tam i hraju v divadle. :) ♡",
+    "foto": "obrazky/redakce/eliska-polakova.jpg"
+   },
+   {
+    "jmeno": "Lada Růžičková",
+    "trida": "1. O",
+    "role": "",
+    "text": "",
+    "foto": ""
+   },
+   {
+    "jmeno": "Markéta Štajnerová",
+    "trida": "1. O",
+    "role": "",
+    "text": "",
+    "foto": ""
+   },
+   {
+    "jmeno": "Dita Vaverková",
+    "trida": "2. A",
+    "role": "",
+    "text": "",
+    "foto": ""
+   }
+  ]
+ },
+ "souteze": [
+  {
+   "id": "vlockobrani",
+   "nazev": "Vločkobraní",
+   "stitek": "Soutěž k číslu 42",
+   "text": "Chytej vločky do čepice, uhni uhlí a projdi čtyřmi adventními nedělemi až ke Štědrému večeru. Dostaneš se do první desítky školy?",
+   "odkaz": "https://studentrevue-hub.github.io/soutez-42-listopad-prosinec/",
+   "tlacitko": "Hrát Vločkobraní",
+   "obrazek": "obrazky/souteze/vlockobrani.jpg",
+   "efekt": "snih",
+   "obdobi": "listopad/prosinec 2026"
+  },
+  {
+   "id": "fotograficka-soutez",
+   "nazev": "Fotografická soutěž",
+   "stitek": "IX. ročník",
+   "text": "Čtenáři posílali fotky na zadané téma a o nejlepších se hlasovalo na našem Instagramu. V posledním kole „Hudba kolem nás“ zvítězila Alice Kuchtová (2. B).",
+   "odkaz": "",
+   "tlacitko": "",
+   "obrazek": "obrazky/souteze/fotosoutez.jpg",
+   "efekt": "zadny",
+   "obdobi": "školní rok 2025/2026"
+  }
+ ],
+ "kontakt": {
+  "osoby": [
+   {
+    "role": "Redakce Student revue",
+    "jmeno": "",
+    "email": "student.revue@pekcloud.cz",
+    "telefon": ""
+   },
+   {
+    "role": "Šéfredaktor a grafik",
+    "jmeno": "Jakub Křováček",
+    "email": "ja.krovacek@pekcloud.cz",
+    "telefon": "+420 773 333 013"
+   },
+   {
+    "role": "Odborný garant časopisu",
+    "jmeno": "PhDr. Ladislav Futtera",
+    "email": "futtera@pekcloud.cz",
+    "telefon": ""
+   },
+   {
+    "role": "Správkyně Instagramu",
+    "jmeno": "Anna Votočková",
+    "email": "an.votockova@pekcloud.cz",
+    "telefon": ""
+   }
+  ],
+  "mapa": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2542.3425734116986!2d14.903895877797654!3d50.416088671585655!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470955b9a6e1dcf1%3A0x9c598a8a9dfd43d2!2sGymn%C3%A1zium%20Dr.%20Josefa%20Peka%C5%99e!5e0!3m2!1scs!2scz!4v1761651635187!5m2!1scs!2scz"
+ },
+ "vlastniAktuality": []
+}
