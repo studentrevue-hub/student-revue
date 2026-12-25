@@ -1,0 +1,1129 @@
+{
+ "cislo": 21,
+ "obdobi": "leden/únor 2022",
+ "rocnik": "V",
+ "tema": "Systém SMS od KHS",
+ "temaText": "Hygienická opatření proti covidu-19",
+ "temaObr": "",
+ "barva": "#56607a",
+ "akcent": "#fd88a0",
+ "hlavni": "sms-od-khs",
+ "clanky": [
+  {
+   "nazev": "**Válka** na Ukrajině",
+   "podtitul": "",
+   "rubrika": "FOTO",
+   "autor": "",
+   "zdroj": "Reuters",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "",
+   "strana": 4,
+   "konec": 5,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/01-1.jpg",
+     "popis": "Válka na Ukrajině – Zničené obrněné vozidlo před charkovksou školou, u kterého došlo následkem ostřelování k zapálení. CHARKOV, UKRAJINA",
+     "w": 1800,
+     "h": 1220
+    }
+   ],
+   "id": "valka-na-ukrajine"
+  },
+  {
+   "nazev": "**SMS** od KHS",
+   "podtitul": "",
+   "rubrika": "TÉMA",
+   "autor": "Klára Marková (4. A)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "17. leden 2022 je dalším důležitým zlomem v thrilleru Covid pánem světa. Pokud by se vysílal na Netflixu, byl by 17. leden určitě v traileru na další řadu. Již brzy na vašich přijímačích! Potíž je v tom, že hlavními postavami v thrilleru Covid pánem světa jsme my všichni!",
+   "strana": 6,
+   "konec": 8,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/02-1.jpg",
+     "popis": "",
+     "w": 1300,
+     "h": 808
+    },
+    {
+     "t": "p",
+     "h": "Ptáte se, čím bylo pondělí 17. ledna jiné než ty ostatní? Vyučující přeci přišli do tříd jako každé pondělí s testovacími sadami a lidé, kteří vždycky přijdou pozdě, nepřišli včas. Nevíte? Od 17. ledna platí nové vládní protipandemické opatření – testujeme se už jen jednou týdně, ale do karantény jdou všichni, kdo se potkají s nakaženým, bez ohledu na očkování."
+    },
+    {
+     "t": "p",
+     "h": "O týden dříve:"
+    },
+    {
+     "t": "p",
+     "h": "Nesu své třídní profesorce do kabinetu omluvný list. O chystané změně opatření v boji s covidem se už začíná mluvit. V kabinetu zaslechnu útržek jedné ne příliš pozitivní predikce, která předpovídá kolaps školy do dvou týdnů. Pokud karantény budou, do školy za chvíli nikdo nebude moct chodit… Určitě ten nepříjemný pocit znáte, když slyšíte něco, co slyšet nemáte a asi ani nechcete."
+    },
+    {
+     "t": "p",
+     "h": "Od 17. ledna nastalo období chaosu. Utrhla se esemesková lavina. Mobily cinkaly téměř pořád. Zprávy od hygieny posílaly domů velké skupiny studentů. Po pár dnech i pan profesor Bárta vzdal aktualizování covidového portálu na školním webu. Mně první esemeska přišla 24. ledna dopoledne, pátý den nařízené karantény. Vzhledem k tomu, že jsem byla potencionálně nebezpečná, musela jsem odpolední vyučování oželet a na zbylé dvě hodiny se od spolužáků izolovat. 28. ledna následovaly další dvě za 24. a za 25. leden. Prvního února mi pak přišly esemesky za 27. a 28. leden. Pocity beznaděje a zoufalství, když se člověk po karanténě konečně dostal zase do školy a po dvou hodinách mu přišla další esemeska, která mu udělila další karanténu, byly cítit úplně všude. Dostali jsme se do bizarní situace. Školy byly sice stále otevřené, ale nikdo do nich nemohl chodit."
+    },
+    {
+     "t": "p",
+     "h": "Nastalá situace mě během jedné z mnoha karantén přiměla klást si otázky týkající se nově nastoleného pořádku. Ve dnech 3.– 6. 2. jsem provedla dotazníkové šetření, abych zmapovala názory studentů na nové pořádky a mohla i odpovědět na otázku, jak situaci dnešních dnů vnímá průměrný student naší školy? Průměrnému studentu přišla jedna nebo dvě SMS od KHS s tím, že SMS nejčastěji chodí čtvrtý den karantény. Opuštění školy během výuky a propadnutí obědu ve školní jídelně jsou dennodenní realitou. Naštěstí jsme většinou negativní. Ve smysl tohoto systému dnes ovšem už nikdo také nevěří… Jak to všechno dopadne? Světlo na konci tunelu je stále v nedohlednu?"
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/02-2.jpg",
+     "popis": "",
+     "w": 1300,
+     "h": 798
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/02-3.jpg",
+     "popis": "",
+     "w": 1300,
+     "h": 713
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/02-4.jpg",
+     "popis": "",
+     "w": 1300,
+     "h": 801
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/02-5.jpg",
+     "popis": "",
+     "w": 1300,
+     "h": 820
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/02-6.jpg",
+     "popis": "",
+     "w": 1300,
+     "h": 676
+    }
+   ],
+   "id": "sms-od-khs"
+  },
+  {
+   "nazev": "**Óda na maminku** aneb Dá do toho čtyři rány a už je to hotovo",
+   "podtitul": "",
+   "rubrika": "FEJETON",
+   "autor": "Sofie Anna Janebová (4. O)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Maminku máme rádi. Má výborné nápady, které zpravidla přichází velmi nečekaně. Jakmile je pod vlivem některého z nich, nedá si pokoj a žene nás vpřed, i když bychom často rádi zůstali na místě, ne-li pozadu.",
+   "strana": 9,
+   "konec": 11,
+   "bloky": [
+    {
+     "t": "p",
+     "h": "Jeden takový přišel o jednom květnovém víkendu. Táta odjel, doma jsme tedy zbyli jen já, brácha a maminka. Už to samo o sobě byl neklamný znak, že se maminka vytasí s jednou ze svých revolucí. Zatím jsem ale byla tak naivní, že jsem doufala, že jí zhasne představivost nebo že bude přeci jen trochu líná. Vypnuli jsme televizi a zasedli k polévce. Maminka se podezřele intenzivně rozhlížela kolem sebe. I když jsem opomíjela fakt, že taťka není doma, tento alarm už nebylo možno přehlížet. Ale já stále, vytrvale a optimisticky věřila ve své nezdolné štěstí. Maminku to brzy přejde, říkala jsem si. Hlavně klid."
+    },
+    {
+     "t": "p",
+     "h": "Ve chvíli, kdy jsme si začali nandávat druhý chod, tedy králíka s bramborovou kaší, maminka slavnostně povstala a pronesla:"
+    },
+    {
+     "t": "p",
+     "h": "\"Děti, budeme sundávat sádrokartonový sloup.\" Upřímně řečeno, tohle jsem nečekala. To už bych i radši probírala oblečení, jako minulý týden. Maminka se ale nedala přesvědčit, jak bylo zřejmé už jen z jejího radostného a umíněného výrazu."
+    },
+    {
+     "t": "p",
+     "h": "Tak jsme tedy dojedli, uklidili nádobí a já s bratrem jsme s povzdechy šli připravit nářadí. Než jsme se vrátili, odklidila maminka věci v okruhu 2 metry od sloupu, kterému v tuto chvíli zbývala zhruba hodina života."
+    },
+    {
+     "t": "p",
+     "h": "\"Mami,\" zeptala jsem se potichu, \"a co tam dáme místo toho sloupu?\""
+    },
+    {
+     "t": "p",
+     "h": "\"Tvůj malý bratr půjde do školy, tak mu tam dáme psací stůl,\" odpověděla mi stroze, zatímco láskyplně vybírala náčiní, podobně jako masový vrah vybírá tu nejstrašnější zbraň, kterou zabije svou příští oběť. Sevřelo se mi hrdlo."
+    },
+    {
+     "t": "p",
+     "h": "\"A,\" pokračovala jsem, \"kdy přesně půjde můj mladší bratr do školy, když jsou školy zavřené?\""
+    },
+    {
+     "t": "p",
+     "h": "\"Jednou se zruší nouzový stav a pak půjde tvůj bratr do školy. Zní to podivně, ale věř tomu.\" Dál už jsem se radši na nic neptala. Poodešla jsem o kus dál a skoro se začala modlit, abychom to přežili ve zdraví, aby se s touto změnou taťka vyrovnal a aby konečně skončil nouzový stav, kterému jsem dávala za vinu příval maminčiných nápadů. (Koneckonců, asi to tak nebude jen u nás doma. Davy v IKEA mluví za všechno.)"
+    },
+    {
+     "t": "p",
+     "h": "Maminka se na nás otočila a uložila nám přinést nějakou čistou houbičku na nádobí a namočit ji. Marně jsem se snažila vymyslet si podivnější nástroj potřebný při bourání sádrokartonového sloupu. Úkol jsme ale splnili a maminka nám tedy mohla za chvíli ukázat, jak přesně je tento nástroj důležitý. Vzala houbičku do ruky, chvíli něco soustředěně hledala z boku sloupu (který se už teď třásl strachy) a pak, když už jí voda z ne zrovna dobře vyždímané kuchyňské houbičky stékala ode dlaně a přes celou paži až k loktu, přitlačila houbičku na bok sloupu a začala ho drhnout. Přitom se na nás jednou či dvakrát podívala, aby se přesvědčila, zda ji vnímáme a také, jestli nás její práce zajímá. Popravdě jsme ani nedutali. Neodvážili jsme se. Za chvíli jsme se ale přesvědčili, že maminčina práce neměla jen estetický účel, ale že tímto způsobemsetřela sádru z jakéhosi šroubku. Pochopila jsem a honem jí podala šroubovák. O pár minut později jsem stála nahoře na štaflích a postupně očišťovala jeden šroubek za druhým, stejně jako můj bratr dole pode mnou. Maminka mezi námi s radostí kmitala se šroubovákem v ruce a uvolňovala odkryté šroubky. Hned byla u mě až nahoře na štaflích, za chvíli zas v podřepu u bratra. Očička jí zářila jako dítěti na Vánoce."
+    },
+    {
+     "t": "p",
+     "h": "Zhruba za pět minut už nikde nebylo vidět žádné ocelové hlavičky. Sloup ale k mému překvapení zůstal pevně stát na svém místě, i když s ním maminka vší svou silou i autoritou najednou zatřásla. Nic. Maminka se velice pomalu a zamyšleně podrbala na spánku šroubovákem, probodávajíc nepoddajný sloup očima. Ale jelikož si naše maminka vždy se vším poradí (to je vedle zákonu gravitace, zákonu setrvačnosti a zákonu zachování síly nejdůležitější přírodní zákon, který musíte u nás doma znát), z ničeho nic byl její obličej znovu naplněn radostným výrazem."
+    },
+    {
+     "t": "p",
+     "h": "\"Eriko!\" zavolala na mě, \"pohlídej na chvíli svého bratra, hned jsem zpátky. Jedu k dědovi pro fričku!\" A než jsem se stihla zeptat, co to ta frička vůbec je a zda bych náhodou nemohla dostat kulinářský úkol sestrojit ji za pomoci párátek a brček, byla maminka v autě a ujížděla do domu svého otce. Sedla jsem k internetu a když mi Google jako odpověď na dotaz \"co je to frička\" ukázal obrázky elektrické pily, věděla jsem, že tu bude veselo. A jelikož mi chtěl bratr nakukovat přes rameno, rozhodla jsem se, že ho té hrůzy ušetřím alespoň do té doby, než to uvidí na vlastní oči a telefon jsem urychleně vypnula."
+    },
+    {
+     "t": "p",
+     "h": "Když maminka vstoupila k nám domů a v ruce držela tento hororový nástroj, můj nebohý bratr se leknutím málem rozkašlal. Toho si ovšem maminka nevšimla, nýbrž rychle přistoupila k zásuvce, fričku do ní zapojila a zapnula ji. Neohroženě se postavila naproti sloupu a za strašného rámusu do něj začala řezat. Neviděla jsem, co přesně u sloupu maminka kutí, protože mi jednak ona sama stínila pohled na své dílo a hlavně ke mně přiběhl můj bratr, pověsil se mi za krk a nezbyla jiná možnost než vystrašeného sourozence na chvíli odnést do kuchyně."
+    },
+    {
+     "t": "p",
+     "h": "Když za pár chvil děsivý rachot fričky ustal, oba jsme se s bratrem vrátili do obýváku. Já první, bratr v jisté vzdálenosti za mnou. Maminka ustoupila stranou a my s bratrem jsme viděli další z mnoha důkazů o tom, že odporovat jí se nevyplatí. Ve sloupu zela díra ve tvaru obdélníku zhruba o velikostech 50 cm na výšku a 30 cm na šířku. Odvážila jsem se přistoupit blíž a tímto otvorem jsem spatřila pravý důvod, proč ještě stál sloup na svém místě, i když jsme všechny viditelné šroubky povolili. Šroubky přidržující sloup byly totiž namontovány i zevnitř. Otvor nejvíce odpovídal tomu, že dovnitř tohoto podpírače stropu pošle maminka buď mne, nebo mého bratra. To můj sourozenec vycítil stejně rychle jako já, jenže rychleji zareagoval. Vmžiku zmizel kdoví kam. To, aby teď někdo šel bratra hledat a nutit ho, aby do stísněného prostoru vlezl se šroubovákem v ruce a začal tam odmontovávat šroubky a při tom přemlouvání nechal práci stát a tím ztrácel drahocenný čas, by nebylo teď, kdy měl taťka vlastně každou chvíli přijet zpět domů, vůbec efektivní. Do zmíněného otvoru jsem tedy byla se šroubovákem v ruce vyslána já. Vzhledem k tomu, že mohu směle prohlásit, že trpím klaustrofobií povážlivého stupně, to byl ode mě velice statečný čin. První, nejnižší šroubky, jsem odmontovala napůl již v otvoru, napůl ještě venku. Pak už jsem ale musela vlézt dovnitř, protože na ty vyšší šroubky jsem nedosáhla. Celá se třesoucí jsem tedy do sloupu vlezla. Podívala jsem se nad sebe a zmocnil se mě strach z té nesmírné výšky toho zlověstně stísněného prostoru. Podívala jsem se pod sebe a zachvátila mě hrůza z toho, že poté, co povolím všechny šroubky, by se na mě mohla celá konstrukce zřítit. Podívala jsem se před sebe a uviděla jsem, že budu muset začít odšroubovávat, ať je můj strach jakýkoli. Pustila jsem se tedy do toho. Jeden šroubek po druhém se postupně poddávaly mému šroubováku, až nakonec, s pomocí stoličky, jsem odšroubovala poslední šroubek na levé straně sloupu. Takto skončila i pravá a čelní strana. Oddechujíce úlevou jsem z útrob sloupu vylezla, vyndala židličku a uklidila šroubovák zpátky mezi nářadí."
+    },
+    {
+     "t": "p",
+     "h": "Maminka byla s mou prací spokojena. Prohlédla sloup ze všech stran, znovu zapojila elektrickou pilu a opakovala hororový výstup, který jsem zde již popsala a upřímně řečeno, má nervová soustava by asi nesnesla další podrobné rozepsání toho psychicky vysilujícího zážitku. Musím se ale zmínit o jeho výsledku; sloup byl rozdělen na tři části podle rohů. Odolala jsem pokušení zazpívat sloupu pohřební píseň (což by asi bylo ze všech těch strašidelných zážitků, které jsem ten den zažívala to vůbec nejpříjemnější) a pomohla své mamince s poslední etapou odklízení sloupu: vynést ho ven na chodbu. Představila jsem si, jak by asi tato situace vypadala, kdybychom bydleli v paneláku. To bychom si pravděpodobně vyčíhli chvilku, kdy by nebyl nikdo ani nic před domem a postupně vyhazovali všechny tři části té masy sádry, kovu a kartonu o rozměrech 3,5 m x 50 cm na zem před dům. Pomoc. Zkrátka, vlastní dům je výhoda."
+    },
+    {
+     "t": "p",
+     "h": "Za chvíli sloup ležel na chodbě před našimi dveřmi, já jsem zametala zbytky prachu, které zde zanechala sádra ze sloupu a bratr a maminka uklízeli nářadí."
+    },
+    {
+     "t": "p",
+     "h": "Nu, milí přátelé, co říci závěrem? Tatínek se vrátil nadšen a v dobré náladě, která ho ale zase opustila, jakmile popatřil na naši chodbu a to, co se v ní nacházelo. Nakonec byl ale přemluven a příští víkend sloup odvezl do sběrného dvoru. Maminka si naplánovala cestu do IKEA, kde mému sourozenci koupí psací stůl. Mám ale špatný pocit z toho, že maminka se kolem sebe začala znovu podezřele rozhlížet už zhruba po šesti hodinách. A proto vás prosím, čtenáři, kdokoliv má se mnou a mou rodinou soucit, držte nám palce a přejte nám, ať maminka ztratí fantasii nadobro nebo alespoň ať nám dá prázdniny. Vroucně vám děkuji."
+    },
+    {
+     "t": "p",
+     "h": "P. S.: O dva dny později se maminka rozhodla, že bude rozšiřovat balkon."
+    }
+   ],
+   "id": "oda-na-maminku-aneb-da-do-toho-ctyri-rany-a-uz-je-to-hotovo"
+  },
+  {
+   "nazev": "Ztracená generace: **Na západní frontě klid**",
+   "podtitul": "",
+   "rubrika": "LITERATURA",
+   "autor": "Tomáš Jeřábek (2. A)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Co to vlastně znamená být vojákem první světové války?",
+   "strana": 11,
+   "konec": 11,
+   "bloky": [
+    {
+     "t": "p",
+     "h": "Dnešní generace si to asi nikdy nedokáže představit. A přesto, že je to v této knize velmi věrohodně popsané, je to stále jen „slabý odvar“ té šílené hrůzy, kterou museli vojáci prožívat. „Své“ o tom věděli Pavel a jeho spolužáci."
+    },
+    {
+     "t": "p",
+     "h": "Význam války? Žádný! Je to pouze šachová partie těch nejvyšších. Těch, kteří sedí někde „v teple“. Rozhodují o tisících životech mladých zdravých chlapců. Ale kdyby měli jít a bojovat, položit život za vlast, nikdy by sami nešli. Jen by zbaběle utekli domů."
+    },
+    {
+     "t": "p",
+     "h": "Proto tu byla tzv. železná mládež. Mládež, jež položila život místo nich. Chlapci, kterých se nikdo neptal, zda chtějí, nebo ne. Toto byl i Paulův případ. Jejich kantorek je do války namočil."
+    },
+    {
+     "t": "p",
+     "h": "A to hned zkraje. Ty boty, které byly naleštěné a které chodily po schodech velitelství armády, rozhodovaly o tom, jak miliony jiných a prošlapaných, odřených a ošuntěných budou šlapat blátem zákopů. A ty malé, ustrašené dušičky v nich."
+    },
+    {
+     "t": "p",
+     "h": "Budou v zákopech žadonit o každý kousek komisárku, aby nepošli hlady. Budou bodat každou krysu, každého Francouze. Jen aby přežili."
+    },
+    {
+     "t": "p",
+     "h": "A pak už to nebudou ti milí chlapci ze školy. Budou to zvířata, která přestala přemýšlet. Slyší granát, zalehnou. Vidí zelenou mlhu, nasadí masky…"
+    },
+    {
+     "t": "p",
+     "h": "Nakonec pak stejně všechno skončí. I na západní frontě někdy nastane klid. Mnozí z nich to nepřežijí. Ti šťastnější se dostanou don přeplněných lazaretů, ti ještě šťastnější se z nich dostanou i ven. A ti nejšťastnější? Domů."
+    },
+    {
+     "t": "p",
+     "h": "Ale co je to za štěstí, když jste za války přišli o všechno? O přátele, o sebeúctu, o chuť k životu?"
+    },
+    {
+     "t": "p",
+     "h": "A k čemu to vlastně bylo? Co se touto válkou dokázalo? V podstatě nic. Způsobila pohromu."
+    },
+    {
+     "t": "p",
+     "h": "Mohla fungovat alespoň jako poučení pro lidstvo. Mohla!!!"
+    }
+   ],
+   "id": "ztracena-generace-na-zapadni-fronte-klid"
+  },
+  {
+   "nazev": "Všechno, co opravdu potřebuji znát, **jsem se naučil v mateřské škole**",
+   "podtitul": "",
+   "rubrika": "POSTŘEHY",
+   "autor": "Václav Plavjanik (1. C)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Jako příroda chtěla tomu, aby obloha byla modrá, tráva zelená nebo aby ananas na pizzu zásadně nepatřil, tak asi chtěla i tomu, aby člověk chtěl být vždycky dokonalý …",
+   "strana": 12,
+   "konec": 12,
+   "bloky": [
+    {
+     "t": "p",
+     "h": "Však se na to podívejte: máme „bezchybnou technologii“, „bezchybnou módu a trendy“, „bezchybnou vládu“. Ale mezi tyto jevy by se určitě dalo zařadit i „bezchybné vzdělání“."
+    },
+    {
+     "t": "p",
+     "h": "Člověk prostě musí nutně vědět všechno. Přičemž klidně vsadím svoje boty (moje boty případně moc nestály), že takový Einstein taky nevěděl, že pro fotosyntézu rostliny nejčastěji využívají červenou a modrou část světelného spektra. Tak proč se to musíme učit my?"
+    },
+    {
+     "t": "p",
+     "h": "V našem vzdělávacím systému máme poměrně širokou škálu škol, ale jediná, která opravdu stačí na všechny základy, je ta mateřská. A mateřská se jí neříká nadarmo. Mateřská – matka moudrosti. Tato moudra ovšem mnoho lidí zanedbává. Svět by byl ale mnohem krásnější, kdyby se nad tím lidé trochu zamysleli."
+    },
+    {
+     "t": "p",
+     "h": "Třeba když nám paní učitelky opakovávaly, že se máme se vším dělit … Že se se mnou spolužák nechce dělit o bonbony ke svačině, by mě ještě tolik nemrzelo, ale kdyby se třeba můj budoucí šéf v práci chtěl trochu víc rozdělit o své vydělané peníze, nestěžoval bych si."
+    },
+    {
+     "t": "p",
+     "h": "Nebo když nám tehdá říkávaly, že si nemáme brát věci, jež nám nepatří … Rusko by se na to mohlo ve své situaci s Ukrajinou rozpomenout. Obecně nemůžu zapomenout na pravidlo s uklízením – např. když od moci u nás odešli komunisté, zanechali nám v ekonomice neuklizenou paseku. A co takové pravidlo s mytím rukou před jídlem a po jídle? Kdyby si na něj vzpomněl ten chlápek z Číny, který si dal k večeři netopýra,<br>tak bychom tu teď možná neměli<br>žádnou pandemii."
+    },
+    {
+     "t": "p",
+     "h": "Na obranu našeho školství uznávám, že si je potřeba jisté poznatky ze základní nebo i z té střední školy pamatovat, abychom mohli jako společnost vůbec fungovat. Jinak by neměl kdo pilotovat letadla, spravovat sprchové kouty nebo vymýšlet vakcínu proti nemoci, která vyvolala světovou pandemii. (V tomto bodě sice někteří namítnou, že lidstvu spíš škodíte, ale vzhledem k tomu, že se jedná spíš o ty, kdo s plechovkou piva sledují zápas Sparty s Baníkem, tak je nejde ani brát vážně.)"
+    },
+    {
+     "t": "p",
+     "h": "Zkrátka – učte se ve škole převážně věci, které vás zaujmou, ale hlavně nesmíte zapomínat na všechna základní moudra, co jste se naučili ve školce!"
+    }
+   ],
+   "id": "vsechno-co-opravdu-potrebuji-znat-jsem-se-naucil-v-materske-"
+  },
+  {
+   "nazev": "Je ministr zdravotnictví **introvert či sociopat?**",
+   "podtitul": "",
+   "rubrika": "POSTŘEHY",
+   "autor": "Daniel Křístek (2. A)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Jsme hybridní lidstvo. Je to tak. Třeba právě teď mě pohání myšlenka dobré známky (dobrá je pro mě výborná), ale zároveň také voda na mém stole. Jsem hybridní kluk. Je to tak.",
+   "strana": 13,
+   "konec": 13,
+   "bloky": [
+    {
+     "t": "p",
+     "h": "Nicméně jsem tu vůbec nemusel být. V dnešní době totiž lze ležet doma v posteli a pracovat na naprosto totožné práci – tomuto dechberoucímu zázraku se říká distanční výuka."
+    },
+    {
+     "t": "p",
+     "h": "Jak by podotkl Milan Cais: „Většina z nás se někdy ocitla v menšině, ale těch, co jdou s většinou, je menšina.“ Dle tohoto vzoru i já se ocitl na celý jeden rok doma. Potom se vrátím do školy a mluví se o tzv. hybridní výuce. V podstatě to funguje, jako když střídáte Tomáše Řepku – pošlete ho do hry, ale on se vám stejně za chvilku vrátí."
+    },
+    {
+     "t": "p",
+     "h": "Tento styl výuky vychází ze stereotypu hádky „Na co se půjde do kina?“. Vy chcete jít na horor, jenže právě v tu chvíli běží i nejnovější romantická komedie s Adamem Sandlerem, a tak jdete nejdřív na půlku hororu a potom a potom vás odtáhnou o sál dál vedle na doposud „nejkrásnější rokomedii, co jste kdy viděl“ (odhadem mají na ČSFD tak 49 %). Posléze zjistíte, že obojí byl vlastně jeden a tentýž žánr a že popcorn na dívčím filmu obsahuje více soli. A přesně takhle funguje hybridní výuka."
+    },
+    {
+     "t": "p",
+     "h": "Po týdnu doma se vracím do školy rychle vyndat všechny mandarinky, se kterými jsme měli s klukama magické plány. Zjišťuji, že na každý den vychází tak tři testy. Po náročném pětidenní následuje opět učení se přes počítač. Když to vezmu kolem a kolem, jaké to má vlastně výhody? Dobrá, nekřivím si záda, ale na druhou stranu mi chybí sociální kontakt, bolí mě oči a zhlédl jsem už všechny díly Dr. House. A tam jsem se dozvěděl, na kolik různých nemocí mohu umřít – a to mě děsí. Nechci být hybridní člověk. Je to tak."
+    }
+   ],
+   "id": "je-ministr-zdravotnictvi-introvert-ci-sociopat"
+  },
+  {
+   "nazev": "Rozhovor s **Martinem Jágrem**",
+   "podtitul": "",
+   "rubrika": "ROZHOVOR",
+   "autor": "Klára Marková (4. A)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "V době, kdy byly SMS od KHS na denním pořádku, jsem se přes Meet spojila s panem profesorem Martinem Jágrem. Povídali jsme si o vývoji pandemie v čase a také o hybridní výuce. Jsou plošné uzávěry a posílání zdravých lidí do karantény opravdu řešením? Má doba covidová pouze mínusy? Odpovědi na tyto otázky a mnohem více se dozvíte po přečtení tohoto rozhovoru.",
+   "strana": 14,
+   "konec": 17,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/07-1.jpg",
+     "popis": "",
+     "w": 866,
+     "h": 1300
+    },
+    {
+     "t": "h",
+     "h": "Jak vnímáte pandemii z hlediska biologa?"
+    },
+    {
+     "t": "p",
+     "h": "Já půjdu trošičku proti vládní doktríně. Dle mého názoru to, co vše vyřadilo z normálního chodu nebyl covid, ale reakce vlád na covid. Nechci covid bagatelizovat a tvrdit, že to byla běžná rýmička. Samozřejmě jako každá nemoc i tato nemoc měla své oběti. Myslím si, že prvotní reakce řady vlád, včetně té naší, byla přehnaně panická. Lockdowny byly příliš tvrdé, příliš dlouhotrvající a příliš restriktivní, a to pro minimální benefit."
+    },
+    {
+     "t": "h",
+     "h": "Naučíme se s covidem žít?"
+    },
+    {
+     "t": "p",
+     "h": "Ano naučíme. Nic jiného nám nezbyde. Viry ze světa nemizí, respektive mizí velmi vzácně. Co se jednou někde vyvinulo, to už bude nadosmrti kolovat v populaci. Postupně se virus a hostitel naučí koexistovat tak, aby oba byli schopni dále přežít."
+    },
+    {
+     "t": "h",
+     "h": "Budou i do budoucna přicházet jedna masivní vlna za druhou?"
+    },
+    {
+     "t": "p",
+     "h": "Jsem přesvědčený, že se už pandemické vlny, jaké jsme tu zažili, opakovat nebudou. Nezáleží ovšem jen na epidemiologické situaci. Důležitou roli hraje i postoj politiků k dané situaci. Všichni si určitě vzpomínají na stav, kdy vláda všechno zavírala, lidem nedovolila jít do práce a dětem do školy, v situaci, kdy bylo 300 nakažených denně. To byla ta úplně první vlna. S tím, co víme dnes, se asi všichni shodneme na tom, že ta čísla byla směšná, a že to opatření tedy bylo naprosto nepřiměřené."
+    },
+    {
+     "t": "h",
+     "h": "Jaký máte názor na očkování?"
+    },
+    {
+     "t": "p",
+     "h": "Jsem jednoznačně pro očkování. Nejsem proti každému a nepovažuji za svého oponenta kohokoliv, kdo se očkovat nechat nechce. Myslím ale, že mi záleží na tom, z jakého důvodu člověk očkování odmítá, přičemž jsou argumenty validní a jsou argumenty stupidní. Chápu argumenty lidí, kteří očkování odmítají z důvodu, že se bojí o své zdraví nebo z důvodů, že vakcína není dostatečně vyzkoušená, že byla vyvíjena příliš narychlo. Přiznám se, že ale nechápu lidi, kteří vakcínu odmítají z důvodů čistě principiálních, jako nežijeme v totalitě – mě nebude nikdo nic nařizovat, nikdo mi nemá právo nutit očkování. Toto mi přijde naprosto zcestné. Troufnu si říct až absurdní. Koneckonců v České republice existuje, tuším, asi šest dalších povinných očkování. Je zajímavé, že ta antivaxerům nevadí. Nevím, proč skutečnost, že přibyde sedmé, je najednou podle nich totalita, když těch předchozích šest nebyla."
+    },
+    {
+     "t": "h",
+     "h": "Proč je v České republice malá proočkovanost? V čem je podle Vás hlavní problém?"
+    },
+    {
+     "t": "p",
+     "h": "Je to složitá otázka, na kterou se nedá odpovědět úplně triviálně. Když se podívám i do zahraničí, vidím jistou souvislost mezi procentem naočkovaných lidí na straně jedné a mezi politickou situací na straně druhé. Stejně tak mezi státy, které mají docela mizernou proočkovanost patří i Rusko. Já mám zkrátka pocit, že to možná jde ruku v ruce s tím, jak lidé důvěřují své vládě a nějak si důvěru ve vládu promítají i do důvěry ve vakcínu a v navržená opatření. Totéž souvisí i s dodržováním samotných opatření. Nevím, jestli je to jenom tím, ale myslím si, že možná fakt, že poslední vláda opravdu nebyla mezi lidmi zrovna populární, mohlo mít i vliv na to, že lidé nebyli ochotní dělat cokoliv, co jim tahle vláda radila. V průzkumech se běžně ukazovalo, že 70 % občanů vládě nevěří a nepodporuje ji."
+    },
+    {
+     "t": "h",
+     "h": "Jsou pro vás a učitele obecně srozumitelná proticovidová opatření týkající se výuky ve školách?"
+    },
+    {
+     "t": "p",
+     "h": "Nejsou. Nevyznáme se v tom. Čtyřikrát do týdne chodíme za panem profesorem Bártou nebo za někým jiným, aby nám to vysvětlil."
+    },
+    {
+     "t": "h",
+     "h": "Myslíte si, že má tzv. hybridní výuka smysl?"
+    },
+    {
+     "t": "p",
+     "h": "Hybridní výuka smysl má, pakliže alternativou je, že nebude probíhat nic a že bude ta část třídy, která je doma, prostě odříznutá. Nese to s sebou každopádně různá úskalí."
+    },
+    {
+     "t": "h",
+     "h": "Jaká úskalí máte na mysli?"
+    },
+    {
+     "t": "p",
+     "h": "Hodina je kratší z důvodu instalace potřebného technického vybavení. Práce je pomalejší. Z metodického hlediska hodina bude chudší."
+    },
+    {
+     "t": "h",
+     "h": "Za jaké situace se přeci jen do hybridní výuky vyplatí jít?"
+    },
+    {
+     "t": "p",
+     "h": "Troufám si říct, že v případech, jako jsme zažívali v posledních dvou týdnech (období cca od 24. 1. do 4. 2. 2022, pozn. red.), kdy ve třídě mělo být 30 dětí a ono jich tam sedělo 7, zbytek byl v karanténě, tak hybridní výuka jednoznačně za to stojí. Domnívám se, že varianta hybridní výuky, je-li technicky proveditelná, má pořád rozhodně lepší výsledky, než když bych učil 7 lidí s plným vědomím toho, že zbylých 23 to, co říkám, neuslyší."
+    },
+    {
+     "t": "h",
+     "h": "V čem se liší příprava na on-line hodinu od přípravy na klasickou hodinu ve třídě?"
+    },
+    {
+     "t": "p",
+     "h": "S dovolením bych si dovolil jedno malé rýpnutí. Ona totiž nikdy žádná příprava neproběhne. V uplynulých týdnech se nám opakovaně stalo, že jsme to, že budeme učit hybridně, zjistili až ve chvíli, kdy jme vstoupili do učebny. Očekávali jsme, že v učebně bude sedět například 15 žáků, ale zjistili jsme, že tam sedí 3. To jsme dopředu nevěděli. Někdy to byla vyloženě improvizace."
+    },
+    {
+     "t": "h",
+     "h": "Jak se na hodinu připravíte, pokud o ní dopředu víte?"
+    },
+    {
+     "t": "p",
+     "h": "V případě, že to vím dopředu, tak příprava samozřejmě zahrnuje skenování některých materiálů, aby se daly studentům promítat na monitor počítače v případě, že dané materiály studenti nemají k dispozici doma, nebo že nemají tiskárnu, na které by si je vytiskli. Zahrnuje to stahování různých audiotracků. teď mluvím o jazyku."
+    },
+    {
+     "t": "p",
+     "h": "Například audiotracků z cédéček, aby se to dalo studentům nasdílet do učebny a aby si je mohli pustit. A samozřejmě, i když je to v jazyce poněkud nepříjemné, se musí zredukovat metodické postupy, které vyžadují práci ve dvojicích nebo nějakou diskuzi na dané téma, protože to se tímto stylem nedá dost dobře dělat."
+    },
+    {
+     "t": "h",
+     "h": "Stalo se Vám často, že jste přišel do třídy, kde jste našel pouze dva, tři studenty?"
+    },
+    {
+     "t": "p",
+     "h": "Ano stalo. V posledních týdnech se to dělo. Stávalo se to opakovaně. Situace, kdy ve třídě byla přítomna méně než jedna polovina, jedna třetina žáků, se děla prakticky každodenně. Můj absolutní rekord je, že jsem zažil hodinu s jedním žákem. Ve třídě seděl jeden jediný poslední přeživší a všichni ostatní byli odesláni do karantény."
+    },
+    {
+     "t": "h",
+     "h": "Kdy byla, co se karantén týče, podle Vás situace nejhorší?"
+    },
+    {
+     "t": "p",
+     "h": "Myslím, že nejhorší to bylo asi před dvěma a půl, třemi týdny. Někdy v polovině ledna."
+    },
+    {
+     "t": "h",
+     "h": "Myslíte si, že dlouhodobě trvající online výuka zásadně znevýhodnila letošní maturanty oproti maturantům, kteří celé studium absolvovali prezenčně?"
+    },
+    {
+     "t": "p",
+     "h": "Jako řada otázek, tak i tato nemá jednoznačnou odpověď. Liší se to student od studenta. Znám jeden takový bonmot: Kdo chce, ten si cestu najde, a kdo nechce, ten si najde výmluvu. Alespoň co můžu mluvit za sebe, protože já mám svědomí čisté. Vážně jsem učil, co to dalo. Všechno jsem probíral a opakoval. Dělal jsem kvízy a pracovní listy a podobně. Dělal jsem vážně všechno, co šlo. Myslím, že kdo chtěl a měl tu vnitřní disciplínu a snažil se, tak připraven být může. Nebudu říkat, že tam vůbec žádné dopady nejsou, ale troufám si říct, že byly minimalizovány tak, jak to šlo. Na druhou stranu nepopírám, že jsem měl i žáky, u nichž jsem měl pocit, že ten minulý rok nebo jeho valnou část „proflákali“. Tam se potom samozřejmě ten propad dá očekávat. Myslím si, že pokud mají tito lidé dostatečnou míru sebereflexe, tak musejí uznat, že si za to mohou sami."
+    },
+    {
+     "t": "h",
+     "h": "Myslíte si, že si z této mimořádné doby odneseme nějaké plusy do budoucna?"
+    },
+    {
+     "t": "p",
+     "h": "Jistě, spousta rodičů koupila dětem notebooky a tablety, což by se jinak nestalo. To byl samozřejmě vtip. Pozitivní dopady určitě jsou. Určitě tu budou nějaké posuny v oblasti používání digitálních technologií. Já se přiznám, že jsem o službě Meet před lockdownem vůbec neslyšel. Neměl jsem tušení, jak se to používá. Spoustu věcí jsme se i my učitelé museli učit za pochodu. Řadu z toho, co jsme se naučili, jsme se leckdy rozhodli používat i dál. Například já jsem si během posledního roku a půl docela zvykl na on-line učebny. Přestože už jsme normálně ve škole, tak je stále používám k zadávání úkolů, ke sdílení prezentací a pracovních listů pro studenty. Mám pocit, že se tento systém docela osvědčil."
+    },
+    {
+     "t": "h",
+     "h": "Co bylo podle Vás na situaci během minulého roku a půl nejhorší?"
+    },
+    {
+     "t": "p",
+     "h": "Mně by ani nevadila tak ta forma, že člověk sedí sedm hodin u počítače, i když i to už pro člověka muselo být vysilující. Mně na celé té anabázi posledního roku a půl hlavně vadily ty lockdowny a to omezování setkávání se. Myslím si, že spousta lidí z toho dodneška má psychické problémy, deprese a pocity úzkosti a podobně. To není z distanční výuky samozřejmě. Je to kvůli tomu, že měli osm měsíců trvající samotku, což mimochodem ve vězení je považováno za trest ke zlomení vězňů. To si tehdy ale vláda neuvědomila."
+    },
+    {
+     "t": "h",
+     "h": "Čeká nás další lockdown?"
+    },
+    {
+     "t": "p",
+     "h": "Možná jsem optimista. Doufám, že to, co se tady odehrávalo v posledním roce, už nás znovu nečeká. To, že budou přicházet nové vlny covidu, to prostě budou a budou přicházet ještě pár let. Potom už z toho budou slabší vlny. Zhruba takové, jako jsou ty chřipkové, které také přijdou od nepaměti každou zimu. S virem se budeme muset sžít. To nás určitě čeká. Přijde doba, kdy počet nemocných bude vyšší a kdy možná se někomu někde nařídí nosit respirátory a nedej bože, to bych si nepřál, ale nemohu to vyloučit, možná bude doba, kdy začne hygiena zase otravovat a trasovat. To se stát může. Snad už máme plošné lockdowny za sebou. Koneckonců i moderní vědecké výzkumy od Evropy přes Ameriku po Asii, které zkoumaly dopady plošných lockdownů poměrně jasně dokázaly, že lockdowny nebyly efektivní. Dokázaly, že plošné zavírání stejně ničemu nepomohlo a nic nevyřešilo. Doufám, že už si to vlády uvědomují a že už se znova touto cestou nepůjde."
+    },
+    {
+     "t": "h",
+     "h": "Co si myslíte, že by bylo místo lockdownů v boji s covidem opravdu efektivní opatření?"
+    },
+    {
+     "t": "p",
+     "h": "Problém je s tím, že takové opatření se nedá udělat. Pakliže máte nakažlivý virus a chcete, aby se nešířil, můžete udělat opravdu jedinou věc, a to, aby se lidé nepotkávali. To je ale tyranské. Pokud se lidé budou potkávat, pak se nemoc bude šířit. V takovém případě máte jedinou možnost, a to sice nechat efektivně naočkovat všechny, kteří o to stojí, aby byli jakž takž chráněni. Potom už je to prostě jenom součást života. Tak jako ta chřipka. Rozhodně si myslím, že posílat lidi do karantén, přestože netrpí žádnými příznaky, cesta není. Karanténa už z definice vždy byla pro nemocné jedince."
+    },
+    {
+     "t": "h",
+     "h": "Chtěl byste něco vzkázat studentům?"
+    },
+    {
+     "t": "p",
+     "h": "Řekl bych alespoň jednu věc. Jestli nás poslední roky něco naučily, tak že nic z toho, co se ve škole děje a co ve škole zažíváme zjevně nemůžeme považovat za samozřejmé. Kdykoliv a bez varování nám to totiž může být odňato. Všichni bychom si společně měli vážit toho, co máme, že to jakž takž funguje a doufat, že nám to vydrží a bude fungovat i nadále. Z toho, čím jsme si prošli, si máme odnést ne ty šrámy na duši, ale to ponaučení a ty nové dovednosti."
+    }
+   ],
+   "id": "rozhovor-s-martinem-jagrem"
+  },
+  {
+   "nazev": "Obsáhlý rozhovor s hvězdičkou českého cyklokrosu **Kristýnou Zemanovou**",
+   "podtitul": "",
+   "rubrika": "ROZHOVOR",
+   "autor": "Karel Schamberger (1. A)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Kristýna Zemanová je česká cyklokrosařka závodící od roku 2019 za mladoboleslavský Brilon Racing Team. V cyklokrosové sezoně 21/22, první po přestupu z juniorek, jasně dominovala v domácím poháru, když ve čtyřech závodech vyhrála a ve dvou dojela čtvrtá.",
+   "strana": 18,
+   "konec": 21,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/08-1.jpg",
+     "popis": "",
+     "w": 1300,
+     "h": 865
+    },
+    {
+     "t": "p",
+     "h": "Roli favoritky potvrdila na Mistrovství ČR v cyklokrosu 2022 v Kolíně a získala svůj první titul mezi dospělými. Letos v lednu byla na MS ve Fayetteville v USA a přivezla úžasné 7. místo v kategorii do 23 let."
+    },
+    {
+     "t": "p",
+     "h": "<i>Osmnáctiletá Kristýna Zemanová brala na MS v USA v kategorii U23 velmi slušné 7. místo, nejlepší české umístění. Kristýna Zemanová, česká šampionka v seniorské kategorii, zaostala o více než dvě minuty za Puck Pieterseovou, která vyšla vítězně ze souboje tří nizozemských jezdkyň. Ve finiši devatenáctiletá Pieterseová těsně porazila Shirin van Anrooijovou. Bronz získala Fem van Empelová, která projela cílem se ztrátou deseti sekund. (celý závod 46 minut).</i>"
+    },
+    {
+     "t": "h",
+     "h": "Kristýno, Ty jsi letos zvítězila v mnoha závodech, a to vyvrcholilo titulem Královna cyklistiky v cyklokrusu za rok 2021. Jak moc jsi to v našlapané cyklokrosové konkurenci čekala?"
+    },
+    {
+     "t": "p",
+     "h": "Popravdě, protože jsem vlastně přestupovala do elitní ženské kategorie a říkala jsem si, jestli budu jezdit do 10. místa, tak to bude super. A hned na prvním závodě se to nějak prolomilo, začala jsem jezdit okolo toho 4. místa, přišly ty vítězství, takže já jsem to vlastně vůbec nečekala, a kdyby mi někdo před sezónou řekl, že to bude probíhat takhle, tak bych mu vůbec nevěřila."
+    },
+    {
+     "t": "h",
+     "h": "Kristýno, jak ses v USA aklimatizovala po příletu?"
+    },
+    {
+     "t": "p",
+     "h": "Naštěstí to šlo docela rychle. Musím říct, že ten posun 7 hodin byl docela náročný, ale do 3 dnů jsem se s tím srovnala a dalo se tam normálně fungovat. Horší to pak bylo zpátky, ale to už naštěstí o nic nešlo, takže se to dalo v klidu dospat."
+    },
+    {
+     "t": "h",
+     "h": "Kristýno, Ty jsi skončila na na 7. místě v kategorii U23, bylo něco, co Tě na trati překvapilo, nebo se vše odehrálo podle plánu?"
+    },
+    {
+     "t": "p",
+     "h": "Tak ta trať byla strašně hezká, byla specifická tím, že taková tady v Evropě ani v Česku prostě není, i když se všichni ptali, k čemu bych to přirovnala, tak to se přirovnat úplně nedá. Ta trať byla prostě úplně jiná, než jsme zvyklí, a byla strašně zajímavá a průběh toho závodu jsem asi takhle čekala, protože ty tři Holanďanky jsou takhle odskočené od zbytku startovního pole, takže jsem tak nějak věděla, že ten medailový boj bude mezi nimi. Věděla jsem, že do boje zasáhnou Francouzky, a i místní Američanky, takže ten závod se vyvíjel, tak jak jsem očekávala, a tím, že jsem ten závod odjela s jednou reprezentantkou USA, tak jsem si ten závod i hrozně užila, atmosféra byla opravdu úžasná."
+    },
+    {
+     "t": "h",
+     "h": "Poslední otázka k Fayetteville. Jaké vztahy jsi měla na MS se soupeřkami?"
+    },
+    {
+     "t": "p",
+     "h": "Tak s některými se znám, s některými ne. Ty Holanďanky jsou takové obyčejné závodnice, jsou to vzory, protože jejich jména jsou pojmy v cyklistice. A co se týče třeba té Američanky, tak s tou jsem si ještě dlouho po závodě psala, byla hrozně fajn, taková milá. Moc se s těmi holkami neznáme, ale většina z nich je opravdu fajn."
+    },
+    {
+     "t": "h",
+     "h": "Prachatická rodačka Kateřina Nash, trvale žijící v USA, se rozloučila s cyklokrosem na mistrovství světa 13. místem. Jak moc dobře Kateřinu znáš a je možné, že před sebou momentálně vidím další budoucí olympioničku?"
+    },
+    {
+     "t": "p",
+     "h": "Vzhledem k tomu, že cyklokros na olympiádě ještě není, i když to vypadá, že se teď už snad zařadí, tak já bych samozřejmě byla ráda, kdyby olympiáda v cyklokrosu byla…"
+    },
+    {
+     "t": "p",
+     "h": "Kateřina tedy byla na letních i zimních olympijských hrách, přesněji na ZOH v běhu na lyžích a v létě pochopitelně na kole."
+    },
+    {
+     "t": "h",
+     "h": "Kristýno, Ty jsi jednu dobu uvažovala o konci kariéry, kdy jsi po krátkém váhání věděla, že bez sportu to nepůjde a zůstala jsi u cyklokrosu. Jak moc tě to posílilo?"
+    },
+    {
+     "t": "p",
+     "h": "Hrozně mě to posílilo. Já jsem vlastně před dvěma lety prodělávala spoustu nemocí a celkově takovou krizi, kdy mě už kolo nenaplňovalo, respektive závody mě nenaplňovaly tak jako dřív, a chtěla jsem opravdu skončit, ty závody mě netěšily a už jsem se na ně netěšila tolik jako předtím, ale paradoxně mě ty nemoci pomohly a nakoply mě, protože jsem zjistila, že kdybych nejezdila na kole, tak vlastně nemám co dělat, takže kdyby se to takhle tenkrát nesemlelo, tak bych na kole možná už nejezdila."
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/08-3.jpg",
+     "popis": "",
+     "w": 1300,
+     "h": 974
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/08-4.jpg",
+     "popis": "",
+     "w": 1300,
+     "h": 865
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/08-5.jpg",
+     "popis": "",
+     "w": 1300,
+     "h": 730
+    },
+    {
+     "t": "h",
+     "h": "Nemůžu se nezeptat na problémy s kolenem. Jak momentálně zvládáš tréninky?"
+    },
+    {
+     "t": "p",
+     "h": "Naštěstí se mě dostalo dobré zdravotnické pomoci a všechno dobře dopadlo. Koleno je v pořádku, vůbec ho necítím a já teď doufám, že dokonce února budu mít volno. A pak do března budu moct normálně trénovat bez omezení."
+    },
+    {
+     "t": "h",
+     "h": "A u té síly zůstaneme, respektive se koukneme na tvůj tréninkový plán. Ty máš ráda trénink a o to víc, když je vytrvalostní a dlouhý, ráda si projíždíš různá města a tratě."
+    },
+    {
+     "t": "h",
+     "h": "Kdy ses do této fáze těšení se na trénink dostala?"
+    },
+    {
+     "t": "p",
+     "h": "Tak když jsem byla mladší, tak jsem všeobecně tréninky neměla ráda. Když byly dlouhý, krátký, nikdy mě to nebavilo. Když začala karanténa a měli jsme volnější režim co se týče školy, tak jsem začala hodně jezdit na silničním kole, začala jsem objevovat různý místa, města a tratě, který jsem třeba dosud neznala, a ty tréninky se rázem protáhly a mě to začalo hrozně bavit, takže já se od téhle doby na každý trénink těším, protože jsem třeba pět hodin venku a vidím spoustu nových míst."
+    },
+    {
+     "t": "h",
+     "h": "Jsi taky studentka našeho gymnázia v Mladé Boleslavi. Jak zvládáš školu a kolo zároveň?"
+    },
+    {
+     "t": "p",
+     "h": "Tak určitě je to náročné, ale naštěstí se mi povedlo dostat individuální plán a ten mi to tedy dost ulehčuje a musím říct, že i zdejší profesoři mi pomáhají, když tu třeba zrovna nejsem. Takže vždycky, když tu dlouho nejsem, tak tu pro mě jsou."
+    },
+    {
+     "t": "h",
+     "h": "Přejděme k českým závodům. Ty jezdíš domácí závody, které máš v oblibě, a patří do nich domácí Mladá Boleslav a její okolí, například Jabkenický závod, kde jsi v dětství strávila hodně času u prarodičů?"
+    },
+    {
+     "t": "p",
+     "h": "Jabkenice určitě, tuhle vesnici mám velmi ráda – to je určitě jedna z mých nejoblíbenějších tratí, ale bohužel teď to vypadá, že se už v Jabkenicích závodit nebude, protože už nejsou sponzoři a organizátor to už nechce dělat. Co se týče boleslavské tratě, tak ta nepatří úplně mezi nejoblíbenější, ale určitě je to zajímavý závod, kdy ten závod je vlastně jen po louce a trať je hodně rovinatá, takže to určitě taky není špatný závod."
+    },
+    {
+     "t": "h",
+     "h": "Jak moc se domácí závody liší od těch v Nizozemsku nebo Belgii, protože vím, že Radek Beneš, člověk v cyklokrosu a vůbec u kol na správném místě, stavitel tratí a organizátor závodů, se zrovna v Jabkenicích vždy snaží co nejvíce přenést zahraniční tratě, vylepšené a vyšperkované."
+    },
+    {
+     "t": "p",
+     "h": "Ano to je pravda. V poslední době se mnoho organizátorů snaží připodobnit těm ve světě, což se asi daří, řekla bych. Bohužel ty závody probíhají úplně jinak tady než tam. Tady se buď nezávodí a jede se poslední dvě kola a nic moc se neděje, anebo člověk jede sám, takže ten závod je nezajímavý, kdežto v Holandsku, nebo v Belgii se od výstřelu prostě jede úplně naplno a vůbec se nečeká, ale já v těch domácích závodech, když jsem sama, tak se opravdu snažím jet naplno, protože jen to mě posune."
+    },
+    {
+     "t": "h",
+     "h": "Kristýno, na závěr poslední otázka - jsi rozhodnutá, jaké jsou Tvoje plány do budoucna? Nizozemsko, Belgie, nebo se cyklokros upozadí a ty zůstaneš v České republice?"
+    },
+    {
+     "t": "p",
+     "h": "Tak s cyklokrosem zatím končit vůbec nechci, protože po té sezóně jsem teď namotivována do těch dalších, a byla by to hrozná škoda, kdybych skončila. Samozřejmě příští rok mě čeká maturita, takže teď to kolo musí jít trochu, trochu dozadu, ale já pevně doufám, že to půjde skloubit dohromady, a kdybych se pak dostala na vysokou školu, tak to se dá studovat dálkově - a co se týče nabídek, tak ty jsou, ale shodli jsme se s rodiči, že do maturity zůstaneme v České republice. Pro nahraný videopodcast na YouTube nahraj QR kód."
+    },
+    {
+     "t": "h",
+     "h": "Kristýně moc děkuji a přeji jí mnoho úspěchů do dalších závodů!"
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/08-2.jpg",
+     "popis": "",
+     "w": 566,
+     "h": 566
+    }
+   ],
+   "id": "obsahly-rozhovor-s-hvezdickou-ceskeho-cyklokrosu-kristynou-z"
+  },
+  {
+   "nazev": "**Od vyššího** k nižšímu",
+   "podtitul": "",
+   "rubrika": "REPORTÁŽ",
+   "autor": "Komárková, Kutilová, Kopejsková, Sodomková, Kulinová (6. O)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "„K vyšším principům“ stálo roku 1942 na tablu studentů sexty příbramského gymnázia. Přestože oni neměli šanci vyšší princip najít, my jsme se ho o sedmdesát let později vydali v jejich stopách hledat. Místo nahoře jsme ale skončili (v) dole.",
+   "strana": 22,
+   "konec": 23,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/09-1.jpg",
+     "popis": "Ševčinský důl – Spontánně se poté ještě vydáváme do hlubin samotného dolu.",
+     "w": 1111,
+     "h": 831
+    },
+    {
+     "t": "p",
+     "h": "Všichni se 10.ledna scházíme ve třídě a otestujeme se. Po negativním výsledku všech účastníků už konečně můžeme vyrazit. Tak se za doprovodu filmu „Vyšší princip“ vydáváme na zdlouhavou cestu do Příbrami."
+    },
+    {
+     "t": "p",
+     "h": "Po příjezdu se nadšeně rozdělujeme na předem domluvené menší skupinky a vybíháme za dobrodružstvím. Aplikace pojmenovaná po již notoricky známém filmu „Vyšší princip“ ukazuje náš první cíl. Napjatě sledujeme směr šipky a postupně ubývající metry, až se dostáváme k prvnímu bodu na mapě spojenému s příběhem příbramských studentů – hostinci U Bílé husy pod Svatou Horou. Vyplníme úkol a pokračujeme dál. Stejně tak nás aplikace provází po zbytku Příbrami, a my tak máme šanci prohlédnout si další krásná místa jako Svatou Horu, Svatohorské schody, zámeček Ernestinum nebo kostel sv. Jakuba Staršího. Časem narážíme na menší komplikace, kterými se ale nenecháme zastavit. Kompas totiž často ukazuje, kam nemá, a zadané otázky občas nejsou jasně formulované. Přesto hru úspěšně dokončujeme, pro což ztrácíme důkaz v moment, kdy se nám aplikace z ničeho nic vypíná a odmítá ukázat celý náš postup. Ó, né!"
+    },
+    {
+     "t": "p",
+     "h": "Lehce zklamáni se vydáváme za zaslouženým odpočinkem a jídlem. Zklamání o to více roste, když nacházíme v kavárně všechna místa obsazena mimo jiné i našimi drahými profesory. Sbíráme tedy všechny zbylé síly a rozhořčeně jdeme zpátky do ulic Příbrami, místo vyššího principu už ale hledáme jen posezení a něco k snědku."
+    },
+    {
+     "t": "p",
+     "h": "Lov na kavárnu se vydařil a my se s plnými žaludky a lepší náladou vracíme do autobusu. Po krátké projížďce jsme v našem dalším cíli. Uvědomujeme si však, že Ševčinský důl opravdu není důl Anna, a tak se za nepříznivých podmínek počasí pěšky přesouváme. Když konečně dorazíme do správného dolu a hlavně tepla, vyslechneme si zajímavou přednášku o skutečném příběhu Vyššího principu od ředitele muzea. Spontánně se poté ještě vydáváme do hlubin samotného dolu. Rozdělíme se do dvou skupin a vyčkáváme, než se vláček rozjede. Po asi 200 metrech dobrodružné jízdy doprovázené všemi možnými výkřiky a zvuky traumatizováni vystupujeme. Nakonec máme možnost nahlédnout do jámy Prokop, jedné z nejhlubších šachet ve střední Evropě. Se strachem znovu nastupujeme do hrůzného viklajícího a rozpadajícího se vláčku a doufáme, že přežijeme cestu zpět."
+    },
+    {
+     "t": "p",
+     "h": "Po návratu na povrch zemský už nás čeká jen koulovačka a cesta k autobusu. Tam se všichni uvelebíme a po náročném dnu se unavení vracíme zpět do Mladé Boleslavi."
+    },
+    {
+     "t": "p",
+     "h": "I přes všechny komplikace, únavu a časté otrávení, jsme si exkurzi užili, hlavně jako příležitost trávit společně čas. Těšíme se na další!"
+    }
+   ],
+   "id": "od-vyssiho-k-nizsimu"
+  },
+  {
+   "nazev": "Materiální sbírka **na pomoc Ukrajině**",
+   "podtitul": "",
+   "rubrika": "AKCE",
+   "autor": "",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "",
+   "strana": 23,
+   "konec": 23,
+   "bloky": [
+    {
+     "t": "p",
+     "h": "Vážení pedagogové, vážení studenti, spojili jsme se s vedením města a domluvili se na uspořádání materiální sbírky na pomoc Ukrajině i na našem gymnáziu. Bude se konat v laboratoři fyziky (učebna 102) od úterý 1. 3. do pátku 4. 3. vždy od 7:30 do 7:50 a následně od 11:30 do 13:25."
+    },
+    {
+     "t": "p",
+     "h": "Nosit můžete především:"
+    },
+    {
+     "t": "p",
+     "h": "trvanlivé potraviny<br>spací pytle, deky a další lůžkoviny<br>hygienické potřeby (speciálně ty pro ženy a děti) základní léky"
+    },
+    {
+     "t": "p",
+     "h": "Nenoste prosím<br>balené nápoje<br>stany"
+    },
+    {
+     "t": "p",
+     "h": "Zároveň pokud máte k dispozici banánové krabice, případně něco v tom smyslu, pomohly by nám i ty - pro převoz do hotelu Věnec, kde probíhá sbírka města. Pokud byste si s čímkoli nebyli jisti, neváhejte se ozvat, zároveň se prosím snažte informaci rozšířit i mezi další studenty. Děkujeme."
+    },
+    {
+     "t": "p",
+     "h": "Za Studentský parlament,<br>Markéta Lindáková, předsedkyně"
+    }
+   ],
+   "id": "materialni-sbirka-na-pomoc-ukrajine"
+  },
+  {
+   "nazev": "Kvantita **není kvalita!**",
+   "podtitul": "",
+   "rubrika": "SPORT",
+   "autor": "Karel Schamberger (1. A)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Je to půl roku poté, co skončily odsunuté letní olympijské hry v Tokiu, a další olympiáda proběhla na stejném kontinentu, jen 2093 km od sebe.",
+   "strana": 24,
+   "konec": 26,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/11-1.jpg",
+     "popis": "",
+     "w": 373,
+     "h": 341
+    },
+    {
+     "t": "p",
+     "h": "To je jako letět na dovolenou v Řecku, a ještě k tomu byste při tomto letu proletěli nad dějištěm minulých zimních olympijských her, nad Pchjongjangem. Samotné konání ZOH zaznamenalo vlny nevole a protestů kvůli porušování lidských práv v Čínské lidové republice, ale peníze jsou mocnější než lidská práva, proto se XXIV. ZIMNÍ OLYMPIJSKÉ HRY konaly právě v Pekingu."
+    },
+    {
+     "t": "p",
+     "h": "Česká republika s rekordním počtem účastníků na ZOH 2022 přivezla pouze 2 medaile."
+    },
+    {
+     "t": "p",
+     "h": "Poprvé v historii se stalo, že Česká republika odjela na ZOH s více než stočlennou výpravou. Počet účastníků však počet medailí nenavýšil, ba naopak počet medailí se razantně snížil. K počtu olympioniků zcela nepochybně přispěla ženská hokejová reprezentace, která se kvalifikovala na ZOH 2022, a tudíž bylo o 23 olympioniček více, a to z celkového počtu 114 závodníků dělá rozdíl přesahující historickou stovku sportovců."
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/11-2.jpg",
+     "popis": "",
+     "w": 665,
+     "h": 361
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/11-3.jpg",
+     "popis": "Zlatá Ester – Česká obojživelnice neměla na prkně konkurenci a v klidu si dojela pro nejcennější kov.",
+     "w": 666,
+     "h": 372
+    },
+    {
+     "t": "p",
+     "h": "Následující článek byl dokončen 17. 2. 2022, tedy 3 dny před zhasnutím olympijského ohně v Pekingu. Mohou se v něm tedy objevit mírné odchylky, ale většina by měla být shodná."
+    },
+    {
+     "t": "p",
+     "h": "Olympiáda v zajímavých číslech:"
+    },
+    {
+     "t": "p",
+     "h": "Peking podruhé hostí olympiádu, poprvé však tu zimní. Jednalo se o druhou olympiáda s covidem-19. Přibylo 7 nových disciplín. Češi měli zástupce v každém ze sportů. 5. ZOH pro Martinu Sáblíkovou. Dějiště byla rozmístěna do 3 míst v Číně. Účastnilo se téměř 2900 sportovců a celkem 91 zemí. Na zahajovacím ceremoniálu se zapojilo přes 3000 teenagerů. Celkem bylo rozděleno 109 sad medailí. Olympiáda v Číně měla údajně stát 82 miliard Kč, pro příklad – to by „zamázlo“ český státní dluh sedmadvacetkrát."
+    },
+    {
+     "t": "h",
+     "h": "Jistota Ledecká"
+    },
+    {
+     "t": "p",
+     "h": "Zlatá Ester Ledecká sice neobhájila double z Koreji, ale svoji úlohu splnila. Jedna z mála českých sportovkyň, která byla opravdu kladně hodnocena, a ještě aby ne! Česká obojživelnice neměla na prkně konkurenci a v klidu si dojela pro nejcennější kov. Ester následně nastoupila na lyžích a v super-g skončila na kvalitním 5. místě, kdy svah sjížděla hned jako druhá, takže neměla žádné informace o trati, a i tak zaostala jen o 0,43 vteřiny od dublu zlatých kovů. STR, jak se jí v Česku říká, ještě nastoupila ve sjezdu, kde si nevedla vůbec špatně, jen kdyby nepřišla chyba. Bylo to všechno, nebo nic, jak sama závodnice prozradila, a závod měla rozjetý výborně. Pak bohužel přišla chyba, kdy se jí zasekla lyže a div, že nespadla. Ledecká přesto sklidila obrovskou dávku přízně a podpory od fanoušků a ostatních závodnic. Jedna ze sjezdařek řekla „Na snowboarďáka dobrý, ne?“ Nakonec nás Ester naposledy napínala, když jela kombinaci sjezdu a slalomu, kdy celou republiku namlsala 2. místem ze sjezdu, a to jen o 0,01 vteřiny. Bohužel slalom není disciplína pro Ester, která i přes zranění ve sjezdu nastoupila, a nakonec to dalo úžasné, ale nepopulární bramborové 4. místo."
+    },
+    {
+     "t": "h",
+     "h": "Sáblíková na přesčase!"
+    },
+    {
+     "t": "p",
+     "h": "Tentokrát bronzová Martina Sáblíková z trati na 5000 metrů fantasticky zajela, když ještě v posledním našla zbytky sil a zrychlila. Neuvěřitelný výkon české rychlobruslařky, která znovu zachraňuje českou výpravu. Nutno dodat, že mnoho Čechů Martině po „bramborovém“ výkonu na 3000 metrů dlouhé trati nevěřilo, a tvrdilo, že na to „už nemá“. Legendární Martina se ale vzchopila a dosáhla neuvěřitelného výsledku. Aby toho nebylo málo, po závodě oznámila možnou účast na LOH 2024 ve Francii na kole. Martina toho má asi málo!"
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/11-4.jpg",
+     "popis": "",
+     "w": 1041,
+     "h": 690
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/11-5.jpg",
+     "popis": "Poslední náboj – Vytrvalostní závod mělo celkově nejvíc Češek rozjeto velmi dobře. Markéta Davidová měla výborně rozjetý závod, kde olympijské zlato zhatil poslední vystřelený náboj Bronzová Martina Sáblíková – Tentokrát z trati na 5000 metrů fantasticky zajela, když ještě v posledním našla zbytky sil a zrychlila.",
+     "w": 1300,
+     "h": 724
+    },
+    {
+     "t": "h",
+     "h": "Smutná hrdinka Davidová"
+    },
+    {
+     "t": "p",
+     "h": "Jedna z největších českých nadějích v biatlonu bohužel vyhasla. Vytrvalostní závod mělo celkově nejvíc Češek rozjeto velmi dobře. Markéta Davidová měla výborně rozjetý závod, kde olympijské zlato zhatil poslední vystřelený náboj a šance zase až za čtyři roky. Sama Davidová po závodě řekla: „Poslední ránu nedává jen blbec, ale pokusím se z toho poučit.“ Český biatlon byl momentálně v personální obměně, a to bylo v Pekingu znát. Česká „MAKULE“ pak už nepřidala lepší výsledek a z her odjíždí s 6. místem."
+    },
+    {
+     "t": "h",
+     "h": "Bankéři Paulovi pobláznili Česko curlingem!"
+    },
+    {
+     "t": "p",
+     "h": "V kategorii smíšených družstev v curlingu slavili premiéru na ZOH manželé Paulovi a byla z toho důstojná premiéra. Česká dvojice pobláznila zametáním celou Českou republiku. Když manželé Paulovi dokázali projít přes hostující Norsko a USA, přišla bohužel rána od Kanady a sen o medailové pohádce se náhle rozplynul, ale že by pohádka neměla šťastný konec? Ale jistě že měla - při utkání o 5. místo zvítězili nad domácí Čínou."
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/11-6.jpg",
+     "popis": "Manželé Paulovi – Česká dvojice pobláznila zametáním celou Českou republiku. Ženský hokej – Holky začaly výborně, když poprvé o sobě dala vědět vlajkonoška Alena Mills, která byla kapitánkou české reprezentace.",
+     "w": 1300,
+     "h": 829
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/11-7.jpg",
+     "popis": "",
+     "w": 1300,
+     "h": 580
+    },
+    {
+     "t": "h",
+     "h": "České lvice poprvé na ZOH!"
+    },
+    {
+     "t": "p",
+     "h": "Ženský hokej se dočkal taktéž jako curling neuvěřitelného obdivu, když se Češky probojovaly přes Norsko, Polsko a Maďarsko a mohly se těšit z finálového turnaje v Pekingu. Holky začaly výborně, když poprvé o sobě dala vědět vlajkonoška Alena Mills, která byla kapitánkou české reprezentace. Reprezentantky pak vstoupily pravou nohou do turnaje, když porazily domácí Čínu a následně Švédsko, pak bohužel ale přišel neoblíbený soupeř, a to jak mužské, tak ženské reprezentace. S Dánskem přišla prohra. S Japonskem sice také, ale až v prodloužení. V následném play-off holky dostaly USA, které je, i po srdnatém výkonu, dokázaly porazit. Úspěchem také je, že se gólmanka Peslarová dostala do All star týmu."
+    }
+   ],
+   "id": "kvantita-neni-kvalita",
+   "uvodka": "obrazky/cislo/21/11-2.jpg"
+  },
+  {
+   "nazev": "**Ztuhlé** jak obecenstvo, tak herec",
+   "podtitul": "Aneb ani čtrnáctého února permafrost nepookřál",
+   "rubrika": "SLOVA STANISLAVA ZELENÉHO",
+   "autor": "Stanislav Zelený",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "",
+   "strana": 27,
+   "konec": 27,
+   "bloky": [
+    {
+     "t": "p",
+     "h": "Valentýn ve mně neevokuje pogrom, ani špatně vyskloňovanou ruštinu. Hercův dmoucí se hrudník je po třech hodinách biblického patosu a reprodukované hudby značně vyčerpán. Imaginace je sice můj oblíbený žánr, Šumařovy housle však při čtrnáctém únoru čekaly alespoň letmý dotyk smyčce. Nestalo se. Neustále přesouvající se Šumař párkrát vystoupil s neopodstatněnými rekvizitami, otec stejnou divadelní zkratkou třikrát nachytal milence. Nejmladší dcery, věkově střídavě fluktuující mezi sedmi a patnácti lety, neunesly tíhu obskurnosti scénického tance. Kozáčkem s lahví na hlavě však potěšila nejvýraznější postava levicového perspektivního mladíka."
+    },
+    {
+     "t": "p",
+     "h": "Autor chápe, že představení režíroval Mikeska."
+    }
+   ],
+   "barva": "#3f8f1f",
+   "id": "ztuhle-jak-obecenstvo-tak-herec"
+  },
+  {
+   "nazev": "Kdo je **Stanislav Zelený?**",
+   "podtitul": "",
+   "rubrika": "SLOVA STANISLAVA ZELENÉHO",
+   "autor": "",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "",
+   "strana": 27,
+   "konec": 27,
+   "bloky": [
+    {
+     "t": "p",
+     "h": "Muž mnoha názorů a tváří, nebojácný, svou identitu však pečlivě skrývající."
+    },
+    {
+     "t": "p",
+     "h": "Chci znepokojovat, chci se ptát, chci školnímu periodiku znovu nahnat krev do žil. Mohu být kdokoli. Možná jsem váš nenápadný spolužák, možná uklízečka, tiše se plížící po útrobách monstra, jež nás polyká zaživa. Na mé tváři ani jménu však nezáleží. Dozvíte se ho v ten pravý čas."
+    },
+    {
+     "t": "p",
+     "h": "Hodlám tvořit stoslovné medailonky vystihující aktuální gymnaziální kulturní (i nekulturní) dění. Mé jméno je Stanislav, jméno slovanského původu, odvozené od slova “stan” - pevnost. Pevný je můj charakter, pevný je můj světonázor, pevný jsem já."
+    },
+    {
+     "t": "p",
+     "h": "Sto slov, sto ostrých nožů, co bodají do statičnosti umění."
+    },
+    {
+     "t": "p",
+     "h": "Takový je Stanislav Zelený."
+    }
+   ],
+   "barva": "#3f8f1f",
+   "id": "kdo-je-stanislav-zeleny"
+  },
+  {
+   "nazev": "Interview s ředitelkou Městského divadla Mladá Boleslav **Janetou Benešovou**",
+   "podtitul": "",
+   "rubrika": "ROZHOVOR",
+   "autor": "Tereza Hellerová (4. B)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "",
+   "strana": 28,
+   "konec": 30,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/14-1.jpg",
+     "popis": "",
+     "w": 1300,
+     "h": 664
+    },
+    {
+     "t": "h",
+     "h": "Kdy se mladoboleslavské divadlo uzavřelo a jak to probíhalo?"
+    },
+    {
+     "t": "p",
+     "h": "Divadlo bylo uzavřeno buď na základě vládních nařízení nebo druhá varianta byla po komunikaci s hygienou, což se nám také stalo a bylo to tedy v tom loňském roce. Letos jsme tu situaci už s hygienickou stanicí uměli pořešit tak, že jsme nemuseli zavřít, jen jsme vytrasovali nemocné a udělali změnu titulu."
+    },
+    {
+     "t": "h",
+     "h": "Mohli jste zkoušet, nebo se do divadla vůbec nesmělo?"
+    },
+    {
+     "t": "p",
+     "h": "Na začátku byly samořejně dny, kdy tady vůbec nikdo nebyl, a dny, kdy tady byli jenom „kancelářský“ - ekonomické oddělení, naše paní tajemnice a paní ekonomka - to muselo fungovat. U ostatních jsme řešili home office, což u zkoušení inscenace jde. Herci se učili texty a propojili jsme se i s Dagmar Peckovou do Mnichova. Loni v květnu, vlastně jakmile se to uvolnilo, se začalo zkoušet a během června jsme měli dvě premiéry."
+    },
+    {
+     "t": "p",
+     "h": "Během druhé vlny měli herci výjimku, že na jevišti při výkonu autorského díla nemusí mít respirátor, protože v něm samozřejmě prostě hrát divadlo nejde, a nazkoušeli jsme Psa baskervillského a Adinu."
+    },
+    {
+     "t": "h",
+     "h": "Jak jste se v divadle s nastalou situací vypořádali? Určitě vás to zasáhlo finančně. Pomohl vám stát? A jak je běžně divadlo financováno?"
+    },
+    {
+     "t": "p",
+     "h": "Divadlo je financováno především zřizovatelem, což je statutární město Mladá Boleslav. Jsme příspěvková organizace, jakou jsou všechny školy, školky… takže hlavní část financí jde od města a další peníze získáváme od ministerstva kultury, Středočeského kraje, sponzorů a velkou část příjmů u nás tvoří tržba ze vstupenek nebo z prodané reklamy."
+    },
+    {
+     "t": "p",
+     "h": "Na jedné straně sice nebyly tržby, ale na druhé zase nebyly náklady – neplatili jsme hostující lidi, autorské honoráře, neodváděli jsme poplatky Dilii a Aura-pontu… Takže s pomocí ministerstva kultury jsme tu situaci zvládli skutečně dobře."
+    },
+    {
+     "t": "h",
+     "h": "Takže nebylo nutné propouštět?"
+    },
+    {
+     "t": "p",
+     "h": "Ne, ne, ne. To bylo vlastně i krédem, které jsme slyšeli ze všech stran – Snažte se lidi nepropouštět, ale dát jim práci. Takže my jsme tu práci lidem dávali a snažili jsme se hledat nový komunikační kanál s každým z diváků, což se nám podařilo. Takže jsme se v té době jednak na sociálních sítích snažili informovat diváky o tom, co děláme, a vznikly třeba takové projekty jako Bílá nemoc a Máchův Máj."
+    },
+    {
+     "t": "p",
+     "h": "Bílá nemoc se odehrává v divadle, ale nejen na jevišti, ale ve všech prostorách divadla a herci hrají tam, kde normálně sedí diváci. Takže to bylo unikátní v tom, že si to herci jednou zahráli a my tonatočili jako film. Naši herci do toho vstoupili jako režiséři, řada lidí si musela ke své profesi prostě přidat ještě profesi kameramana, osvětlovače… Všechny nás to posunulo tím, že jsme si zkusili i jinou profesi. Stejným způsobem jsme natočili Máj, který se ale odehrává venku. Nejdřív jsme hledali lokace – od Bezdězu po Máchova jezero. Točili jsme i v Boleslavi na Havelském hřbitově. Z toho také vznikl film, který by, kdybychom normálně hráli, nevznikl, protože bychom na něj neměli čas. Natočili jsme řadu pořadů, kdy jsme zpovídali každého herce. Umělecký šéf měl vždy jednoho herce, který měl prostor vyprávět o svých hereckých začátcích, o cestě, která ho vedla k divadlu, o divadlech, kterými prošel po celé České republice…"
+    },
+    {
+     "t": "p",
+     "h": "Všechno je to zaznamenáno, je to uchováno a jsou to vlastně projekty, které by v normálním režimu vůbec vzniknout nemohly. Takže jsme vytvořili něco, za co jsme radi, že to vůbec mohlo vzniknout."
+    },
+    {
+     "t": "h",
+     "h": "Plánujete i do budoucna natáčet?"
+    },
+    {
+     "t": "p",
+     "h": "Ano, určitě. Moc se nám to líbilo a v okamžiku, kdy pracujete s něčím tak prchlivým, jako je divadelní představení, divák to nezažije při návštěvně večerního představení a my to zderniérujeme, spadá to do propadliště dějin a nikdo už nemá šanci to vidět. Musím říct, že někdy nás to opravdu mrzí a jsme smutní, že to představení není uchováno. Takže musím říct, že jo, že se nám líbí vytvářet něco, co tady hmatatelně zůstává, a budeme v tom pokračovat."
+    },
+    {
+     "t": "h",
+     "h": "Stalo se už někdy v historii divadla něco podobného?"
+    },
+    {
+     "t": "p",
+     "h": "Vůbec nevím, ale myslím si, že ani za druhé světové války nebyla takováhle uzávěra… Ani ve válce myslím, že ne."
+    },
+    {
+     "t": "h",
+     "h": "Má divadlo sestavený nějaký krizový plán pro podobnou situaci do budoucna?"
+    },
+    {
+     "t": "p",
+     "h": "Krizový plán nemáme, protože těch krizových okamžiků, které můžou v divadle nastat, je tolik, že nejsme předem schopni vymyslet, jak by se měly řešit. Všechno se tu řeší za pochodu a teď nám i vytanula taková zajímavá věc, že herci jsou lépe nahraditelní než některá jiná profese… Protože herci mají samozřejmě tu hereckou schopnost prostě zaskočit - někdo méně, někdo více -, ale umí se naučit ten text a jít do toho adrenalinového záskoku. A když nemáte herce ve svém divadle, tak můžete hledat pomoc v jiném divadle, v jiném městě. Musím říct, že to funguje, že velice málo se něco řeší kvůli nemoci herce. No ale zjistili jsme teď, že veliký problém je, pokud je covidem nebo karanténou zasažena ta technická složka. Protože osvětlovač už dneska neznamená jen zapnout a vypnout světlo. Je to složitý scénář, stejně tak jako scénář zvukový. A to vůbec nemluvím o tom, jak jsou důležité profese jako vlásenkář, maskér, inspicient… To jsou profese, které se nikde nevyučují, a sehnat třeba vlásenkáře v okamžiku, kdy vám vlásenkářka onemocní, je prostě nereálné. Takže to divadlo je specifické těmito profesemi, kde se náhradníci hledají velice špatně za normální situace, a v kovidové situaci je to teda opravdu velký adrenalin."
+    },
+    {
+     "t": "h",
+     "h": "Co byste případně jako ředitelka udělala jinak? Nebo jste naprosto spokojena s tím, jak to probíhalo, a nic byste neměnila?"
+    },
+    {
+     "t": "p",
+     "h": "Ježiši! Spokojený člověk není nikdy. Kdo usíná na vavřínech, tak je blázen. Samozřejmě vždycky jde věc řešit lépe."
+    },
+    {
+     "t": "h",
+     "h": "Tak otázku položím jinak. Je něco, s čím jste nespokojená?"
+    },
+    {
+     "t": "p",
+     "h": "Myslím si, že velice špatná je ta neinformovanost a neznalost prostředí. Protože ona když jsou vydaná nějaká opatření a vy z toho provozu víte, že je to naprosto nereálné nebo že to je nesmysl, tak je to ubíjející, když máte splnit nesplnitelné nebo ta opatření jsou k smíchu. Takže to je něco, co my jsme v té situaci postrádali – telefon k nám do toho pole, jak se říká, a dotaz na divadla, co pro nás bude znamenat to a to opatření. Mám pocit, jako že s námi nikdo nekomunikoval v téhle době. Takže názor nás lidí od divadel, mi přijde, není vůbec vyslyšen při těch nařízeních. V té době, kdy jsme ty problémy řešili, tak jsem tady samozřejmě nebyla sama. Je nás tady pět v úzkém vedení a další lidi spadají do širšího vedení divadla a vždycky probíhaly online porady, kdy jsme se všichni připojili přes nějaká ta média a tu situaci jsme řešili všichni společně. A je tomu tak vždycky, nejen v době kovidové, ale i během normálního provozu nastávají krizové situace, ale v divadle to funguje tak, že pokud máte dobrý tým, jakože já ho tady mám, tak vyřešíte i neřešitelné."
+    },
+    {
+     "t": "h",
+     "h": "Covid nám všem hodně vzal, je ale něco, co divadlu a Vám osobně dal?"
+    },
+    {
+     "t": "p",
+     "h": "Určitě. Tak jako každé zlo přináší něco, co vás někam posune. To bezesporu. Jednak se například dostanete k věcem, na které v běžném provozu není čas, takže jsme třeba dámám v garderobě vyklidili úplně všechno, což se vám v běžném provozu prostě nechce – vyndávat pět set devadesát osm košil ze skříně a všechny ty špulky, knoflíčky, nitě, mašličky, provázky, pončochy, ponožky… To se vám opravdu nechce vyndavat a přebírat. Dále se třeba očalounila křesla, došlo k výměně oken u osvětlovací a zvukové kabiny a další a další práce, které dlouho čekaly na svůj čas."
+    },
+    {
+     "t": "p",
+     "h": "V neposlední řadě se v době kovidové také nějakým způsobem jako by vytříbily charaktery lidí. Poznáte, kdo je týmový hráč, kdo není, kdo je schopný pomoci, kdo je schopný řešit krizové situace, kdo vám podá pomocnou ruku, kdo jde proti vám… Zkrátka víte, s kým jste na téhle lodi, která se jmenuje divadlo."
+    },
+    {
+     "t": "p",
+     "h": "Já sama jsem měla čas jít za humna své chalupy, kam normálně nechodím, protože na to není pořádně čas. A teď najednou, jak jsme byli uzavřeni v těch regionech a okresech, mi nezbývalo, než se pohybovat v místě bydliště, a zjistila jsem, že jsem v tom údolí v životě nebyla. Najednou zjistíte, co máte za chalupou za kopce, řeky, potůčky, pramínky, stromy… krása, krása."
+    }
+   ],
+   "id": "interview-s-reditelkou-mestskeho-divadla-mlada-boleslav-jane"
+  },
+  {
+   "nazev": "Fotoreportáž: **exkurze do Příbrami**",
+   "podtitul": "",
+   "rubrika": "FOTOREPORTÁŽ",
+   "autor": "Martin Veselý (3. A)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "",
+   "strana": 30,
+   "konec": 31,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/15-1.jpg",
+     "popis": "Svatá hora – Bohuslav Balbín datuje vznik kaple zhruba do počátku 16. století.",
+     "w": 1040,
+     "h": 692
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/15-2.jpg",
+     "popis": "",
+     "w": 1300,
+     "h": 866
+    },
+    {
+     "t": "p",
+     "h": "Fotografie ze 17.1., kdy se exkurze zúčastnily třídy 2.C a 2.B."
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/15-3.jpg",
+     "popis": "Důlní technika – Ukázka v dole. Večerní české slovo – Dobové noviny Součástí dolů je i muzeim – Výklad vede místní historik.",
+     "w": 1206,
+     "h": 1300
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/15-4.jpg",
+     "popis": "",
+     "w": 1040,
+     "h": 691
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/15-5.jpg",
+     "popis": "",
+     "w": 1040,
+     "h": 692
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/21/15-6.jpg",
+     "popis": "",
+     "w": 1039,
+     "h": 691
+    }
+   ],
+   "id": "fotoreportaz-exkurze-do-pribrami"
+  }
+ ]
+}

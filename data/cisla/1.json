@@ -1,0 +1,760 @@
+{
+ "cislo": 1,
+ "obdobi": "září/říjen 2017",
+ "rocnik": "I",
+ "tema": "Kdo to je?",
+ "temaText": "Očima prváka",
+ "temaObr": "",
+ "barva": "#b5560a",
+ "akcent": "#6eb6ff",
+ "hlavni": "tretaci-na-sportaku",
+ "clanky": [
+  {
+   "nazev": "Znáš **Benátky severu?**",
+   "podtitul": "",
+   "rubrika": "CESTOVÁNÍ",
+   "autor": "Tomáš Suchý",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "",
+   "strana": 2,
+   "konec": 2,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/1/01-1.jpg",
+     "popis": "",
+     "w": 1400,
+     "h": 882
+    },
+    {
+     "t": "p",
+     "h": "Znáš Benátky severu? Víš, co je to za město? Kde leží? Co v něm můžeš navštívit? Nevíš? Sleduj nápovědy a hádej."
+    },
+    {
+     "t": "p",
+     "h": "Je to město, které ve své historii vystřídalo mnoho jmen, bylo postaveno na začátku 18. století a téměř 200 let bylo hlavním městem současně největšího státu na světě. Leží na břehu řeky Něvy, která ústí do Finského zálivu. Můžeš v něm navštívit Petropavlovskou pevnost, Chrám Sv. Izáka nebo jednu z největších evropských galerií. Nedaleko od města leží zámek Carskoje Selo, kde se původně nacházela slavná jantarová komnata, nebo palác Petrodvorec s rozsáhlým parkem a velkým množstvím fontán."
+    },
+    {
+     "t": "p",
+     "h": "Už víš?"
+    },
+    {
+     "t": "p",
+     "h": "Je to Petrohrad. A pokud se chceš i ty do tohoto města podívat, přidej se do výpravy, která v září 2018 toto město navštíví. Pokud máš zájem, přihlas se v kabinetu estetiky u paní profesorky Novákové nebo Kuhnové."
+    },
+    {
+     "t": "p",
+     "h": "Je to neopakovatelný zážitek."
+    }
+   ],
+   "id": "znas-benatky-severu"
+  },
+  {
+   "nazev": "**Třeťáci** na sporťáku!!",
+   "podtitul": "",
+   "rubrika": "SPORT",
+   "autor": "Tomáš Suchý",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Rok se s rokem sešel a před námi třeťáky se objevilo nelehké zadání. Všichni se měli zúčastnit povinného sportovního kurzu, který se počítá do klasifikace předmětu tělesná výchova, a to v rekreačním středisku Litas v Borovici, což je obec asi 20 km od Boleslavi. Na jedné straně lákalo to, že se nebude chodit do školy, na straně druhé vyvstávala představa týdne sportovně náročného, s plněním různých sportovních disciplín, se kterými, dovolím si tvrdit, někteří neměli dosud žádné zkušenosti.",
+   "strana": 4,
+   "konec": 5,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/1/02-1.jpg",
+     "popis": "",
+     "w": 1400,
+     "h": 740
+    },
+    {
+     "t": "p",
+     "h": "V pondělí 18.09.2017 se v půl deváté, za ne úplně příznivého počasí, před budovou gymnázia srotilo téměř sto cyklistů, připravených na cestu. Rozdělili jsme se do několika výkonnostních skupin a vyrazili na cestu směr Debř, Bakov nad Jizerou, dále přes Rečkov, Klokočku, na Klášter Hradiště, až do Borovice.Všichni, i přes několik pádů kolem poledne, ve zdraví dojeli."
+    },
+    {
+     "t": "p",
+     "h": "Ubytovali jsme se a s netrpělivostí čekali, co bude následovat. Sešli jsme se v jídelně a od profesorů se dozvěděli další program. Po obědě jsme se museli rozdělit do osmi družstev (v každém musel být určitý počet chlapců, dívek a určitý počet Angličanů,což byli spolužáci, kteří jeli do Anglie). Na vymýšlení jmen družstev jsme se podstatně vyřádili, a proto potom mezi sebou bojovaly týmy jako Mokrý gumy, Umpalumpové, Vietnamské závitky nebo tým Ještě nevíme."
+    },
+    {
+     "t": "p",
+     "h": "Struktura dnů byla stejná. Každé ráno v 7:30 budíček, po něm následovala snídaně. Od 09:00 začal dopolední program, který byl rozdělen na dvě části od 09:00 do 10:15 první část a od 10:30 do 11:45 část druhá. Ve 12:00 následoval oběd, do 14:00 probíhal polední klid. Odpoledne opět probíhal program, stejně jako dopoledne, rozdělený do dvou částí. V 18:00 večeře a po ní následovalo už pouze osobní volno. To využil každý různě, např. ke čtení, hraní různých her jako fotbal, volejbal, softbal nebo ping pong. Někteří si v krajní nouzi na doplnění energie objednávali pizzu. 22:00- důležitý čas, večerka a kontrola od profesorů, jestli už jsme v posteli..."
+    },
+    {
+     "t": "p",
+     "h": "První den nás čekala nová hra- Masakr. Během úterý, středy a čtvrtečního dopoledne muselo pak každé družstvo projít buď peklem, nebo někteří, hlavně sportovci, rájem. A v čem to spočívalo? Každý musel lézt na lezecké stěně, procházet se po lanech, zaběhat si biatlon (střelba a běh), většina s plným počtem trestných kol, dále také plavání, orientační běh, jóga a cyklistický výlet, který činil asi 25 km."
+    },
+    {
+     "t": "p",
+     "h": "Ve čtvrtek odpoledne už následovala jenom individuální disciplína triatlon, což znamená plavání, jízda na kole a běh. V tuto dobu už bylo odplaváno, a tak zbyla pouze jízda na kole do kopce a běh, pro dívky jeden kilometr a pro chlapce dva."
+    },
+    {
+     "t": "p",
+     "h": "To už se blížil závěr kurzu, nezbývalo nic jiného než vyhlásit výsledky a pomalu začít balit. V pátek po snídani opět všichni nasedli na kola a vyrazili směr Mladá Boleslav."
+    },
+    {
+     "t": "p",
+     "h": "Ač počasí nebylo úplně na naší straně, týden se náramně vyvedl, téměř všichni se ve zdraví vrátili, i když v pondělí to u nás ve třídě vypadalo jako po vymření..."
+    },
+    {
+     "t": "p",
+     "h": "Nezbývá mi než popřát budoucím třetím ročníkům, aby si to užili stejně jako my. A zakončíme to jedním poučením, které většinou sedí na 100% : ,,Sportem ku zdraví, aneb k trvalé invaliditě.\""
+    }
+   ],
+   "id": "tretaci-na-sportaku"
+  },
+  {
+   "nazev": "„Blbost je velký **dar přírody,** činí člověka šťastným.“",
+   "podtitul": "Vladimír Komárek",
+   "rubrika": "ÚVAHA",
+   "autor": "Kateřina Růžičková, autor/ka známý/á redakci",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "",
+   "strana": 6,
+   "konec": 6,
+   "bloky": [
+    {
+     "t": "p",
+     "h": "Blbost je něco, co řeší člověk dennodenně, aniž by si to vůbec uvědomil. Každý z nás je vlastně plný blbosti už od rána nebo prostě od doby, kdy se vzbudí. Po probuzení většinou přemýšlíme nad tím, co se nám zdálo, rozjímáme nad nespravedlností a zbytečnou složitostí života, nebo vymýšlíme, jak přemluvit rodiče, aby nás nechali z důvodu fiktivní a hrané nemoci doma. Nechce se nám totiž do školy, protože každou hodinu máme psát test, a ještě k tomu všichni zkouší. Blbost! Stejně víme, že sen zůstane snem, do dětských let, kdy bylo vše jednoduché, se už bohužel nevrátíme a že rodiče nám na naše herecké umění a strkání teploměru do čaje neskočí. Ale i přes tu všechnu blbost to vyzkoušíme."
+    },
+    {
+     "t": "p",
+     "h": "Blbost nás provází všude. Kamkoliv vkročíme, tam se chtě nechtě objeví. Někdy se nad ní pozastavíme, pousmějeme se a někdy nám třeba zlepší celý den. Teda pokud nám někdo kvůli své blbosti nenabourá auto. To asi moc úsměvná blbost není."
+    },
+    {
+     "t": "p",
+     "h": "Blbost nás doprovázela, doprovází a určitě nás i doprovázet bude. Je součástí dění a kdo ví, třeba i jen díky ní vznikají někdy až úchvatné a neuvěřitelné vynálezy. Nebo ztráty."
+    },
+    {
+     "t": "h",
+     "h": "Blbost je velký dar přírody, činí člověka šťastným."
+    },
+    {
+     "t": "p",
+     "h": "Kdo z nás si někdy nepomyslel, že to mají hloupější lidé jednodušší, no ne? Slyšeli jste snad někdy u Kauflandu od tamějších neměnících se tváří důležitý rozhovor o globálních problémech světa? Nebo snad jen někoho dostat ze sebe dostatečně smysluplnou větu, která by neobsahovala značné množství zcela nepotřebných zájmen a pazvuků? Pokud ano, upřímně Vám závidím! Nicméně přišli Vám snad tito lidé více usměvaví? Více bezstarostní? Plnější života? Je tomu tak. zkuste si představit, že neřešíte hrůzy, které se dějí kolem nás. Že ani nevíte, co je ta „Irma“ zač a proč se o ní tolik psalo. Nebylo by Vám pak také líp, když by Vaše největší starost bylo mléko o korunu dražší, než v letáku? Můžeme si tedy vybrat, zda řešit problémy na této úrovni a mít úsměv na tváři, nebo zůstat na našem Gymnáziu a na osud s otupělým úsměvem nepoznání zapomenout."
+    }
+   ],
+   "id": "blbost-je-velky-dar-prirody-cini-cloveka-stastnym"
+  },
+  {
+   "nazev": "Blbost je velký dar přírody, **činí člověka šťastným**",
+   "podtitul": "",
+   "rubrika": "ÚVAHA",
+   "autor": "Veronika Ondráčková",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "",
+   "strana": 7,
+   "konec": 7,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/1/04-1.jpg",
+     "popis": "",
+     "w": 1312,
+     "h": 672
+    },
+    {
+     "t": "p",
+     "h": "Když se zamyslím nad touto větou, napadá mě hodně rozlišných věcí a názorů."
+    },
+    {
+     "t": "p",
+     "h": "Pro někoho je blbost něco, co si v žádném případě nechce a ani nepřipustí, naopak pro někoho je to neodmyslitelná součást jeho každodenního života."
+    },
+    {
+     "t": "p",
+     "h": "A myslíte, že kdyby na světě neexistovala lidská blbost, že by bylo všechno lepší? Všichni by přece byli tak dokonalí………. ale na druhou stranu, tak stejní. A jak by k tomu přišla nějaká zaměstnání? Nebylo by zapotřebí volat zámečníka, protože by si nikdo nezabouchl klíče v bytu, když spěchá do práce. Ubylo by hasičů, neboť by nikdo nenechal hrnec s gulášem na sporáku a šel do kina a lehké by to neměli ani záchranáři, protože už by ani žádný chytrák nevyráběl domácí pyrotechniku, aby ušetřil, a tak bych mohla pokračovat dál a dál, až by zmizelo úplně všechno."
+    },
+    {
+     "t": "p",
+     "h": "Zkrátka, blbost není někdy vůbec špatná, ale nesmí se to s ní přehánět a musí se přizpůsobit dnešní době. Kdybychom se vrátili o pár tisíc let zpátky, dostaneme se až někam do pravěku. Lidé nebyli samozřejmě tak chytří jako my dnes, neznali žádnou techniku, žádné dnešní vymoženosti a většinou byli šťastní. Ale je jasné, že jejich blbost nemůžeme vůbec srovnávat s tou naší."
+    },
+    {
+     "t": "p",
+     "h": "Na závěr bych pro nás všechny, včetně mě, měla takovou malinkatou radu a ta zní: ,, Radši se sám sebe dvakrát zeptej, jestli to, co chceš zrovna udělat, je opravdu správné, protože pokud provedeš nějakou blbost, následky můžeš někdy nést i celý život.“"
+    }
+   ],
+   "id": "blbost-je-velky-dar-prirody-cini-cloveka-stastnym-2"
+  },
+  {
+   "nazev": "Interview s **Martinou Fouskovou**",
+   "podtitul": "",
+   "rubrika": "ROZHOVOR",
+   "autor": "Tereza Velecká",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Naše gymnázium v letošním roce 2017/2018 přijalo hned několik nových profesorů. Mezi nimi i paní magistru Martinu Fouskovou, která se ujala tak důležitého úkolu, jako je vzdělávání studentů v oboru cizích jazyků – respektive angličtiny. Mimo svou profesi je paní profesorka Fousková také vášnivou cestovatelkou. Nejen, že prožila celý rok jakožto obyvatelka Anglie, kdy měla možnost seznámit se s různými lidmi a jejich zvyky a v neposlední řadě též dovést k dokonalosti svou schopnost angličtiny, ale stejnou cestu absolvovala i v rámci ročního pobytu ve Francii (kde tedy „nepilovala“ angličtinu, ale samozřejmě francouzštinu). Měla jsem možnost dozvědět se od studentů, které nově od září vyučuje o tom, jaký názor na ni mají a všichni se shodli na jednom – její přízvuk je obdivuhodný. S paní profesorkou Fouskovou se blíže seznámíme v následujícím rozhovoru, proto čtěte bedlivě, aby Vám nic neuniklo.",
+   "strana": 8,
+   "konec": 9,
+   "bloky": [
+    {
+     "t": "h",
+     "h": "Dobrý den paní profesorko, začneme zlehka, jak se dnes máte?"
+    },
+    {
+     "t": "p",
+     "h": "Dobrý den Terezo, mám se dobře, děkuji za optání."
+    },
+    {
+     "t": "h",
+     "h": "To velice ráda slyším. Věděla jste už od začátku, že chcete být učitelka?"
+    },
+    {
+     "t": "p",
+     "h": "Být učitelka bylo jedno ze zaměstnání, které jsem si jako dítě přála, hned po celé škále jiných profesí včetně zpěvačky, herečky, zdravotní sestry, zmrzlinářky, kominice a cestovatelky."
+    },
+    {
+     "t": "h",
+     "h": "Páni, to je snů. Kdybyste tedy nebyla učitelka, čím byste byla?"
+    },
+    {
+     "t": "p",
+     "h": "<b>-</b> Hm, těžká otázka. Asi bych byla stále tím, čím jsem – člověk, který rád komunikuje s lidmi.  Kromě učení jazyků jsem vyzkoušela i celou řadu jiných zaměstnání."
+    },
+    {
+     "t": "h",
+     "h": "Co jste studovala?"
+    },
+    {
+     "t": "p",
+     "h": "Jazyky."
+    },
+    {
+     "t": "h",
+     "h": "Nečekané. Byla angličtina vždy Vaší vášní? Zaujal Vás i jiný jazyk?"
+    },
+    {
+     "t": "p",
+     "h": "Ano, například francouzština, italština a španělština."
+    },
+    {
+     "t": "h",
+     "h": "Žila jste rok v Anglii a ve Francii, co Vás k tomu vedlo? Je cestování Vaší vášní?"
+    },
+    {
+     "t": "p",
+     "h": "Jet do Anglie a žít v ní patřilo k mým snům už od dětství. Inspirace pochází od mého dědy, který hodně cestoval. Pracoval pro Škodovku, žil chvíli v Belgii, Spojeném království (zhruba 3 roky s celou rodinou), i ve Státech. Když se vracel ze služebních cesty, přivezl nám dětem malé dárečky včetně kulatých žvýkaček. V době komunismu tohle všechno bylo neuvěřitelný luxus a dobrodružství!"
+    },
+    {
+     "t": "p",
+     "h": "Dodnes si pamatuju, jak voněl dědův kufr, jeho kolínská a jak jsme napjatě poslouchaly jeho příběhy z cest, kterým jsme všem jako děti bezmezně věřily.  Touha jet do míst, o kterých jsme slýchávaly jako děti, vidět, cítit, zažít. S Francií to už byl jen další krok v pořadí, zkusit něco nového, oprášit francouzštinu a vidět."
+    },
+    {
+     "t": "h",
+     "h": "Co považujete za nejlepší na žití v Anglii, co naopak na žití ve Francii?"
+    },
+    {
+     "t": "p",
+     "h": "V Anglii i Francii jsem žila jen rok a to v pozici studentky a au- pair, tedy někoho, kdo se stará o chod domácnosti a děti v nepřítomnosti jejich rodičů a učí se jazyk ve škole. Navíc jsem byla poměrně mladá 22-25, takže veškeré vnímání obou zemí je z tohoto pohledu."
+    },
+    {
+     "t": "p",
+     "h": "Anglie mi přinesla pocit, že pokud se opravdu snažíte a chcete něčeho dosáhnout, je to možné a na své cestě potkáte lidi a kontakty, které vás podpoří a pomůžou vám. Nikdo vás nehodnotí z hlediska toho, odkud jste, kdo jsou vaši rodiče, jak vypadáte, co si myslíte. Pokud jste dobří, v tom co děláte, máte zelenou. Francie mě inspirovala svým postojem k umění, kráse a historii."
+    },
+    {
+     "t": "h",
+     "h": "Cestovala jste i jinde po světě?"
+    },
+    {
+     "t": "p",
+     "h": "Nijak zvlášť, hory, moře, kolo, turistika, v rámci Evropy."
+    },
+    {
+     "t": "h",
+     "h": "Doporučila byste našim studentům pobyt v zahraničí? Proč?"
+    },
+    {
+     "t": "p",
+     "h": "Určitě, jak se říká: „Cestování rozšiřuje obzory“. S tím souhlasím."
+    },
+    {
+     "t": "h",
+     "h": "Jaké jsou dle Vás výhody a nevýhody žití v zahraničí?"
+    },
+    {
+     "t": "p",
+     "h": "+ poznávání nového a sama sebe"
+    },
+    {
+     "t": "p",
+     "h": "- poznávání nového a sama sebe"
+    },
+    {
+     "t": "h",
+     "h": "Na GJP (Gymnázium Dr. Josefa Pekaře) jste nastoupila v září tohoto roku, jak a co se Vám tu zatím líbí?"
+    },
+    {
+     "t": "p",
+     "h": "Líbí se mi tu velmi.  Trochu je to pro mě jako cesta v čase. Jako absolventka mám možnost se setkávat se svými bývalými pedagogy, to je příjemné."
+    },
+    {
+     "t": "h",
+     "h": "To je ode mě vše. Děkuji Vám za rozhovor a přeji pěkný den."
+    }
+   ],
+   "id": "interview-s-martinou-fouskovou"
+  },
+  {
+   "nazev": "**Kalendárium** – září, říjen",
+   "podtitul": "",
+   "rubrika": "KALENDÁRIUM",
+   "autor": "Zdeňka Protivánková",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Kromě dat, která formovala naší historii a náš národ jako celek , tak se v našem kalendáři nachází i svátky mezinárodní. Díky těmto svátkům může být každý den důvod k oslavě. Doslova. A oslavovat můžeme opravdu cokolivručníky, spodní prádlo, pesticidy a mnoho dalšího. Nám nezbývá nic jiného než poděkovat OSN za utvoření podobných dní, které činí náš život jedním nekonečným mejdanem, a některé z nich Vám představit.",
+   "strana": 10,
+   "konec": 10,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/1/06-1.jpg",
+     "popis": "",
+     "w": 884,
+     "h": 586
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/1/06-2.jpg",
+     "popis": "",
+     "w": 893,
+     "h": 590
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/1/06-3.jpg",
+     "popis": "",
+     "w": 884,
+     "h": 1083
+    },
+    {
+     "t": "h",
+     "h": "Září"
+    },
+    {
+     "t": "li",
+     "h": "<b>8. 9.</b> Mezinárodní den gramotnosti"
+    },
+    {
+     "t": "li",
+     "h": "<b>21.9.</b> Mezinárodní den míru"
+    },
+    {
+     "t": "li",
+     "h": "<b>26. 9.</b> Evropský den jazyků"
+    },
+    {
+     "t": "li",
+     "h": "<b>27. 9.</b> Světový den turistiky (Světový den cestovního ruchu)"
+    },
+    {
+     "t": "li",
+     "h": "<b>27. 9.</b> Den českého piva"
+    },
+    {
+     "t": "li",
+     "h": "<b>28. 9.</b> Den české státnosti"
+    },
+    {
+     "t": "li",
+     "h": "<b>30. 9.</b> Mezinárodní den překladatelů"
+    },
+    {
+     "t": "h",
+     "h": "Říjen"
+    },
+    {
+     "t": "li",
+     "h": "<b>1. 10.</b> Mezinárodní den cyklistiky"
+    },
+    {
+     "t": "li",
+     "h": "<b>1. 10.</b> Mezinárodní den hudby"
+    },
+    {
+     "t": "li",
+     "h": "<b>5. 10.</b> Mezinárodní den učitelů"
+    },
+    {
+     "t": "li",
+     "h": "<b>5. 10.</b> Mezinárodní den úsměvů"
+    },
+    {
+     "t": "li",
+     "h": "<b>10. 10.</b> Světový den duševního zdraví"
+    },
+    {
+     "t": "li",
+     "h": "<b>16. 10.</b> Mezinárodní den proti McDonald´s"
+    },
+    {
+     "t": "li",
+     "h": "<b>20. 10.</b> Světový den kuchařů"
+    }
+   ],
+   "id": "kalendarium-zari-rijen"
+  },
+  {
+   "nazev": "Kdo **to je?**",
+   "podtitul": "",
+   "rubrika": "ANKETA",
+   "autor": "Tereza Hájková, Tereza Altmanová, Tomáš Suchý",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "",
+   "strana": 11,
+   "konec": 13,
+   "bloky": [
+    {
+     "t": "p",
+     "h": "Milí spolužáci, když jste se minulý měsíc procházeli po škole, určitě si většina položila otázku: „Kdo to je?“ Po chodbách našeho gymnázia se totiž začalo pohybovat téměř 120 individuí, neznámých tváří, cizích tvorů, kteří se přidali do naší války a pokusí se v rámci následujících čtyř let vybojovat stejnou bitvu jako my všichni, tedy úspěšně složit maturitní zkoušky. A aby to pro nás už nebyla \"ta individua\", která nikdo nezná, rozhodli jsme se je navštívit a optat se jich na to, proč si zrovna vybrali tuto školu, jestli se jim tady líbí atd. Pojďme se s nimi trochu seznámit."
+    },
+    {
+     "t": "h",
+     "h": "Co Vás vedlo k tomu, že jste si vybrali právě naše gymnázium?"
+    },
+    {
+     "t": "p",
+     "h": "Nejčastější odpověď byla, že nás naše pověst předchází, že pověst gymnázia je velmi dobrá, a tak volba byla jednoduchá. Mezi další důvody také patřilo, že je to na přání rodičů, nebo pozitivní reference od staršího sourozence. Někteří do poslední chvíle nevěděli, kam se vlastně chtějí přihlásit nebo nevěděli, co chtějí do budoucna dělat, tak si nechali čtyři roky na rozmyšlení. Souvisí s tím všeobecný rozhled, který si z gymnázia odnesou..."
+    },
+    {
+     "t": "h",
+     "h": "Jaké byly vaše první dojmy, splnila se vaše očekávání?"
+    },
+    {
+     "t": "p",
+     "h": "Gymnázium je náročná škola, ale téměř všichni vypadali na tento úděl připraveni a srovnali se s ním. Některé trošku zaskočilo množství učení, ale suma sumárum většina našich prvňáků, má velmi pozitivní dojmy a splněná očekávání. Doufám, že jim to aspoň chvíli vydrží."
+    },
+    {
+     "t": "h",
+     "h": "Jaký je největší rozdíl mezi základní školou a gymnáziem?"
+    },
+    {
+     "t": "p",
+     "h": "Z těch negativních je to především více učení, vlastní výpisky z hodin, náročnost na studenty."
+    },
+    {
+     "t": "p",
+     "h": "A pozitivně musím i ty naše profesory trochu pochválit. Největším +, které jsme zaznamenali, je větší zápal profesorů do předmětu. Jen tak dále a hlavně nepolevte!!!"
+    },
+    {
+     "t": "h",
+     "h": "Překvapilo Vás něčím naše gymnázium?"
+    },
+    {
+     "t": "p",
+     "h": "Ač jich nebylo mnoho, objevila se i pozitivní překvapení, např. výuka estetických předmětů, chuť jídla v jídelně nebo že si našli mnoho nových přátel."
+    },
+    {
+     "t": "p",
+     "h": "Ale převažovala negativní překvapení, např. že nejsou ředitelská volna, trošku je zaskočil suterén školy, kde by uvítali nějakou výzdobu a také by uvítali, kdyby se už teď v některých chladnějších podzimních dnech trochu přitopilo. A taková perlička, pro některé žáky z menších je naše gymnázium jedno obrovské bludiště."
+    },
+    {
+     "t": "h",
+     "h": "Co škola a vaše mimoškolní činnost?"
+    },
+    {
+     "t": "p",
+     "h": "Mnoho studentů prvního ročníku se zabývá mimoškolní činností, která zabere spoustu volného času, např. hokej, fotbal nebo hra na hudební nástroj a potýkají se starostmi, jak to skloubit se svým studiem. Všichni potvrdili, že je to velmi náročné. Někteří se to snaží stíhat ve stejném režimu jako doposud, pár jich to nějakým způsobem omezilo a několik studentů teď na pár měsíců koníčky vypustilo a vrátí se k nim, až se srovnají se školou."
+    },
+    {
+     "t": "h",
+     "h": "Zúčastnili jste se adapťáku, stmelil Vás, co se Vám nejvíce líbilo?"
+    },
+    {
+     "t": "p",
+     "h": "Všichni si adapťák velmi užili a tvrdili nám, že je to stmelilo a více se poznali, ač podle některých by mohl být o něco delší. Největší úspěch u dětí měl krep běh."
+    },
+    {
+     "t": "h",
+     "h": "A co se líbilo profesorům?"
+    },
+    {
+     "t": "p",
+     "h": "Cituji reakci paní prof. Kuchaříkové: „ Mně se nejvíc líbila Vorvávačka, protože jsem to mohla jen sledovat“."
+    },
+    {
+     "t": "h",
+     "h": "Jaký dojem na tebe udělal tvůj třídní profesor?"
+    },
+    {
+     "t": "p",
+     "h": "1.A – Paní profesorka je sympatická a šíří dobrou náladu."
+    },
+    {
+     "t": "p",
+     "h": "1.B – Pan profesor je pohodář a vše bere s legrací. Ze začátku jsme se ho trochu báli a překvapil nás, když nám řekl, že je trochu cholerik."
+    },
+    {
+     "t": "p",
+     "h": "1.C – Paní profesorka je super."
+    },
+    {
+     "t": "h",
+     "h": "Který profesor na vás udělal největší dojem?"
+    },
+    {
+     "t": "p",
+     "h": "1.A – Paní prof. Sobotková a pan prof. Brynych 1.B – Nejvíce asi pan prof. Brynych, ale také paní prof. Patočková, Maršounová nebo Neuhäuserová 1.C – Paní prof. Sobotková a chlapeckou část třídy oslovil také tělocvikář pan prof. Hluchý"
+    },
+    {
+     "t": "h",
+     "h": "Nelituješ, že sis vybral právě tuto školu?"
+    },
+    {
+     "t": "p",
+     "h": "Shodně ve všech třídách chvilku váhali, a to z různých důvodů, ale nakonec se shodli, že udělali to nejlepší, co mohli."
+    },
+    {
+     "t": "h",
+     "h": "Na závěr proběhla malá anketa, který předmět je ve škole nejvíce baví."
+    },
+    {
+     "t": "p",
+     "h": "Nejoblíbenějším předmětem v 1.A je dějepis, ale na paty mu šlape anglický jazyk nebo biologie, na druhou stranu je nejméně oslovila chemie a fyzika."
+    },
+    {
+     "t": "p",
+     "h": "Oproti tomu v 1. B nejvíce boduje zeměpis, v závěsu s biologií a výtvarnou výchovou. Mezi nejméně oblíbené opět patří fyzika a chemie, ale doplní je i německý jazyk."
+    },
+    {
+     "t": "p",
+     "h": "V 1. C nejvíce uspěla biologie a tělesná výchova, především v chlapecké části třídy."
+    },
+    {
+     "t": "h",
+     "h": "A jaký mají profesoři názor na své třídy?"
+    },
+    {
+     "t": "p",
+     "h": "1.A paní profesorku Sobotkovu jsme bohužel nezastihli."
+    },
+    {
+     "t": "p",
+     "h": "1.B pan profesor Hošek: „ Mám veliké štěstí, že všechny mé třídy byly dobré. Jsem s nimi velmi spokojen.“"
+    },
+    {
+     "t": "p",
+     "h": "1.C paní profesorka Kuchaříková: „ Jsem ze třídy nadšená, třída je milá a velmi rychle se stmelili a seznámili. Už od první chvíle všechny své činnosti dělají vážně a jsou upřímní. A myslím si, že jsme si hned od první chvíli sedli.“"
+    },
+    {
+     "t": "p",
+     "h": "Prvním ročníkům přejeme hodně úspěchů ve škole a i mimo školu."
+    }
+   ],
+   "id": "kdo-to-je"
+  },
+  {
+   "nazev": "**Anglie** a Wales",
+   "podtitul": "",
+   "rubrika": "REPORTÁŽ",
+   "autor": "Tereza Altmanová",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "V září tohoto školního roku se skupina 53 studentů našeho gymnázia, včetně mé maličkosti, zúčastnila zájezdu do Anglie a Walesu. Už samotná cesta byla zajímavá. Myslím si, že nadšené a velice odpočinuté výrazy mých spolužáků, při pasové kontrole ve dvě hodiny v noci, jsou navždy vryté do mé paměti. V tento moment nás mohl těšit snad jen fakt, že už jsme blízko cíle. Při následném průjezdu Eurotunelem jsme na žádné žraloky naštěstí nenatrefili a do Anglie tedy dorazili živí a v rámci možností i zdraví.",
+   "strana": 14,
+   "konec": 17,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/1/08-1.jpg",
+     "popis": "",
+     "w": 961,
+     "h": 1400
+    },
+    {
+     "t": "p",
+     "h": "První zastávkou naší cesty byl York. Anglické město, kterému dominuje velkolepá gotická katedrála a pojí se s ním i tradiční Yorkshire pudding. Při pěší prohlídce jsme mohli obdivovat historické centrum či zbytky hradu a městských bran. Čas byl i na nakupování, někteří ochutnali i již zmíněnou místní specialitu, jiní, jako správní turisti, zamířili hledat suvenýry a ti zapomnětliví, jako já, byli rádi, že si mohou koupit kartáček na zuby. Navečer jsme zamířili do hostitelských rodin a poznávali tak Anglii i z perspektivy místních obyvatel."
+    },
+    {
+     "t": "p",
+     "h": "Následující den jsme zamířili do Liverpoolu, odkud pochází světoznámí Beatles. I my jsme se vydali po jejich stopách a navštívili místa s nimi spojená, jako třeba Penny lane. Musím ale podotknout, že jsem asi v životě neviděla tolik nápisů: ,,The"
+    },
+    {
+     "t": "p",
+     "h": "Beatles“ na jednom místě. Na každém rohu minimálně deset a to že se tam skoro nevejdou, tak to vůbec nevadí."
+    },
+    {
+     "t": "p",
+     "h": "Přesným opakem rušného centra jsou doky, kde na vás dýchne trocha klidu. Z Liverpoolu jsme se přesunuli jižněji do Chestru, jednoho z nejhistoričtějších anglických měst s jedinečným dvoupatrovým centrem plným viktoriánských a tudorovských budov."
+    },
+    {
+     "t": "p",
+     "h": "Třetí a čtvrtý den jsme strávili ve Walesu. První, co mě zde zaujalo, byla velština nebo spíše velšské nápisy, které jsme viděli skrz okna autobusu. Je to zvláštní jazyk, ale právě ta zvláštnost a nevšednost mě nejvíce okouzlila. Během dvou dní jsme toho viděli opravdu hodně, mimo hlavní město Cardiff i malebné městečko Conwy či tržní město Chepstow. Milovníky umění zaujalo majestátní opatství Tintern Abbey, které ve svých dílech vyobrazoval anglický romantický malíř William Turner. Neopomněli jsme ani národní park Snowdonia, kterému ani deštivé počasí neubralo na kráse. Tajemná jezera, skalnaté hory, obrovská stáda ovcí, nekonečné ticho a melancholický déšť. To vše dokreslovalo pohádkovou scenerii a my, sice trochu promočení, ale šťastni pozorovali půvab všeho kolem."
+    },
+    {
+     "t": "p",
+     "h": "Poslední den jsme prožili v městě mnoha tváří - Londýně. Prohlédli jsme si pamětihodnosti, prošli se parky, vyzkoušeli odolnost české oceli při projížďce na London Eye, navečer nasáli atmosféru nočního Londýna. Čas ubíhal rychleji, než bychom si přáli, ale tak už to hold bývá. Pomalu jsme se loučili se zemí, která nás přivítala s otevřenou náručí. Plni zážitků a vzpomínek, nasedli jsme do autobusu a pozorovali pouliční světla, ukazující nám směr zpátky domů, směr do reality všedních dní."
+    },
+    {
+     "t": "p",
+     "h": "Ticho a melancholický déšť. To vše dokreslovalo pohádkovou scenerii a my, sice trochu promočení, ale šťastni pozorovali půvab všeho kolem."
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/1/08-2.jpg",
+     "popis": "",
+     "w": 1115,
+     "h": 1400
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/1/08-3.jpg",
+     "popis": "",
+     "w": 949,
+     "h": 793
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/1/08-4.jpg",
+     "popis": "",
+     "w": 953,
+     "h": 814
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/1/08-5.jpg",
+     "popis": "",
+     "w": 885,
+     "h": 1166
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/1/08-6.jpg",
+     "popis": "",
+     "w": 1192,
+     "h": 892
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/1/08-7.jpg",
+     "popis": "",
+     "w": 1014,
+     "h": 688
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/1/08-8.jpg",
+     "popis": "",
+     "w": 1016,
+     "h": 681
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/1/08-9.jpg",
+     "popis": "",
+     "w": 1400,
+     "h": 724
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/1/08-10.jpg",
+     "popis": "",
+     "w": 880,
+     "h": 923
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/1/08-11.jpg",
+     "popis": "",
+     "w": 1245,
+     "h": 927
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/1/08-12.jpg",
+     "popis": "",
+     "w": 991,
+     "h": 855
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/1/08-13.jpg",
+     "popis": "",
+     "w": 1123,
+     "h": 857
+    }
+   ],
+   "id": "anglie-a-wales"
+  },
+  {
+   "nazev": "**Mihnutí**",
+   "podtitul": "",
+   "rubrika": "LITERATURA",
+   "autor": "Petra Kutschková",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "",
+   "strana": 19,
+   "konec": 19,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/1/09-1.jpg",
+     "popis": "",
+     "w": 774,
+     "h": 1400
+    },
+    {
+     "t": "p",
+     "h": "Brouzdám si po lese svých snů, V představách jako každý den."
+    },
+    {
+     "t": "p",
+     "h": "Les těch neznámých motýlů."
+    },
+    {
+     "t": "p",
+     "h": "Jen snažím se chytit ten nejzvláštnější druh."
+    },
+    {
+     "t": "p",
+     "h": "Jeden z motýlů přeletěl přede mnou. Plachý, přitom tak zajímavý a cizí."
+    },
+    {
+     "t": "p",
+     "h": "I tak usedl mi do vlasů<br>a já rozhodla se chytit ho."
+    },
+    {
+     "t": "p",
+     "h": "Mluvím s ním, ačkoliv nerozumí<br>Vyprávím mu o sobě,<br>Jako by byl mým příbuzným."
+    },
+    {
+     "t": "p",
+     "h": "Stále mi naslouchá- i když nerozumí."
+    },
+    {
+     "t": "p",
+     "h": "Připadá mi tak neobyčejný<br>Asi i já jemu- když mě pořád slyší."
+    },
+    {
+     "t": "p",
+     "h": "Pak ale odlétá - odcházím."
+    },
+    {
+     "t": "p",
+     "h": "Tak křičím do prázdnoty plné lesa, Že vrátím se pro něj a nenechám ho čekat."
+    },
+    {
+     "t": "p",
+     "h": "Další den znovu v tom lese."
+    },
+    {
+     "t": "p",
+     "h": "Hledám ho, ale zem se po něm slehla. Vrahem je ticho lesa jindy mi příjemné. Už si nevzpomínám jak vypadal."
+    }
+   ],
+   "id": "mihnuti"
+  }
+ ]
+}

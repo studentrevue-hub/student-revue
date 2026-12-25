@@ -25,19 +25,23 @@ export async function nactiCasopis(pdfjs, data, { postup = () => {}, platno }) {
     cetnost.set(k, (cetnost.get(k) || 0) + p.text.length);
   }
   const telo = [...cetnost].sort((a, b) => b[1] - a[1])[0]?.[0] || 10;
+  slova = new Set(strany.flatMap(s => s.polozky.filter((p, i, P) => p.vel < telo * 1.6 && !(P[i - 1] && P[i - 1].vel > telo * 2.5) && !(P[i - 2] && !P[i - 1].text.trim() && P[i - 2].vel > telo * 2.5)).flatMap(p => p.text.toLowerCase().match(/(?<![a-zá-ž])[a-zá-ž]+(?![a-zá-ž])/g) || [])));
   const obsah = nactiObsah(strany, telo);
   const vydani = nactiVydani(strany, telo, obsah);
   const useky = rozdel(strany, telo, obsah);
   vydani.barva = barvaCisla(strany);
   const pred = strany.find(s => s.predel);
   if (pred) {
-    const v = pred.polozky.filter(p => !p.rot && !jeIkona(p.font) && p.text.trim() && p.y > 30 && p.y < pred.H - 60).sort((a, b) => a.poradi - b.poradi), max = Math.max(...v.map(p => p.vel));
-    const cti = x => x.map(p => p.text.trim()).join(' ').replace(/\s+/g, ' ').trim();
-    const t = cti(v.filter(p => p.vel > max * 0.7)), pod = cti(v.filter(p => p.vel <= max * 0.7 && p.vel > telo * 1.4));
+    const vse = pred.n % 2 === 0 && strany[pred.n] ? spojStrany(pred, strany[pred.n]) : pred.polozky;
+    const N = p => !p.rot && !jeIkona(p.font) && p.text.trim() && p.y > 50 && p.y < pred.H - 60 && p.vel > telo * 1.4 && /condensed|black|heavy/i.test(p.font);
+    const velke = vse.filter(N), max = Math.max(...velke.map(p => p.vel));
+    const v = velke.filter(p => p.x < pred.W || velke.some(q => q.x < pred.W && Math.abs(q.zakl - p.zakl) < 2 && Math.abs(q.vel - p.vel) < 1)).sort((a, b) => a.zakl - b.zakl || a.x - b.x);
+    const cti = x => radky(x).map(l => l.text.trim()).join(' ').replace(/\s+/g, ' ').trim();
+    const t = cti(v.filter(p => p.vel > max * 0.7)), pod = cti(v.filter(p => p.vel <= max * 0.7));
     if (t) { const o = obsah.tema && bezDiakritiky(obsah.tema) === bezDiakritiky(t) ? obsah.tema : hezky(t); vydani.tema = o; }
     vydani.temaText = hezky(pod);
-    const o = pred.obrazky.filter(o => o.w * o.h > pred.W * pred.H * 0.45).sort((a, b) => b.w * b.h - a.w * a.h)[0];
-    if (o) vydani.temaObr = await vyrizni(dok, pred, { ...o, cely: true, rovne: true }, platno, 2000);
+    const o = vrchni(pred.obrazky.filter(o => o.w * o.h > pred.W * pred.H * 0.45));
+    if (o) vydani.temaObr = await vyrizni(dok, pred, { ...o, rovne: true }, platno, 2000);
   }
   const clanky = [];
   for (let i = 0; i < useky.length; i++) {
@@ -47,6 +51,7 @@ export async function nactiCasopis(pdfjs, data, { postup = () => {}, platno }) {
   }
   const obalka = await vykresli(dok, strany[0], 900, platno);
   await dok.loadingTask?.destroy?.();
+  if (pred) { const u = uvodTematu(pred, strany, telo, vydani.tema); if (u) { const k = clanky.findIndex(c => c.strana > pred.n); clanky.splice(k < 0 ? clanky.length : k, 0, u); } }
   return { vydani, clanky, obalka, stran: strany.length };
 }
 
@@ -146,6 +151,7 @@ function najdiObrazky(pdfjs, ops, page) {
       const xs = [ctm[4], ctm[4] + ctm[0], ctm[4] + ctm[2], ctm[4] + ctm[0] + ctm[2]];
       const ys = [ctm[5], ctm[5] + ctm[1], ctm[5] + ctm[3], ctm[5] + ctm[1] + ctm[3]];
       const o = { x0: Math.min(...xs) - vx, x1: Math.max(...xs) - vx, y0: H - (Math.max(...ys) - vy), y1: H - (Math.min(...ys) - vy) };
+      o.plny = { x0: o.x0, x1: o.x1, y0: o.y0, y1: o.y1 }; // celý obrázek, i co přesahuje stranu
       o.x0 = Math.max(0, o.x0); o.y0 = Math.max(0, o.y0); o.x1 = Math.min(W, o.x1); o.y1 = Math.min(H, o.y1);
       o.w = o.x1 - o.x0; o.h = o.y1 - o.y0;
       if (f === O.paintImageXObject) { o.id = a[0]; o.pw = a[1]; o.ph = a[2]; }
@@ -170,11 +176,11 @@ function barvaCisla(strany) {
   return [...m].sort((a, b) => b[1] - a[1])[0]?.[0] || '';
 }
 
-function radky(polozky) {
+function radky(polozky, siroke) {
   const r = [];
   for (const p of polozky) {
     const l = r[r.length - 1];
-    if (l && Math.abs(l.zakl - p.zakl) < Math.max(2, l.vel * 0.35) && p.x > l.x1 - l.vel * 1.2 && p.x - l.x1 < l.vel * 1.6) {
+    if (l && Math.abs(l.zakl - p.zakl) < Math.max(2, l.vel * 0.35) && p.x > l.x1 - l.vel * 1.2 && (p.x - l.x1 < l.vel * 1.6 || (siroke && p.x - l.x1 < l.vel * 8 && Math.abs(l.zakl - p.zakl) < 0.5 && p.poradi - l.cast[l.cast.length - 1].poradi < 2.5))) { // řádek roztažený do bloku mívá velké mezery
       l.cast.push(p); l.x1 = Math.max(l.x1, p.x + p.w); if (p.text.trim()) l.vel = Math.max(l.vel, p.vel);
     } else if (p.text.trim()) r.push({ cast: [p], x0: p.x, x1: p.x + p.w, zakl: p.zakl, vel: p.vel, strana: p.strana });
   }
@@ -203,7 +209,7 @@ function nactiObsah(strany, telo) {
       } else ceka = /^(TÉMA|PEKÁRNA)|^[A-ZÁ-Ž\s]+$/.test(l.text.trim()) || l.text.length > 70 ? '' : l.text;
     }
   }
-  for (const s of strany.slice(1, 8)) if (s.jeObsah) { const dalsi = strany[s.n]; if (dalsi && dalsi.polozky.filter(p => !p.tmavePozadi).map(p => p.text).join('').length < 200) dalsi.jeObsah = true; }
+  for (const s of strany.slice(1, 8)) if (s.jeObsah) { const dalsi = strany[s.n]; if (dalsi && s.n % 2 === 0 && !out.some(o => o.strana === dalsi.n) && dalsi.polozky.filter(p => !p.tmavePozadi).map(p => p.text).join('').length < 200) dalsi.jeObsah = true; }
   return out;
 }
 
@@ -212,6 +218,10 @@ function nactiVydani(strany, telo, obsah) {
   const v = { cislo: null, obdobi: '', rocnik: '', tema: '' };
   let m = vse.match(/(\d{1,3})\.\s*číslo\s*[–-]?\s*([a-zá-ž]+\s*[\/–-]\s*[a-zá-ž]+\s*20\d\d)/i) || vse.match(/(\d{1,3})\s*[–-]\s*([a-zá-ž]+\s*[\/–-]\s*[a-zá-ž]+\s*20\d\d)/i);
   if (m) { v.cislo = +m[1]; v.obdobi = m[2].replace(/\s*[\/–-]\s*/, '/').toLowerCase(); }
+  else { // starší čísla mají označení jen svisle na straně s obsahem
+    const sv = strany.slice(0, 6).flatMap(s => [s.polozky.filter(p => p.rot).map(p => p.text).join('').replace(/\s+/g, '')]).join('\n').match(/(\d{1,3})[–-]([a-zá-ž]+\/[a-zá-ž]+)/i);
+    if (sv) { v.cislo = +sv[1]; v.obdobi = sv[2].toLowerCase(); }
+  }
   m = vse.match(/\b([IVX]+)\.\s*ročník/); if (m) v.rocnik = m[1];
   const ob = strany.find(s => s.jeObsah);
   if (obsah.tema) v.tema = obsah.tema;
@@ -225,6 +235,22 @@ function nactiVydani(strany, telo, obsah) {
 const hezky = s => (s === s.toUpperCase() && s.length > 1) ? s[0] + s.slice(1).toLowerCase() : s;
 
 /* ---------- rozdělení na články ---------- */
+
+// pod velkou fotkou bývá v sazbě zapomenutá starší, platí ta nakreslená naposledy
+const vrchni = a => { const m = Math.max(...a.map(o => o.w * o.h)); return a.filter(o => o.w * o.h > m * 0.9).pop(); };
+function maleTitulky(vod, podpisy, telo, zac) {
+  const out = [];
+  for (const p of vod.filter(p => jeTucne(p.font) && !/condensed/i.test(p.font) && !p.tmavePozadi && p.vel > telo * 1.5 && p.vel <= telo * 2.9 && p.y > 40 && p.text.trim().length > 1).sort((a, b) => a.zakl - b.zakl)) {
+    const h = out[out.length - 1];
+    if (h && p.zakl - h.y1 < p.vel * 1.7) { h.p.push(p); h.y1 = Math.max(h.y1, p.zakl); } else out.push({ y0: p.y, y1: p.zakl, p: [p] });
+  }
+  return out.filter(h => podpisy.some(p => p.zakl > h.y1 && p.zakl < h.y1 + 34) && !zac.some(z => h.y0 > z.y0 - 4 && h.y0 < z.y1 + 90));
+}
+// název z obsahu téže strany, který má s větou společné aspoň jedno delší slovo
+function nejblizsiObsah(h, obsah, n) {
+  const kmeny = t => t.split(/[^a-zá-ž]+/i).map(bezDiakritiky).filter(w => w.length > 4).map(w => w.slice(0, 4)), a = kmeny(h.p.map(p => p.text).join(' '));
+  return obsah.filter(o => o.strana === n).map(o => [kmeny(o.nazev).filter(w => a.includes(w)).length, o]).filter(x => x[0]).sort((x, y) => y[0] - x[0])[0]?.[1];
+}
 
 function rozdel(strany, telo, obsah) {
   const useky = [];
@@ -251,14 +277,21 @@ function rozdel(strany, telo, obsah) {
       const pod = podpisy.some(p => p.y > h.y0 && p.y < h.y1 + 190);
       return pod || (textu > 250 && !posledni && h.y0 < 140 && h.p.some(p => p.vel > telo * 3.6 && /[a-zá-ž]{4}/i.test(p.text)));
     });
-    if (hlavy.length && !zac.length && textu < 250) { if (!strany.some(q => q.predel) && s.obrazky.some(o => o.w * o.h > s.W * s.H * 0.45)) s.predel = true; posledni = null; continue; } // předělová strana
+    // rozhovor nebo anketa bez velkého titulku: tučná věta, hned pod ní podpis a název v obsahu
+    if (textu > 60 || s.n > 5) for (const h of maleTitulky(vod, podpisy, telo, zac)) {
+      const o = nejblizsiObsah(h, obsah, s.n); if (!o) continue;
+      zac.push({ ...h, nazev: o.nazev });
+    }
+    zac.sort((a, b) => a.y0 - b.y0);
+    if (hlavy.length && !zac.length && textu < 250 && s.n > 3) { if (!strany.some(q => q.predel) && s.obrazky.some(o => o.w * o.h > s.W * s.H * 0.45)) s.predel = true; posledni = null; continue; } // předělová strana
     if (!hlavy.length && textu < 120 && posledni) {
       const vObsahu = obsah.some(o => o.strana === s.n);
       if (vObsahu || !s.obrazky.length) { posledni = null; continue; }
     }
     if (posledni && (zac[0] ? zac[0].y0 : s.H) > 60) posledni.casti.push({ s, y0: 0, y1: zac[0] ? zac[0].y0 - 6 : s.H });
     zac.forEach((h, i) => {
-      posledni = { hlava: h, casti: [{ s, y0: i || (posledni && h.y0 > s.H * 0.3) ? h.y0 - 6 : 0, y1: zac[i + 1] ? zac[i + 1].y0 - 6 : s.H }] };
+      const nad = i || !posledni ? 0 : vod.filter(p => p.y > 45 && p.zakl < h.y0 - 4 && !p.tmavePozadi && Math.abs(p.vel - telo) < telo * TELO_ODCHYLKA).reduce((a, p) => a + p.text.length, 0);
+      posledni = { hlava: h, casti: [{ s, y0: i || nad > 120 || (posledni && h.y0 > s.H * 0.3) ? h.y0 - 6 : 0, y1: zac[i + 1] ? zac[i + 1].y0 - 6 : s.H }] };
       useky.push(posledni);
     });
   }
@@ -275,7 +308,7 @@ function rozdel(strany, telo, obsah) {
   // strany z obsahu, na kterých není text (fotopříloha, komiks), převezmeme jako obrázek
   for (const o of obsah) {
     const s = strany[o.strana - 1];
-    if (!s || s.jeObsah || /^editorial$/.test(bezDiakritiky(o.nazev)) || useky.some(u => u.casti.some(c => c.s === s))) continue;
+    if (!s || s.jeObsah || s.predel || /^editorial$/.test(bezDiakritiky(o.nazev)) || useky.some(u => u.casti.some(c => c.s === s))) continue;
     useky.push({ jenObraz: true, nazev: o.nazev, casti: [{ s, y0: 0, y1: s.H }] });
   }
   for (let i = useky.length - 1; i >= 0; i--) if (useky[i].hlava && /^editorial$/.test(bezDiakritiky(useky[i].hlava.p.map(p => p.text).join('')))) useky.splice(i, 1);
@@ -292,7 +325,7 @@ function rozdel(strany, telo, obsah) {
 async function slozClanek(pdfjs, dok, strany, u, telo, obsah, platno) {
   const prvni = u.casti[0].s;
   if (u.jenObraz) {
-    return /fotop/i.test(u.nazev) ? fotopriloha(dok, u, prvni, telo, platno) : komiks(dok, u, prvni, platno);
+    return /fotop/i.test(u.nazev) ? fotopriloha(dok, { ...u, strany }, prvni, telo, platno) : komiks(dok, u, prvni, platno);
   }
   // titulek
   const hl = u.hlava, hp = hl.p.slice().sort((a, b) => a.poradi - b.poradi);
@@ -305,26 +338,27 @@ async function slozClanek(pdfjs, dok, strany, u, telo, obsah, platno) {
   }
   if (tucne) nazev = nazev.trimEnd() + '**';
   nazev = nazev.replace(/\s+/g, ' ').replace(/ ([!?,:])/g, '$1').trim();
-  nazev = podleObsahu(nazev, obsah, prvni.n);
+  nazev = hl.nazev ? hl.nazev.replace(/^([^:]+: )(.+)$/, '$1**$2**') : podleObsahu(nazev, obsah, prvni.n);
 
   const S = prvni, y0 = hl.y0, vHlave = p => p.strana === S.n && p.y >= u.casti[0].y0;
   const vse = S.polozky.filter(p => vHlave(p) && p.y < u.casti[0].y1 && !p.rot && p.text.trim());
   // autor a zdroj
   const ikony = S.polozky.filter(p => vHlave(p) && /designball(edu|elec|users|docum)/i.test(p.font) && p.y > y0 && p.y < hl.y1 + 200 && !p.rot);
   // ikony: L pero (text), X foťák, l skupina (spolupráce), ostatní nápad, kresba nebo podklady
-  let autor = [], zdroj = [], spoluprace = [], dalsi = [], podpisY = null, kam = null;
-  for (const l of radky(vse.filter(p => /condensed/i.test(p.font) && /roboto/i.test(p.font) && p.vel < telo * 1.6).sort((a, b) => a.zakl - b.zakl || a.x - b.x))) {
+  let autor = [], zdroj = [], spoluprace = [], podklady = [], dalsi = [], podpisY = null, kam = null;
+  for (const l of radky(vse.filter(p => /condensed/i.test(p.font) && /roboto/i.test(p.font) && p.vel < telo * 1.95).sort((a, b) => a.zakl - b.zakl || a.x - b.x))) {
     const ik = ikony.filter(i => Math.abs(i.zakl - l.zakl) < 6), t = l.text.trim();
     if (!ik.length) { if (kam && l.zakl - podpisY < 18 && /\(\d/.test(t)) { for (const k of kam) k.push(t); podpisY = l.zakl; } continue; }
     podpisY = l.zakl;
     const ma = r => ik.some(i => r.test(i.font.slice(0, 15) + '|' + i.text)); kam = [];
     if (ma(/edu.*\|.*L/i)) kam.push(autor);
     if (ma(/elec.*\|.*X/i)) kam.push(zdroj);
-    if (ma(/users/i)) kam.push(spoluprace);
+    if (ma(/users|edu.*\|.*P/i)) kam.push(spoluprace);
+    if (ma(/docum|edu.*\|.*q/i)) kam.push(podklady);
     if (!kam.length) kam.push(dalsi);
     for (const k of kam) k.push(t);
   }
-  if (!autor.length) autor = dalsi.splice(0); spoluprace.push(...dalsi);
+  if (!autor.length) autor = dalsi.splice(0); podklady.push(...dalsi);
   const pouzite = new Set(hp);
   const vPodpisu = p => /condensed/i.test(p.font) && /roboto/i.test(p.font) && podpisY && p.zakl <= podpisY + 2 && p.y > y0;
   // podtitul: kondenzované verzálky pod titulkem
@@ -332,6 +366,7 @@ async function slozClanek(pdfjs, dok, strany, u, telo, obsah, platno) {
   // úvodník: tučné větší písmo
   const uvod = vse.filter(p => !pouzite.has(p) && !podt.includes(p) && !jeIkona(p.font) && jeTucne(p.font) && !/condensed/i.test(p.font) && p.vel > telo * 1.5 && p.vel <= telo * 2.9 && p.y > y0 && !p.tmavePozadi);
   let mez = Math.max(podpisY || 0, hl.y1) + 45;
+  if (/anketa/.test(bezDiakritiky(nazev))) uvod.length = 0;
   uvod.sort((a, b) => a.y - b.y);
   for (let i = 0; i < uvod.length; i++) { if (uvod[i].y > mez) { uvod.length = i; break; } mez = Math.max(mez, uvod[i].zakl + 32); }
   for (const p of [...podt, ...uvod]) pouzite.add(p);
@@ -351,14 +386,32 @@ async function slozClanek(pdfjs, dok, strany, u, telo, obsah, platno) {
       bloky.push({ t: 'obr', data: await vykresli(dok, s, 1500, platno, { x0: 45, x1: s.W - 45, y0: horni, y1: Math.min(cast.y1, s.H - 55) }), popis: '' });
       continue;
     }
-    if (/lustit|lusteni/.test(bezDiakritiky(nazev))) {
+    if (/anketa/.test(bezDiakritiky(nazev))) { // grafy jsou kreslené, převezmou se jako obrázek
+      const kousek = await vykresli(dok, s, 1700, platno, { x0: 40, x1: s.W - 40, y0: s === S ? Math.max(hl.y1 + 4, cast.y0) : 45, y1: Math.min(cast.y1, s.H - 55) });
+      if (s === S) { const z = kousek.getContext('2d'), k = kousek.width / (s.W - 80), y = Math.max(hl.y1 + 4, cast.y0); z.fillStyle = '#fff'; for (const p of s.polozky.filter(p => !p.rot && p.y > hl.y1 && (vPodpisu(p) || ikony.includes(p)))) z.fillRect((p.x - 44) * k, (p.zakl - p.vel - y) * k, (p.w + 10) * k, p.vel * 1.4 * k); }
+      bloky.push({ t: 'obr', data: orizni(kousek, platno), popis: '' }); continue;
+    }
+    if (/lustit|lusteni|soutezte/.test(bezDiakritiky(nazev))) {
       // úvodní odstavec jako text, zbytek strany tak, jak vypadá v tisku
       let horni = s === S ? Math.max(hl.y1, podpisY || 0) + 6 : 45;
-      if (s === S) {
+      // starší „Soutěžte se…“: titulek je šikmý a úvod stojí vedle křížovky, celá strana se vezme jako obrázek a titulek se zakryje
+      const stara = /soutezte/.test(bezDiakritiky(nazev)), okr = stara ? 5 : 40;
+      if (stara && s === S) horni = Math.min(...uvnitr.filter(p => !p.rot && !p.sikmo && !p.tmavePozadi && !jeIkona(p.font) && !vPodpisu(p) && p.y > 100 && p.vel > telo * 0.8 && p.vel < telo * 1.5 && p.text.trim().length > 2).map(p => p.y)) - 6;
+      if (s === S && !stara) {
         const t = odstavce(uvnitr.filter(p => !p.rot && !p.sikmo && !p.tmavePozadi && !jeIkona(p.font) && !vPodpisu(p) && p.y > horni - 4 && ((p.vel > telo * 0.8 && p.vel < telo * 1.5) || (jeTucne(p.font) && p.vel > telo * 3 && p.text.trim().length === 1)) && !/^[●⇒►\s]+$/.test(p.text)), telo, s.n).filter(t => t.t === 'p' && !t.h.startsWith('<b>') && t.h.length > 120).sort((a, b) => a.y - b.y)[0];
         if (t) { bloky.push(t); const pod = uvnitr.filter(p => !p.rot && p.text.trim() && p.y > horni + 10 && /^\s*\(?[A-ZÁ-Ž„\d]/.test(p.text) && jeTucne(p.font) && p.vel < telo * 2).map(p => p.y); const kon = t.konec; horni = Math.min(kon + 4, ...pod.filter(y => y > horni + 30).map(y => y - 4)); }
       }
-      const kousek = await vykresli(dok, s, 1700, platno, { x0: 40, x1: s.W - 40, y0: horni, y1: Math.min(cast.y1, s.H - 62) });
+      // rámeček s tajenkou občas sahá až k číslu strany, číslo se pak zakryje
+      const cis = s.polozky.find(p => !p.rot && p.y > s.H - 62 && /^\d{1,3}$/.test(p.text.trim()));
+      const dole = s.polozky.filter(p => !p.rot && (stara || p.tmavePozadi) && p !== cis && p.y > s.H - 95 && p.text.trim() && p.vel > telo * 0.8), spod = dole.length ? Math.max(...dole.map(p => p.zakl)) + 14 : 0;
+      const y1 = stara ? s.H - 10 : Math.min(cast.y1, Math.max(s.H - 62, Math.min(spod, s.H - 14)));
+      const kousek = await vykresli(dok, s, 1700, platno, { x0: okr, x1: s.W - okr, y0: horni, y1 });
+      if (stara && s === S) {
+        const z = kousek.getContext('2d'), k = kousek.width / (s.W - 2 * okr); z.fillStyle = '#fff';
+        for (const p of s.polozky.filter(p => p.sikmo && p.y < s.H * 0.4)) { z.save(); z.translate((p.x - okr) * k, (p.zakl - horni) * k); z.rotate(-p.uhel * Math.PI / 180); z.fillRect(-4 * k, -p.vel * 1.05 * k, (p.w + 10) * k, p.vel * 1.35 * k); z.restore(); }
+      }
+      if (cis && y1 > s.H - 62) { const k = kousek.width / (s.W - 2 * okr), z = kousek.getContext('2d'); z.fillStyle = '#fff'; z.fillRect((cis.x + cis.w / 2 - 15 - okr) * k, (cis.zakl - cis.vel * 0.36 - 14 - horni) * k, 30 * k, 28 * k); }
+      u.rubrika = 'LUŠTĚNÍ';
       bloky.push({ t: 'obr', data: orizni(kousek, platno), popis: '' });
       continue;
     }
@@ -369,6 +422,7 @@ async function slozClanek(pdfjs, dok, strany, u, telo, obsah, platno) {
     for (const o of s.obrazky) {
       const stred = (o.y0 + o.y1) / 2;
       if (stred < cast.y0 || stred > cast.y1 || o.w * o.h > s.W * s.H * 0.8) continue;
+      if (s.obrazky.slice(s.obrazky.indexOf(o) + 1).some(q => Math.abs(q.x0 - o.x0) < 4 && Math.abs(q.y0 - o.y0) < 4 && Math.abs(q.x1 - o.x1) < 4 && Math.abs(q.y1 - o.y1) < 4)) continue; // překrytý obrázek
       if (obr.some(q => Math.abs(q.o.x0 - o.x0) < 4 && Math.abs(q.o.y0 - o.y0) < 4)) continue;
       if (jeQR(o)) continue;
       if (s.polozky.filter(p => p.tmavePozadi && p.x > o.x0 && p.x < o.x1 && p.y > o.y0 && p.y < o.y1).reduce((a, p) => a + p.text.length, 0) > 260) continue; // podklad pod textem
@@ -389,45 +443,86 @@ async function slozClanek(pdfjs, dok, strany, u, telo, obsah, platno) {
   navaz(cist);
   let podtitul = spoj(podt).replace(/<[^>]+>/g, '').replace(/&amp;/g, '&');
   if (podtitul && bezDiakritiky(nazev).includes(bezDiakritiky(podtitul))) podtitul = '';
-  if (/^[^:]+: \*\*/.test(nazev) && !bezDiakritiky(nazev).startsWith(bezDiakritiky(hp.map(p => p.text).join('')))) { u.rubrika = nazev.split(':')[0]; nazev = '**' + nazev.replace(/^[^:]+:\s*\**/, ''); }
+  if (/^[^:]*(okénko|neplech|příloha|past)[^:]*: \*\*/i.test(nazev) && !bezDiakritiky(nazev).startsWith(bezDiakritiky(hp.map(p => p.text).join('')))) { u.rubrika = nazev.split(':')[0]; nazev = '**' + nazev.replace(/^[^:]+:\s*\**/, ''); }
   const zaver = cist.findIndex(b => b.t === 'p' && /^(<[bi]>)*Za redakci/.test(b.h)); if (zaver >= 0) cist.push(cist.splice(zaver, 1)[0]);
-  let uvodnik = spoj(uvod).replace(/<[^>]+>/g, '').replace(/&amp;/g, '&');
+  let uvodnik = spoj(hl.nazev && !/anketa/i.test(hl.nazev) ? hp : uvod).replace(/<[^>]+>/g, '').replace(/&amp;/g, '&');
+  if (uvodnik && uvodnik.length < 48 && !/[.!?…“]$/.test(uvodnik)) { cist.unshift({ t: 'h', h: esc(uvodnik) }); uvodnik = ''; }
   return {
-    nazev, podtitul, rubrika: u.rubrika.toUpperCase(), autor: autor.join(', ').replace(/,\s*,/g, ','), zdroj: zdroj.join(', '), spoluprace: spoluprace.join(', '),
+    nazev, podtitul, rubrika: u.rubrika.toUpperCase(), autor: autor.join(', ').replace(/,\s*,/g, ','), zdroj: zdroj.join(', '), spoluprace: spoluprace.join(', '), podklady: podklady.join(', '),
     uvodnik, strana: S.n, konec: u.casti[u.casti.length - 1].s.n, bloky: cist,
   };
 }
 
+// text přes hřbet: pdf.js vrátí na každé straně jen písmena, která na ní leží, řádky se tu zase spojí
+function spojStrany(l, r) {
+  const P = r.polozky.map(p => ({ ...p, x: p.x + l.W, poradi: p.poradi + 1e5 })), kraj = l.polozky.filter(q => !q.rot && q.x + q.w > l.W - q.vel * 0.7 && q.text.trim());
+  for (const p of P) {
+    if (p.rot || p.x > l.W + p.vel * 0.8) continue;
+    const q = kraj.find(q => Math.abs(q.zakl - p.zakl) < 1.5 && Math.abs(q.vel - p.vel) < 0.6 && q.x < p.x + 0.6);
+    if (!q) continue;
+    p.poradi = q.poradi + 0.5;
+    if (p.x < q.x + q.w - p.vel * 0.12 && p.text[0] === q.text.trimEnd().slice(-1)) { const d = p.w / p.text.length; p.text = p.text.slice(1); p.x = q.x + q.w; p.w -= d; }
+  }
+  return [...l.polozky, ...P].filter(p => p.text).sort((a, b) => a.poradi - b.poradi);
+}
+
+// pořadí čtení podle sloupců (mezera mezi sloupci = místo, kam nesahá žádný řádek)
+function poSloupcich(P, telo) {
+  const T = P.filter(p => p.text.trim()).sort((a, b) => a.x - b.x), meze = []; let konec = -1e9;
+  for (const p of T) { if (p.x > konec + 5) meze.push(p.x - 1); konec = Math.max(konec, p.x + p.w); }
+  const sl = p => meze.filter(m => p.x >= m).length, y = p => p.vel > telo * 3 ? -1 : p.zakl;
+  return P.map(p => [p, sl(p), y(p)]).sort((a, b) => a[1] - b[1] || (Math.abs(a[2] - b[2]) > 1.5 ? a[2] - b[2] : a[0].x - b[0].x)).map(([p], i) => ({ ...p, poradi: i }));
+}
+
+// některá čísla mají přímo na předělové straně krátký úvod k tématu
+function uvodTematu(s, strany, telo, tema) {
+  const dva = s.n % 2 === 0 && strany[s.n], vse = dva ? spojStrany(s, dva) : s.polozky;
+  const bl = odstavce(poSloupcich(vse.filter(p => !p.rot && !jeIkona(p.font) && p.y > 45 && p.zakl < s.H - 15 && ((Math.abs(p.vel - telo) < telo * TELO_ODCHYLKA) || (jeTucne(p.font) && /roboto/i.test(p.font) && p.vel > telo * 3 && p.text.trim().length === 1)) && !/^[●⇒►\s]+$/.test(p.text)), telo), telo, s.n);
+  if (bl.reduce((a, b) => a + b.h.length, 0) < 500) return null;
+  const c = bl.map(b => ({ t: b.t, h: b.h })); if (c.every(b => /^<b>[^<]*(<\/?i>[^<]*)*<\/b>$/.test(b.h))) c.forEach(b => { b.h = b.h.slice(3, -4); }); navaz(c); let autor = '';
+  const z = c[c.length - 1], m = z.h.match(/\s*\(([A-ZÁ-Ž]{2,3}(?:&amp;[A-ZÁ-Ž]{2,3})*)\)\s*((?:<\/[bi]>)*)$/); if (m) { autor = m[1].replace(/&amp;/g, ', '); z.h = z.h.slice(0, m.index) + m[2]; }
+  return { nazev: `**${tema}**`, podtitul: '', rubrika: 'TÉMA', autor, zdroj: '', spoluprace: '', podklady: '', uvodnik: '', strana: s.n, konec: dva ? s.n + 1 : s.n, bloky: c };
+}
+
 // celostránková fotka, pod ní souřadnice, místo a text, na konci iniciály autora
 async function fotopriloha(dok, u, s, telo, platno) {
-  const misto = u.nazev.replace(/^[^:]+:\s*/, '');
-  const v = s.polozky.filter(p => !p.rot && p.text.trim()), text = v.filter(p => p.vel < telo * 1.25), vetsi = v.filter(p => p.vel >= telo * 1.25);
+  const misto = u.nazev.replace(/^[^:(]+[:(]\s*/, '').replace(/\)\s*$/, '');
+  const v = s.polozky.filter(p => !p.rot && p.text.trim() && !(p.y < 45 && p.vel > telo * 1.25) && !(p.y > s.H - 62 && /^\d{1,3}$/.test(p.text.trim()))), text = v.filter(p => p.vel < telo * 1.25), vetsi = v.filter(p => p.vel >= telo * 1.25);
   let h = sluc(radky(text.sort((a, b) => a.poradi - b.poradi))).replace(/<\/?[bi]>/g, '').trim(), autor = '';
   const m = h.match(/\s*\(([A-ZÁ-Ž]{1,3}\.?\s?[A-ZÁ-Ž]{0,2}\.?)\)\s*$/); if (m) { autor = m[1]; h = h.slice(0, m.index).trim(); }
   const L = radky(vetsi.sort((a, b) => a.zakl - b.zakl || a.x - b.x)).map(l => l.text.trim());
   const sour = L.filter(t => /^[NSEWZVJ]\s*\d/.test(t)).join(' '), kde = L.filter(t => !/^[NSEWZVJ]\s*\d/.test(t)).join(' ');
+  const zdr = s.polozky.filter(p => p.rot && !jeIkona(p.font)).sort((a, b) => a.poradi - b.poradi).map(p => p.text).join('').trim();
+  const hotova = f => ({ nazev: `**${misto[0].toUpperCase()}${misto.slice(1)}**`, podtitul: [kde && bezDiakritiky(kde) !== bezDiakritiky(misto) ? kde : '', sour].filter(Boolean).join(', '), rubrika: 'FOTOPŘÍLOHA', autor, zdroj: domena(zdr), spoluprace: '', uvodnik: '', strana: s.n, konec: s.n,
+    bloky: [{ t: 'obr', data: f, popis: '' }, ...(h ? [{ t: 'p', h }] : [])] });
   // fotka končí tam, kde začíná jednobarevný pruh s textem
   const c = await vykresli(dok, s, 1500, platno), k = c.width / s.W, x = c.getContext('2d', { willReadFrequently: true });
   let y = Math.round((Math.min(s.H, ...v.map(p => p.y)) - 6) * k); const strop = c.height * 0.4;
   const jednobarevny = yy => { const d = x.getImageData(0, yy, c.width, 1).data; let mn = [255, 255, 255], mx = [0, 0, 0]; for (let i = c.width * 0.05 | 0; i < c.width * 0.9; i += 6) for (let q = 0; q < 3; q++) { const w = d[i * 4 + q]; if (w < mn[q]) mn[q] = w; if (w > mx[q]) mx[q] = w; } return mx.every((w, q) => w - mn[q] < 14); };
-  if (y < c.height && jednobarevny(y)) while (y > strop && jednobarevny(y)) y -= 2;
+  const pruh = y < c.height && jednobarevny(y);
+  if (pruh) while (y > strop && jednobarevny(y)) y -= 2;
+  const velka = !pruh && vrchni(s.obrazky.filter(o => o.h > s.H * 0.85 && o.w > s.W * 0.85));
+  if (velka) {
+    let d = await vyrizni(dok, s, velka, platno, 1900); const pr = u.strany && s.n % 2 === 0 ? u.strany[s.n] : null, q = pr && pr.obrazky.findLast(o => o.x0 < 3 && Math.abs(o.h - velka.h) < 8 && Math.abs(o.y0 - velka.y0) < 6);
+    if (q && !pr.polozky.some(p => !p.rot && p.vel > telo * 2.9 && p.y > 45 && p.text.trim().length > 1)) d = spojVedle(d, await vyrizni(dok, pr, q, platno, 1900), platno);
+    return hotova(d);
+  }
   const f = platno(Math.round(c.width * 0.955), Math.max(10, y)); f.getContext('2d').drawImage(c, 0, 0);
-  const zdr = s.polozky.filter(p => p.rot && !jeIkona(p.font)).sort((a, b) => a.poradi - b.poradi).map(p => p.text).join('').trim();
-  return { nazev: `**${misto[0].toUpperCase()}${misto.slice(1)}**`, podtitul: [kde && bezDiakritiky(kde) !== bezDiakritiky(misto) ? kde : '', sour].filter(Boolean).join(', '), rubrika: 'FOTOPŘÍLOHA', autor, zdroj: domena(zdr), spoluprace: '', uvodnik: '', strana: s.n, konec: s.n,
-    bloky: [{ t: 'obr', data: f, popis: '' }, ...(h ? [{ t: 'p', h }] : [])] };
+  return hotova(f);
 }
 const domena = t => { const m = t.match(/^https?:\/\/(?:www\.)?([^\/\s]+)/); return m ? m[1] : t; };
 
 async function komiks(dok, u, s, platno) {
-  const m = u.nazev.match(/^([^:]+):\s*(.+)$/);
-  const autor = radky(s.polozky.filter(p => p.text.trim() && !p.tmavePozadi)).map(l => l.text).find(t => /\(\d\.\s*[A-Z]\)/.test(t)) || autorNaVysku(s);
+  const m = u.nazev.match(/^(.+?)(?::| [–-])\s*(.+)$/);
+  const autor = radky(s.polozky.filter(p => p.text.trim() && !jeIkona(p.font) && !p.tmavePozadi)).map(l => l.text).find(t => /\(\d\.\s*[A-Z]\)/.test(t)) || autorNaVysku(s);
   const o = s.obrazky.slice().sort((a, b) => b.w * b.h - a.w * a.h)[0];
   // strana tak, jak je v tisku, jen bez čísla strany, rubriky a svislého podpisu
   let c = await vykresli(dok, s, 1800, platno); const x = c.getContext('2d'), k = c.width / s.W; x.fillStyle = '#fff';
   const zakryj = (a, b, w, h) => x.fillRect(a * k, b * k, w * k, h * k);
   for (const p of s.polozky.filter(p => p.text.trim())) {
     if (!p.rot && p.y > s.H - 62 && /^\d{1,3}$/.test(p.text.trim())) zakryj(p.x + p.w / 2 - 15, p.zakl - p.vel * 0.36 - 14, 30, 28);
-    if (p.rot && /condensed/i.test(p.font) || jeIkona(p.font)) zakryj(p.x - p.vel * 1.1, p.zakl - p.w - 3, p.vel * 1.6, p.w + 6);
+    if (!p.rot && p.y > s.H - 62 && /condensed/i.test(p.font) && /roboto/i.test(p.font)) zakryj(p.x - 24, p.zakl - p.vel, p.w + 30, p.vel * 1.4);
+    if (p.rot && /condensed/i.test(p.font) || p.rot && jeIkona(p.font)) zakryj(p.x - p.vel * 1.1, p.zakl - p.w - 3, p.vel * 1.6, p.w + 6);
   }
   if (o && o.w * o.h > s.W * s.H * 0.3 && o.w < s.W - 8) { const n = platno(Math.round(o.w * k), Math.round(o.h * k)); n.getContext('2d').drawImage(c, -o.x0 * k, -o.y0 * k); c = n; }
   c = orizni(c, platno);
@@ -511,7 +606,7 @@ function popisek(s, o) {
 function styl(font) { return (jeTucne(font) ? 'b' : '') + (jeKurziva(font) ? 'i' : ''); }
 
 function odstavce(polozky, telo, strana) {
-  const lin = radky(polozky.sort((a, b) => a.poradi - b.poradi));
+  const lin = radky(polozky.sort((a, b) => a.poradi - b.poradi), true);
   // iniciála se přilepí k následujícímu řádku
   const L = [];
   for (let i = 0; i < lin.length; i++) {
@@ -529,7 +624,10 @@ function odstavce(polozky, telo, strana) {
   const okraj = l => Math.max(...L.filter(q => Math.abs(q.x0 - l.x0) < 45 && q.x1 > l.x0 && Math.abs(q.zakl - l.zakl) < 260).map(q => q.x1));
   const out = []; let a = null, pred = null;
   for (const l of L) {
-    const f = styl(l.cast.find(c => c.text.trim())?.font || ''), odr = /^\s*([•▪‣]|[-–]\s|\d+\)\s)/.test(l.text);
+    const f = styl(l.cast.find(c => c.text.trim())?.font || '');
+    let odr = /^\s*([•▪‣]|[-–]\s|\d+\)\s)/.test(l.text);
+    // pomlčka na začátku řádku uprostřed věty není odrážka
+    if (odr && pred && !a.odr && /^\s*[-–]\s/.test(l.text) && pred.x1 > okraj(pred) - 9 && !/[.:;!?…]\s*$/.test(pred.text)) odr = false;
     let novy = !pred;
     if (pred) {
       const dy = l.zakl - pred.zakl, plny = pred.x1 > okraj(pred) - 9;
@@ -557,6 +655,14 @@ function odstavce(polozky, telo, strana) {
 }
 
 // řádky -> HTML s <b>/<i>, dělení slov na konci řádku se zruší
+// iniciála „V“ + „devět“: jestli je to předložka nebo začátek slova, prozradí slova v časopisu
+let slova = new Set();
+const CASTA = new Set('co rámci letiště našemu bilbaa jednoduchosti přes tomto této tom tu době roce pátek pondělí úterý středu sobotu neděli devět deset letošním dnešní teď přeci přece tak proto'.split(' '));
+function predlozka(i, zbytek) {
+  const z = (zbytek.match(/^[a-zá-ž]+/) || [''])[0];
+  return /^[VIKSZOUA]$/.test(i) && z.length > 1 && (z !== 'co' || i === 'A') && !slova.has(i.toLowerCase() + z) && (CASTA.has(z) || (z.length > 3 && slova.has(z)));
+}
+
 function sluc(lin) {
   let kusy = [];
   lin.forEach((l, i) => {
@@ -567,7 +673,7 @@ function sluc(lin) {
       if (d && c.x - (d.x + d.w) > c.vel * 0.17 && !/\s$/.test(d.text) && !/^\s/.test(t)) t = ' ' + t;
       if (prvni && t.trim()) {
         prvni = false;
-        if (l.inic) t = l.inic + t.trimStart();
+        if (l.inic) { t = t.trimStart(); t = l.inic + (predlozka(l.inic, l.cast.slice(k).map(c => c.text).join('').trim()) ? ' ' : '') + t; }
         else if (i) {
           const z = kusy[kusy.length - 1];
           if (z && /[a-zá-ž]-\s*$/i.test(z.t) && /^\s*-/.test(t)) { z.t = z.t.trimEnd(); t = t.trimStart().slice(1); }
@@ -636,17 +742,16 @@ async function surovy(dok, s, o, platno) {
 }
 
 const MAX = 1400;
-async function vyrizni(dok, s, o, platno, max = MAX, naBilou = false) {
-  if (o.id && o.rovne && o.cely) {
+async function vyrizni(dok, s, o, platno, max = MAX) {
+  if (o.id && o.rovne) {
     const { im, zd } = await surovy(dok, s, o, platno) || {};
     if (zd) {
-      const w = im.width, h = im.height;
-      // nepropustné fotky bereme přímo, s průhledností raději výřez strany
+      // samotná fotka bez textů, které přes ni v sazbě leží; výřez podle toho, co je na straně vidět
+      const p = o.plny, W = im.width, H = im.height, fx = (o.x0 + s.ox - p.x0) / (p.x1 - p.x0), fy = (o.y0 - p.y0) / (p.y1 - p.y0);
+      const sx = Math.max(0, fx) * W, sy = Math.max(0, fy) * H, w = Math.min(W - sx, (o.x1 - o.x0) / (p.x1 - p.x0) * W), h = Math.min(H - sy, (o.y1 - o.y0) / (p.y1 - p.y0) * H);
       const k = Math.min(1, max / Math.max(w, h * 0.8)), c = platno(Math.round(w * k), Math.round(h * k)), x = c.getContext('2d');
-      x.drawImage(zd, 0, 0, c.width, c.height);
-      const a = x.getImageData(0, 0, c.width, c.height).data; let pr = 0;
-      for (let i = 3; i < a.length; i += 400) if (a[i] < 200) pr++;
-      if (pr < 5 || naBilou) { x.globalCompositeOperation = 'destination-over'; x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); return c; }
+      x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.drawImage(zd, sx, sy, w, h, 0, 0, c.width, c.height);
+      return c;
     }
   }
   return vykresli(dok, s, Math.min(max, Math.round(o.w * 4)), platno, o);

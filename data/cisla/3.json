@@ -1,0 +1,515 @@
+{
+ "cislo": 3,
+ "obdobi": "leden/únor 2018",
+ "rocnik": "I",
+ "tema": "Zimní sporty",
+ "temaText": "Od krasobruslení po čtyřbob",
+ "temaObr": "",
+ "barva": "#295e71",
+ "akcent": "#fcbf05",
+ "hlavni": "do-koreji-ve-ctyrbobu",
+ "clanky": [
+  {
+   "nazev": "Syndrom **fotrovatění**",
+   "podtitul": "",
+   "rubrika": "FEJETON",
+   "autor": "Martin Žáček",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Každý z nás už jistě obdržel od svědomitého rodiče nějaké to kázání. Většině z nás u těchto příležitostí běží hlavou, co asi dnes bude k obědu, avšak já, jakožto avantgardní paragon mládí a idol náctiletých, jsem se rozhodl, že to nenechám jen tak. Předem varuji, zažil jsem věci dosud nepoznané...",
+   "strana": 2,
+   "konec": 2,
+   "bloky": [
+    {
+     "t": "p",
+     "h": "Celé to začalo velmi prostě: provedl jsem nějakou tu vylomeninu, vyslechl si následnou přednášku o nezodpovědnosti od svého otce, a když jsem se den nato vzbudil, nabyl jsem pevného přesvědčení, že pokud se chci vyhnout nezodpovědnému chování, musím se chovat jako on."
+    },
+    {
+     "t": "p",
+     "h": "Abych předešel případným komplikacím, odcizil jsem již den předem otcovy ranní trenky, které jsem zodpovědně vyměnil za své dětské a poněkud furiantské pyžamo. Jenomže má osobnostní proměna automaticky nepřinesla i tu tělesnou, tudíž jsem si musel sehnat i kožený opasek, stejně jako tatínek. Když jsem poté takto opásán vpochodoval do kuchyně, sklidil jsem, i přes svou nově nalezenou důstojnost, salvy smíchu. Tak ať! Já se rozhodit nenechal! Odměřeně jsem požádal o hrnek černé kávy, roztáhl si u stolu noviny a čekal. Musím říci, nápoj to byl tuze hořký a mírně řečeno <i>hnusný</i> , ale zodpovědně jsem usoudil, že polykat hořkost k životu dospělého patří. Po úspěšném zdolání půlhrnku jsem se odebral do svého šatníku, vybral vhodný oděv, doplnil o oku lahodící kravatu (zapůjčenou s přesně nestanovenou dobou vrácení) a s pracovní brašnou v levé ruce se vydal přímou cestou za sebezdokonalením (tedy, pro vás, do školy)."
+    },
+    {
+     "t": "p",
+     "h": "Zvláštní bylo, že toho dne dostal otec výpověď, neboť přišel pozdě na velmi důležitou schůzku. nemohl totiž najít svou brašnu, v níž měl patřičné dokumenty. Jak nezodpovědné! Měl si uvědomit, že je živitel rodiny, i když možná teď tahle funkce připadla mně!"
+    }
+   ],
+   "id": "syndrom-fotrovateni"
+  },
+  {
+   "nazev": "**Krasobruslení**",
+   "podtitul": "",
+   "rubrika": "SPORT",
+   "autor": "Dorota Horáčková",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Krasobruslení pro mě znamená všechno. Vlastně si ani nevzpomínám, co jsem dělala před tím, než jsem poprvé nazula brusle. Na ledě trávím pět až šest dní v týdnu už čtrnáct let. V úterý a sobotu vstávám v pět hodin. Běhám, baletím. Každý druhý víkend v sezóně trávím na závodech, léto po soustředěních a kromě školy se mi do denního rozvrhu moc dalších věcí nevejde. Nic bych ale neměnila.",
+   "strana": 4,
+   "konec": 5,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/3/02-1.jpg",
+     "popis": "",
+     "w": 1400,
+     "h": 1014
+    },
+    {
+     "t": "p",
+     "h": "U tohoto druhu sportu je důležité začít včas. Já přišla na nábor v šesti letech a málem už jsem šanci být součástí oddílu nedostala. Naštěstí jsem měla základy pevného držení těla a jakéhosi souznění s hudbou z několika let moderní gymnastiky. A tak mě i přes mé „stáří“ přeci jen vzali. Pak je důležité vydržet. Pokroků a úspěchů se dosahuje ve vyšším věku už jen velmi pomalu, někdy dokonce vůbec, a to se stává impulzem pro ukončení bruslařské kariéry."
+    },
+    {
+     "t": "p",
+     "h": "Ohledně financí, rozhodně to není jeden z nejlevnějších sportů. Brusle se speciálními noži jsou samozřejmostí. Tady se dostáváme na částku kolem 11000 za boty, 9000 za nože a to nemluvím o tom, že boty je potřeba nejdéle po dvou letech vyměnit a nože klidně i po jediné sezóně. Kostým může vyšplhat i nad 10 tisíc korun. K tomu je zapotřebí platit trenéra, příspěvky klubu a startovné. Většina závodů se navíc odehrává na Moravě. Sice poznáte spousty míst (zimních stadionů), ale zadarmo tam nedojedete."
+    },
+    {
+     "t": "p",
+     "h": "Rozlišujeme několik kategorií dle věku. Od toho se poté odvíjí množství programů (1-2), jejich délka a náplň. Krasobruslení lze dělat na několika úrovních. Nejvyšší soutěže jsou hodnoceny dle ISU systému, vytvořeném Mezinárodní bruslařskou unií. Hodnocení probíhá na počítačích ve speciálním programu a jednotlivé prvky jsou podrobně natočeny, aby se k nim rozhodčí mohli po předvedení vracet. Nižší soutěže jako jsou například skupiny A nebo B jsou hodnoceny bez pomocí techniky a bodové hodnocení je taháno „ručně“ na tabulkách. Co se týče dosažení mezinárodních příček, je to často o dost složitější než jinde. Zahraniční i místní konkurence je obrovská a pro většinu bruslařů jsou podmínky reprezentačních prověrek téměř nesplnitelné."
+    },
+    {
+     "t": "p",
+     "h": "Známka za váš program má dvě části. Nejprve rozhodčí ohodnotí technickou stránku vašeho programu. Provedení skoků, piruet, správné hrany u krokových pasáží. Mluvíme zde o estetickém sportu a tak se známky z dojmu, druhá část skládá který jste v rozhodčích zanechali, vašich bruslařských dovedností, jako je například skluz a předvedení celé jízdy."
+    },
+    {
+     "t": "p",
+     "h": "Ačkoli je krasobruslení, ne ve všech případech, individuální sport, poznala jsem tu kamarády na celý život. Vídáte se totiž dennodenně, máte stejnou náplň života, stejnou zálibu. Nemluvím jen o holkách v našem klubu, ale bruslařskou rodinu jsem rozšířila i lidmi z Brna, Českého Těšína nebo Prahy. A krasobruslení mi přineslo nejen to. Naučilo mě trpělivosti, zodpovědnosti, tomu, že bez práce nejsou koláče, že všechno je jen na vás. Dává mi taky tu neuvěřitelnou možnost uniknout pryč. Jakmile totiž začne hrát hudba, nic a nikdo jiný než já a ledová plocha neexistuje."
+    }
+   ],
+   "id": "krasobrusleni"
+  },
+  {
+   "nazev": "**Kalendárium** – březen, duben",
+   "podtitul": "",
+   "rubrika": "KALENDÁRIUM",
+   "autor": "Zdeňka Protivánková",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "I během následujících měsíců máme před sebou řadu velice zajímavých svátků, které nás čekají a neminou. Čeká nás Mezinárodní den smutku, jehož datum je až podezřele blízko maturitních termínů, předcházený Dnem nenávisti (neměly by tyto svátky spíš být někdy v zimě, kdy je všude pošmourno než na jaře, kdy se vše pobouzí k životu a svět začíná být veselejší?). Doufám, že si na pár významných dní vzpomenete a patřičně je oslavíte! Třeba tím, že se na Světový den divadla zajdete podívat na nějaké představení.",
+   "strana": 6,
+   "konec": 6,
+   "bloky": [
+    {
+     "t": "h",
+     "h": "Březen"
+    },
+    {
+     "t": "li",
+     "h": "<b>1.3.</b> Mezinárodní den omylů v kalendáři"
+    },
+    {
+     "t": "li",
+     "h": "<b>6. 3.</b> Den jódu"
+    },
+    {
+     "t": "li",
+     "h": "<b>8. 3.</b> Mezinárodní den žen Mezinárodní den ledvin"
+    },
+    {
+     "t": "li",
+     "h": "<b>10. 3.</b> Evropský den památky obětem terorismu"
+    },
+    {
+     "t": "li",
+     "h": "<b>15. 3.</b> Mezinárodní den spotřebitelských práv Mezinárodní den proti policejní brutalitě"
+    },
+    {
+     "t": "li",
+     "h": "<b>18. 3.</b> Mezinárodní den nenávisti"
+    },
+    {
+     "t": "li",
+     "h": "<b>27. 3.</b> Světový den divadla"
+    },
+    {
+     "t": "li",
+     "h": "<b>28. 3.</b> Den učitelů v ČR"
+    },
+    {
+     "t": "h",
+     "h": "Duben"
+    },
+    {
+     "t": "li",
+     "h": "<b>1. 4.</b> Mezinárodní den ptactva"
+    },
+    {
+     "t": "li",
+     "h": "<b>2. 4.</b> Světový den zvýšení povědomí o autismu"
+    },
+    {
+     "t": "li",
+     "h": "<b>4. 4.</b> Světový den proti nášlapným minám"
+    },
+    {
+     "t": "li",
+     "h": "<b>7. 4.</b> Mezinárodní den zdraví"
+    },
+    {
+     "t": "li",
+     "h": "<b>12. 4.</b> Mezinárodní den letectví a kosmonautiky"
+    },
+    {
+     "t": "li",
+     "h": "<b>20. 4.</b> Mezinárodní den svobody tisku"
+    },
+    {
+     "t": "li",
+     "h": "<b>27. 4.</b> Mezinárodní den smutku"
+    },
+    {
+     "t": "li",
+     "h": "<b>29. 4.</b> Mezinárodní den tance"
+    }
+   ],
+   "id": "kalendarium-brezen-duben"
+  },
+  {
+   "nazev": "Lední **hokej**",
+   "podtitul": "",
+   "rubrika": "SPORT",
+   "autor": "Filip Král",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Lední hokej je jeden z nejnáročnějších sportů, které si člověk může vybrat. Jeho kolébkou, jak je obecně známo, je Kanada, kde jsou vychováváni nejlepší hokejisté světa a dle průzkumu, statistik a všemožných tabulek právě Kanada patří k absolutní špičce od počátku hokeje až do současnosti. Z vlastních zkušeností mohu potvrdit náročnost, jelikož za jeden vydatný trénink lze mít až o tři kila méně, než před samotným tréninkem, což samo o sobě vypovídá o výdeji energie.",
+   "strana": 7,
+   "konec": 7,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/3/04-1.jpg",
+     "popis": "",
+     "w": 1400,
+     "h": 920
+    },
+    {
+     "t": "p",
+     "h": "K úspěchu v ledním hokeji slouží jediný klíč. Píle! Jedině tvrdým tréninkem a bezmezným odhodláním lze dosáhnout hokejistova cíle, což je samozřejmě: <i>být co nejlepším</i>. Toto přirozeně hokejoví trenéři, ba i hráči moc dobře vědí, proto tréninky každý den v týdnu jsou pro nejvyšší úrovně samozřejmostí."
+    },
+    {
+     "t": "p",
+     "h": "V České republice máme celkem pět hokejových soutěží, rozdělených podle výkonu jednotlivých týmů. V nejvyšší soutěži, České extralize, se můžeme setkat s nejznámějšími hokejovými kluby, jako je například HC Sparta Praha, či HC Bílí Tygři Liberec, přičemž v letošní sezóně se Liberec nachází na devátém místě a Sparta hned na desátém z celkových čtrnácti míst."
+    },
+    {
+     "t": "p",
+     "h": "Jak jsem již zmínil, vlastní zkušenost s tímto sportem mám. Už čtrnáct let se mu týden co týden věnuji a patří k hlavní náplni mého života. Určitě hokej doporučuji všem mladým sportovcům, kteří jsou průbojní a motivovaní k tomu, aby dosahovali co nejlepších výsledků. S dobrým kolektivem se jako i pro mě může hokej stát vším."
+    }
+   ],
+   "id": "ledni-hokej"
+  },
+  {
+   "nazev": "Je dobré si vyzkoušet, **co vás vlastně baví**",
+   "podtitul": "Rozhovor s paní prof. Ivou Hluchou",
+   "rubrika": "ROZHOVOR",
+   "autor": "Tereza Hájková, Tomáš Suchý",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "I v tomto čísle nám poskytla rozhovor další z našich profesorek. Na naší škole není už úplným nováčkem a potkávat se s ní můžete především v hodinách anglického jazyka, ale ani tělesná výchova jí není cizí. V životě si vyzkoušela mnoho povolání, žila v mnoha zemích a načerpala zkušenosti, které se do života hodí.",
+   "strana": 8,
+   "konec": 10,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/3/05-1.jpg",
+     "popis": "",
+     "w": 588,
+     "h": 824
+    },
+    {
+     "t": "h",
+     "h": "Co vás přivedlo k tomu stát se učitelkou? Proč vyučujete zrovna anglický jazyk a tělesnou výchovu? Jaké máte vzdělání (kde jste studovala)? Přála jste si vždy stát se učitelkou?"
+    },
+    {
+     "t": "p",
+     "h": "Musím se přiznat, že cesta to byla dlouhá, překvapující, a s mnoha odbočkami. V dětství ani na gymnáziu jsem rozhodně netoužila strávit ve škole jakýkoliv čas navíc, nikdy jsem ani nebyla premiant a během školní docházky jsem se spíše těšila, co bude po škole, až nastane ten opravdový život."
+    },
+    {
+     "t": "p",
+     "h": "První varovné příznaky se ale u mě projevily přes sport, kdy jsem po skončení svého aktivního cvičení sportovní gymnastiky, začala trénovat děti a moc mě to bavilo. Vystudovala jsem tedy magisterské studium na pedagogické fakultě J. E. Purkyně, obor tělesná výchova – zeměpis. Angličtina mě vždy bavila a zlákala mě možnost odjet na nějakou dobu do Velké Británie jako au-pair. Během studia jsem ještě absolvovala jedno prodloužené léto na brigádě v USA. Po dokončení studia jsem už do USA jela za přáteli a za prací. Angličtinu jsem si zamilovala a postupně dostudovala, dodělala si metodické vzdělání a začala vyučovat soukromě a v jazykových školách."
+    },
+    {
+     "t": "h",
+     "h": "Vykonávala jste i jiné profese než učitelství?"
+    },
+    {
+     "t": "p",
+     "h": "Ano, mnoho. V Česku i zahraničí. Ve školství pracuji vlastně až posledních 6 let. Během vysoké školy a po ní jsem pracovala ve Velké Británii, USA, Irsku a Rakousku. Má nejoblíbenější profese tehdy byla sportovní instruktor lyžování, lezení a jízdy na kajaku. To už jsem ale měla odpovídající vzdělání. Předtím jsem v Anglii začínala prací au-pair, což byla tehdy pro Češky jedna z mála dostupných možností, jak se zabydlet a naučit jazyk v anglicky mluvícím světě. Následovaly pobyty v USA. Tam jsem pracovala jako vedoucí na dětském táboře a servírka v restauracích. Takovou práci v USA najdete vždy. Byly ovšem omezené možnosti, studentské vízum na práci člověk dostal jen jednou, tak to občas bylo napínavé. V Česku jsem prozkoumávala pracovní trh také v různých oblastech, v knihovně a informačním centru, v průmyslu na logistice, a konečně v jazykové škole a při soukromé výuce. Je dobré si vyzkoušet, co vás vlastně baví."
+    },
+    {
+     "t": "h",
+     "h": "Jelikož učíte jazyk, co si myslíte o výjezdu studentů do USA, Velké Británie nebo na Nový Zéland na delší dobu, min. půl roku?"
+    },
+    {
+     "t": "p",
+     "h": "Je to skvělá možnost, jak se naučit jazyk, ale hlavně je to pro Vás příležitost sami sebe lépe poznat, podívat se, jak žijí lidé jinde, poznat nové lidi. Když vycestujete, o mnoho se tím obohatíte. Také je skvělé, že když jedete na pobyt do školy, učíte se v tamních školách spisovnou angličtinu. Při cestování a brigádách většinou stačí k dorozumění mnohem méně. Ale netvrdím, že takový výjezd je nezbytný zrovna v tomto věku. Žít s cizí rodinou je někdy dost náročné, až nemožné, nehledě na finanční nedostupnost jazykových pobytů pro většinu studentů.Máte spoustu času i po maturitě nebo během studia na vysoké škole."
+    },
+    {
+     "t": "h",
+     "h": "Hrála jste profesionálně nějaký sport?"
+    },
+    {
+     "t": "p",
+     "h": "Ano, sport byl odmalička mou vášní a stále je. V šesti letech jsem začala chodit na sportovní gymnastiku a postupem času se trénink stával každodenní součástí a náplní času. Na druhém stupni dru ZŠ jsme už trénovali každý den, takže můj čas byl rozdělen mezi školu, tréninky, soustředění a závody. Ale milovala jsem to a jsem dodnes za tu možnost vděčná."
+    },
+    {
+     "t": "p",
+     "h": "Na vysoké škole jsem si oblíbila aktivity v přírodě, cyklistiku, běžkování a jízdu na kajaku. Nejsem už moc příznivcem výkonnostního a profesionálního sportu."
+    },
+    {
+     "t": "h",
+     "h": "Je tu zimní čas a za okny často chumelí. Máte nějaký oblíbený zimní sport? Kam byste nám doporučila za takového počasí vyrazit?"
+    },
+    {
+     "t": "p",
+     "h": "Určitě do hor. Mám ráda běžkování, sjezdové lyžování a jakýkoliv pohyb a dobrodružství v přírodě. Ráda jezdím bloudit po Krkonoších a Jizerských horách. Ideální víkend je pro mě v zimě víkend na horách. Když je příležitost, ráda se vracím do Rakouska, do oblasti Lungau a do Korutan, kde jsme s manželem s přestávkami 5 let žili a pracovali."
+    },
+    {
+     "t": "h",
+     "h": "Po čtyřech letech se nám vrací ZOH. Budete sledovat a podporovat na dálku naši výpravu v Jižní Koreji? Které jsou vaše oblíbené olympijské sporty a sportovci?"
+    },
+    {
+     "t": "p",
+     "h": "V poslední době biatlon, jinak sjezdové lyžování a krasobruslení."
+    },
+    {
+     "t": "p",
+     "h": "Fandím samozřejmě české výpravě."
+    },
+    {
+     "t": "h",
+     "h": "Stala se Vám nějaká vtipná situace za dobu, co učíte na naší škole?"
+    },
+    {
+     "t": "p",
+     "h": "No jéje. Přeřeknutí při angličtině jsou celkem častá, a to nejen u studentů."
+    },
+    {
+     "t": "p",
+     "h": "Nedávno jsme se pobavili, když v jedné mé oblíbené nejmenované skupince student chtěl říci, že závidí kamarádovi vousy. Došlo pouze k záměně 1 hlásky, a vyšel z toho vtipný, ale nepublikovatelný výraz."
+    },
+    {
+     "t": "h",
+     "h": "Jak se Vám spolupracuje se současnými studenty?"
+    },
+    {
+     "t": "p",
+     "h": "Ve většině skupin je radost vyučovat. Mnoho našich studentů je motivovaných a dělá i nad rámec svých povinností. Při výuce jazyků je dobré, když jsou studenti ochotni sdílet své myšlenky a názory s ostatními a nejsou líní mluvit. V tomto ohledu mají někteří zábrany. Pak ještě závisí na tom, s kým se sejdou ve skupině, protože mnoho se můžou naučit i jeden od druhého. V dnešní době, kdy na internetu je obrovské množství materiálů, e-knih a příspěvků v angličtině, se studenti hodně učí sami, a to v oborech, o které mají zájem. Když toto sdílejí při hodině, učí se ostatní od nich. Někdy ovšem také sleduji studenty unavené a vyhořelé, což je doufám v tomto věku jev pouze dočasný. Chápu, že pro studenty je dost náročné trávit tolik času ve škole a domácí přípravou."
+    },
+    {
+     "t": "h",
+     "h": "A na závěr, chtěla byste vzkázat něco naším studentům a maturantům do dalšího studia?"
+    },
+    {
+     "t": "p",
+     "h": "Přála bych vám, abyste se pustili do toho, co vás opravdu zajímá, a drželi se toho. Pokud máte nějaký sen a zájem, je to pro vás výborná vnitřní motivace. My učitelé vám můžeme v mnoha věcech pomoci a věřte, že se o to snažíme, ale pokud chcete být v něčem opravdu dobří, záleží hlavně na vás."
+    },
+    {
+     "t": "h",
+     "h": "Napište nám na e-mail školního časopisu, s kým byste si chtěli přečíst rozhovor v příštím čísle."
+    }
+   ],
+   "id": "je-dobre-si-vyzkouset-co-vas-vlastne-bavi"
+  },
+  {
+   "nazev": "Zimní **sporty**",
+   "podtitul": "",
+   "rubrika": "SPORT",
+   "autor": "Josef Hrdlička",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Všichni z nás si již určitě někdy užili zimní radovánky. Ať už formou lyžařského kurzu, nebo sáňkováním na Prasečáku. V Pchjongčchangu právě ukončili 23. zimní olympijské hry se 102 disciplínami a patnácti sporty. A zatímco ve Francii pořádali klání o zlevněnou Nutellu, u nás se běžkaři rozdělili na dva klany, které spolu bojovaly ve stopě.",
+   "strana": 11,
+   "konec": 11,
+   "bloky": [
+    {
+     "t": "p",
+     "h": "Běžkování moc neholduji, za to snowboardu ano. Není zimních prázdnin, kdy bych nesjezdoval. Před pár lety jsem narazil na video, které mě velmi zaujalo. Pán vyskočil z vrtulníku a dopadl do měkkého sněhu. Lehce se zabořil a rozjel se z prudkého kopce dolů. Následovaly záběry, jak pluje na sněhu a jak mírnými obloučky rozhazuje čerstvě napadaný sníh. Takto jel několik minut, než se zastavil u vrtulníku, který mezitím přistál."
+    },
+    {
+     "t": "p",
+     "h": "Po tomto zjištění jsem se rozhodl, že to chci zažít na vlastní kůži. Nejbližší jarní prázdniny jsem se vydal do Alp - lyžařského ráje. Hned první jízdu jsem si vytipoval místa, kde bych si svůj sen mohl splnit. Další jízdu jsem vystoupil z vleku, našel dobré místo a hned se rozjel do čerstvě neporušeného měkkého prašanu. Skočil jsem celý natěšený, ale co následovalo, byl drsný pád a po něm nepříjemný sjezd po hlavě dolů z kopce. Netušil jsem, že freeride vyžaduje úplně jiné zacházení se stylem a technikou jízdy, než po upraveném manžestru."
+    },
+    {
+     "t": "p",
+     "h": "Další den jsem to zkusil znovu. Tentokrát již úspěšně. Ten pocit byl jeden z nejlepších v životě. Plul jsem po hlubokém sněhu, neslyšně a elegantně. Sníh za mnou prášil, přesně jak jsem si představoval. Měl jsem husí kůži a adrenalin mi proudil žilami."
+    },
+    {
+     "t": "p",
+     "h": "Doufám, že tyto prázdniny si také vyrazím užít sjezdování. Takhle nějak si asi musí užívat atleti svých sportů..."
+    }
+   ],
+   "id": "zimni-sporty"
+  },
+  {
+   "nazev": "Jak přijít o **sebevědomí?**",
+   "podtitul": "",
+   "rubrika": "ZE ŠKOLY",
+   "autor": "Tomáš Suchý",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Takový stav přichází u studentů kvůli škole jednou až dvakrát do roka, a to v den vysvědčení. Řekl bych, že máme tři typy studentů. První z nich jsou ti, kteří jsou se vším spokojeni, ale pozor, neřadíme sem pouze jedničkáře. Druhý typ jsou ti, co nejsou se svým výkonem spokojeni nikdy a říkají si, kdy a kde udělali chyby, i když mají vysvědčení pěkné. Třetí jsou ti, kteří jsou se svým výkonem sice spokojeni, ale nesejdou se s představou rodičů.",
+   "strana": 12,
+   "konec": 14,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/3/07-1.jpg",
+     "popis": "",
+     "w": 1400,
+     "h": 833
+    },
+    {
+     "t": "p",
+     "h": "Abych Vám dokázal, že takové stavy jsou zbytečné, pojďme se podívat, jak to v té naší školičce dopadlo."
+    },
+    {
+     "t": "p",
+     "h": "Začneme trochu faktografií. Naši školu navštěvuje celkem 595 žáků ve 20 třídách, z toho jsou 4 třídy na nižším stupni gymnázia a 16 tříd na stupni vyšším. Celkem zde vyučuje 55 profesorů, z toho 51 řadových, 3 zástupci a jeden ředitel. V 59 předmětech bylo rozdáno více než 8200 známek. Celkový průměr za všech předmětů je 1,703."
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/3/07-2.jpg",
+     "popis": "",
+     "w": 1400,
+     "h": 864
+    },
+    {
+     "t": "p",
+     "h": "No, myslel jsem si, že jsme daleko větší lazaři, ale celkem je zameškáno 26 894 hodin, což je na jednoho žáka přesně 45,2 (To je asi 6-7 dní). Měli bychom se trochu zamyslet, jestli to s tou docházkou nepřeháníme."
+    },
+    {
+     "t": "p",
+     "h": "Pojďme na jednotlivé třídy. Čím jsme starší, tím mají učitelé s námi větší trápení. Nebo je to naopak, my máme větší trápení s učiteli? Nejlépe je na tom 1.O, 2.O kde 70 % žáků prospělo s vyznamenáním a 30 % prospělo. A pak čím jsme starší, tím horší je náš přístup k docházce i k výuce. Jedinou výjimkou jsou třetí ročníky střední školy, které jsou lepší než druhé."
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/3/07-3.jpg",
+     "popis": "",
+     "w": 1400,
+     "h": 962
+    },
+    {
+     "t": "p",
+     "h": "Zajímalo mě, které předměty nám nejvíce svědčí. Je taková samozřejmost, že známky se seminářů jsou lepší než známky ze standardních předmětů. Takže mezi tzv. „šprstské“ předměty s průměrem 1.00 patří Dramatická výchova; Rétorika a umění komunikace; Filozofie, etika a religionistika; People and Events, Rozšiřující znalosti zoologie, Ekologie, Sportovní výchova a Tělesná výchova. Pochvala je na místě. Jsme učinění „vzorňáci“. Z chování taktéž nebyli sníženy žádné známky."
+    },
+    {
+     "t": "p",
+     "h": "Pojďme k tradičním předmětům, které máme skoro všichni. Nikdy bych neřekl, že máme geografické buňky, protože koho se zeptám, tak zeměpis buď nemá rád, nebo ho nebaví. Ale mezi klasickými předměty je nejlepší (1,53), dále následují v tomto pořadí Základy společenských věd, Dějepis, Španělský jazyk, Anglický jazyk, Biologie, Ruský jazyk, Český jazyk a literatura, Fyzika, Chemie a nejhůře je na tom Matematika (2,27)."
+    },
+    {
+     "t": "p",
+     "h": "Suma sumárum, řekl bych, že na tom nejsme tak špatně. Někteří mohou trochu přidat, ale pokud vám vaše vysvědčení udělalo radost, nenechte se stresovat. A pamatujte si, že zdraví je přednější :D !"
+    }
+   ],
+   "id": "jak-prijit-o-sebevedomi"
+  },
+  {
+   "nazev": "Mé skryté talenty **odhalila až olympiáda**",
+   "podtitul": "",
+   "rubrika": "FEJETON",
+   "autor": "Jan Klaus",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Devátý únorový den proběhlo oficiální zahájení Zimních olympijských her 2018. Přiznávám, že ačkoli nemám ve zvyku pohybové aktivity sledovat, natož se jich účastnit, již týden se nořím do pohodlné náruče své pohovky, jen co přijdu z práce.",
+   "strana": 15,
+   "konec": 15,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/3/08-1.jpg",
+     "popis": "",
+     "w": 531,
+     "h": 951
+    },
+    {
+     "t": "p",
+     "h": "Abych si toto hovění si před televizí mohl dovolit, musel jsem již nejednou využít své mistrné rétoriky v debatách s manželkou i s dětmi. Dalo mi hodně práce vysvětlit jim, že se za své trávení volného času nestydím, naopak by se měli hanbit oni, že ale náš sportovní výkvět také alespoň na dálku nepodporují! Jsem si jistý, že i náš prezident, který jako jeden z mála do Jižní Korey neodcestoval, si nějaké to vysílání sem tam pustí!"
+    },
+    {
+     "t": "p",
+     "h": "Co mne však těší nejvíce je zjištění, že svých nově nabytých vědomostí mohu využít v hospodě. Když začnu přednášet o tom, že k bobování je potřeba brzdař a levé i pravé křídlo, ti hlupáci Franta s Tondou na mě koukají, jako by mne chtěli upálit, a tvrdí mi, že správná křídla mají létat možná tak po zeleném pažitu a jsou jimi jacísi Darida a Dočkal."
+    },
+    {
+     "t": "p",
+     "h": "Stejně tak se se mnou snaží polemizovat, když se jim snažím ozřejmit, že severská kombinace se skládá z běhu a skoků na lyžích, nikoli však z konzumace finské a ruské vodky."
+    },
+    {
+     "t": "p",
+     "h": "Kamarádi se mi sice snaží sekundovat a prokázat špetku intelektu a osvícenství, avšak kupříkladu Pepovo zjištění, že olympijské logo jde vytvořit i oroseným půllitrem, nepovažuji za nikterak převratné. Také jsem to Pepovi hned řekl, ale po jeho sebejisté odpovědi, že známý design loga kdysi vznikl právě tímto způsobem, mi došla slova. Budu si to muset doma najít na internetu."
+    },
+    {
+     "t": "p",
+     "h": "Po těchto debatách, které se konají přinejmenším každý druhý den, většinou však spíše každý první, se cítím jako Giordano Bruno. Jen doufám, že jako on také neskončím."
+    },
+    {
+     "t": "p",
+     "h": "Díky letošním Olympijským hrám se konečně mohu považovat nejen za pravého Čecha podporujícího svůj národ, mistrného řečníka a sportovního experta, ale dokonce i za začínajícího sportovce - protože sledování běžců na lyžích je přeci přinejmenším stejně náročné jako házení šipek či hraní šachů, no ne?"
+    }
+   ],
+   "id": "me-skryte-talenty-odhalila-az-olympiada"
+  },
+  {
+   "nazev": "Do Koreji **ve čtyřbobu**",
+   "podtitul": "Aneb život bobisty v Čechách",
+   "rubrika": "SPORT",
+   "autor": "Tomáš Suchý",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "V pátek 02.03.2018, ve chvílích, kdy se naši studenti už pomalu ale jistě viděli, jak lyžují, relaxují nebo jinak využívají zaslouženého volna jarních prázdnin, dostali dvě třídy třetího ročníku, konkrétně 3.A a 3.B, možnost seznámit se s absolventem naší školy Jaroslavem Kopřivou, který se před několika dny vrátil z jihokorejského Pchjongčchangu, kde se aktivně zúčastnil olympijských her - závodil v jízdě na bobech, konkrétně v disciplíně nazývané čtyřbob.",
+   "strana": 16,
+   "konec": 17,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/3/09-1.jpg",
+     "popis": "",
+     "w": 937,
+     "h": 1192
+    },
+    {
+     "t": "p",
+     "h": "Jaroslav Kopřiva pochází z Mladé Boleslavi, své dětství prožil na Strašnově. Navštěvoval základní školu na Podolci a poté úspěšně prošel naším gymnáziem. Mezi jeho nejoblíbenější předměty patřila matematika. Naši školu si zpětně pochvaloval a dobu strávenou zde označil za čas, kdy ještě člověk nemusí nic řešit..."
+    },
+    {
+     "t": "p",
+     "h": "V současnosti dálkově studuje vysokou školu. Má ukončené bakalářské studium v ekonomickém oboru na VŠE a pokračuje v inženýrském studiu na České zemědělské univerzitě."
+    },
+    {
+     "t": "p",
+     "h": "Se sportem začal Jaroslav již na základní škole, kde lehce \"fušoval\" do vesnického fotbalu. Na gymnáziu pod vlivem svých spolužáků ze třídy se začal věnovat atletice, specializací byl běh na 400 m překážek. Když nastupoval na vysokou školu, rozhodl se s atletikou skončit a společně s naším dalším bývalým absolventem Radkem Matouškem se rozhodli vyzkoušet v Liberci trenažér, kde byl podle svých slov “marnej, protože vážil pouhých 75 kilo\", což je na bobistu celkem málo. Ovšem nic nebylo ztraceno, hned za první rok nabral 15 kilogramů a u bobů tedy zůstal až dodnes. Boby ovšem nejsou sportem, který dokáže člověka uživit celoročně, a proto je Jaroslav v civilním životě policistou. (Začínal jako strážník tady u nás v Boleslavi.)"
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/3/09-2.jpg",
+     "popis": "",
+     "w": 609,
+     "h": 1111
+    },
+    {
+     "t": "p",
+     "h": "Život bobisty v České republice není vůbec jednoduchý - není zde žádná bobová dráha, a pokud tedy chtějí trénovat na bobech, musí vyrazit do zahraničí, např. do německého Altenbergu, kde je dráha celkem náročná, mj. i na otřesy. Jinak tréninky bobistů, které mohou probíhat i u nás, spočívají především v atletice nebo cvičení v posilovně."
+    },
+    {
+     "t": "p",
+     "h": "Jaroslav začal s jízdou na bobech přibližně před osmi lety. Za svoji kariéru si vytrpěl řadu pádů i úrazů (z těch \"drobných\", které nás zaujaly, např. pět stehů na ruce následkem kolize s kolegovou podrážkou při náskoku do bobu) , ale všechno špatné je pro něco dobré: získal 3. místo na Mistrovství světa juniorů, pokusil se nominovat na olympiádu v Soči, kam se nakonec nedostal, a vše vyvrcholilo letos , kdy si splnil sen a stal se členem olympijské výpravy do Jižní Koreji, i když měl v poslední sezóně problémy způsobené zraněním. Sám uznává, že dosáhl té nejvyšší mety, které mohl za české olympijské družstvo dosáhnout, protože v rámci našich podmínek to asi nikdy na medaili nebude."
+    },
+    {
+     "t": "p",
+     "h": "A jak se tráví čas na olympiádě? No především zase tréninkem, prozkoumáním terénu dráhy a přípravou, ale i sledováním jiných sportů, návštěvou hlavního města Soulu a samozřejmě samotným olympijským závodem. Jak Jaroslav s úsměvem podotkl: „Účast na olympiádě je prostě super. “"
+    },
+    {
+     "t": "p",
+     "h": "Děkujeme panu Jaroslavu Kopřivovi, že si na nás udělal čas, a přejeme mu do dalších let mnoho úspěchů ve sportu, v práci i v osobním životě."
+    }
+   ],
+   "id": "do-koreji-ve-ctyrbobu"
+  }
+ ]
+}

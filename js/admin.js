@@ -1,11 +1,30 @@
 import { $, $$, esc, adresa, nahledy, data, titulek, bezHvezd, prekresli, vycisti, prvniObr } from './web.js';
+import { souhrn } from './souhrn.js';
 import { obarvi, akcentZ, jeBarva } from './barvy.js';
 import { Repo, zasifruj, desifruj } from './github.js';
 
 let repo = null, zalozka = 'cislo', upravovany = null, el = null, nacitam = false;
 const nove = new Map();              // cesta -> Blob, čeká na uložení
 const zmeneno = new Set();           // 'web' | 'cislo'
-const zmena = co => { zmeneno.add(co); lista(); };
+const zmena = co => { zmeneno.add(co); if (co === 'cislo' && ec) upravena.add(ec); lista(); };
+
+/* čísla: ec je právě upravované, sled si pamatuje, pod jakým číslem a s jakými obrázky bylo uložené */
+let ec = null, zaklad = []; const upravena = new Set(), smazana = new Map(), sled = new Map();
+const obrazkyZ = o => new Set(JSON.stringify(o).match(/obrazky\/[\w./-]+/g) || []);
+// když se u čísla načteného z PDF opraví špatně rozpoznané číslo, původní číslo na webu zůstane
+const sl = o => { const p = sled.get(o); return p && !(p.zPdf && p.puvodni !== o.cislo) ? p : undefined; };
+async function otevriCislo(n) {
+  const c = [...upravena].find(o => o.cislo === n) || [...sled.keys()].find(o => sl(o)?.puvodni === n && !smazana.has(n)); if (c) return c;
+  const p = `data/cisla/${n}.json`, o = (await repo.nactiJson([p]))[p]; if (!o) throw new Error(`Číslo ${n} se v repozitáři nenašlo.`);
+  sled.set(o, { puvodni: n, obr: obrazkyZ(o) }); data.plna.set(n, o); return o;
+}
+// promítne rozdělané změny do přehledu čísel, ze kterého žije web i hledání
+async function prehled() {
+  const e = [...upravena].filter(o => o.cislo), pryc = new Set([...smazana.keys(), ...e.map(o => o.cislo), ...e.map(o => sl(o)?.puvodni)]);
+  data.cisla = [...zaklad.filter(z => !pryc.has(z.cislo)), ...e.map(souhrn)].sort((a, b) => b.cislo - a.cislo);
+  for (const n of smazana.keys()) data.plna.delete(n); for (const [n, o] of data.plna) if (o && o.cislo !== n) data.plna.delete(n); for (const o of e) data.plna.set(o.cislo, o);
+  const n = data.cisla[0]?.cislo; data.cislo = n ? e.find(o => o.cislo === n) || await otevriCislo(n) : null;
+}
 const slug = s => (bezHvezd(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60)) || 'polozka';
 const prvek = h => { const t = document.createElement('template'); t.innerHTML = h.trim(); return t.content.firstElementChild; };
 let pocitadlo = 0; const id = () => 'f' + ++pocitadlo;
@@ -41,10 +60,10 @@ function prihlaseni(a) {
 }
 async function vstup(r) {
   await r.over();
-  const d = await r.nactiJson(['data/web.json', 'data/cislo.json']);
+  const d = await r.nactiJson(['data/web.json', 'data/cisla.json']);
   if (d['data/web.json']) data.web = d['data/web.json'];
-  if (d['data/cislo.json']) data.cislo = d['data/cislo.json'];
-  repo = r; prekresli(); kresli(); scrollTo(0, 0);
+  zaklad = data.cisla = d['data/cisla.json'] || []; repo = r; data.plna.clear(); await prehled(); ec = data.cislo;
+  prekresli(); kresli(); scrollTo(0, 0);
 }
 function odhadRepa() {
   const h = location.hostname.match(/^([^.]+)\.github\.io$/); if (!h) return '';
@@ -90,23 +109,32 @@ function lista(t) {
   l.innerHTML = zmeneno.size ? `<span>${t ? esc(t) : 'Neuložené změny'}</span><button type="button" class="tl druhe" data-a="nahled">Prohlédnout na webu</button><button type="button" class="tl" data-a="uloz">Zveřejnit</button>` : `<span>${esc(t || '')}</span><a class="tl druhe" href="#/">Otevřít web</a>`;
   l.onclick = e => { const a = e.target.closest('[data-a]')?.dataset.a; if (a === 'uloz') uloz(); if (a === 'nahled') nahled(); };
 }
-function nahled() {
+async function nahled() {
+  try { await prehled(); } catch (e) { return lista(e.message); }
   prekresli(); location.hash = '#/';
   const p = prvek('<div class="a-lista nahled" id="lista-nahled"><span>Náhled, změny ještě nejsou zveřejněné</span><a class="tl" href="#/admin">Zpět do administrace</a></div>'); document.body.append(p);
 }
 async function uloz() {
   if (nacitam) return;
-  const chyb = zmeneno.has('cislo') && (!data.cislo.clanky.length ? 'Číslo nemá žádný článek.' : !data.cislo.cislo ? 'Doplň číslo vydání.' : '');
+  const e = [...upravena], cisla = e.map(o => o.cislo);
+  const chyb = e.some(o => !o.cislo) ? 'Doplň u nového čísla, kolikáté je.' : e.some(o => !o.clanky.length) ? 'Číslo nemá žádný článek.' : new Set(cisla).size < cisla.length || e.some(o => zaklad.some(z => z.cislo === o.cislo) && sl(o)?.puvodni !== o.cislo && !smazana.has(o.cislo)) ? 'Tohle číslo už na webu je. Zkontroluj pole Číslo.' : '';
   if (chyb) return lista(chyb);
   nacitam = true; el.querySelector('.admin').inert = true;
   try {
-    const z = {}, odk = JSON.stringify([data.web, data.cislo]);
-    for (const [c, b] of nove) if (odk.includes(JSON.stringify(c).slice(1, -1))) z[c] = b;
-    if (zmeneno.has('cislo')) z['data/cislo.json'] = JSON.stringify(data.cislo, null, 1) + '\n';
+    const z = {}, sCisly = zmeneno.has('cislo'); if (sCisly) await prehled();
+    const pouzite = obrazkyZ([data.web, ...e]), pryc = new Set();
+    for (const [c, b] of nove) if (pouzite.has(c)) z[c] = b;
+    if (sCisly) {
+      for (const o of e) { z[`data/cisla/${o.cislo}.json`] = JSON.stringify(o, null, 1) + '\n'; const p = sl(o); if (p) { for (const x of p.obr) pryc.add(x); if (p.puvodni !== o.cislo) pryc.add(`data/cisla/${p.puvodni}.json`); } }
+      for (const [n, obr] of smazana) { for (const x of obr) pryc.add(x); if (!cisla.includes(n)) pryc.add(`data/cisla/${n}.json`); }
+      z['data/cisla.json'] = JSON.stringify(data.cisla, null, 1) + '\n';
+    }
     if (zmeneno.has('web')) z['data/web.json'] = JSON.stringify(data.web, null, 1) + '\n';
-    const uklid = s => s.filter(c => /^obrazky\/(cislo|redakce|souteze|vlastni)\//.test(c) && !odk.includes(JSON.stringify(c).slice(1, -1)));
-    await repo.uloz(zmeneno.has('cislo') ? `Číslo ${data.cislo.cislo}` : 'Úprava obsahu webu', z, { uklid, postup: t => lista(t + '…') });
-    zmeneno.clear(); nove.clear(); prekresli(); nacitam = false; lista('Uloženo. Na webu se změny ukážou asi za minutu.');
+    // maže jen to, co patřilo upravovanému číslu nebo webu a už se nepoužívá
+    const uklid = s => s.filter(c => !pouzite.has(c) && (pryc.has(c) || (zmeneno.has('web') && /^obrazky\/(redakce|souteze|vlastni)\//.test(c))));
+    await repo.uloz(e.length ? `Číslo ${cisla.join(', ')}` : sCisly ? `Odebrání čísla ${[...smazana.keys()].join(', ')}` : 'Úprava obsahu webu', z, { uklid, postup: t => lista(t + '…') });
+    for (const o of e) sled.set(o, { puvodni: o.cislo, obr: obrazkyZ(o) });
+    if (sCisly) zaklad = data.cisla; upravena.clear(); smazana.clear(); zmeneno.clear(); nove.clear(); prekresli(); nacitam = false; lista('Uloženo. Na webu se změny ukážou asi za minutu.');
   } catch (e) { nacitam = false; lista(e.message); }
   finally { $('.admin', el).inert = false; }
 }
@@ -133,7 +161,7 @@ function pole(o, [k, popisek, typ = 'text', v = {}], co) {
   if (typ === 'obr') {
     const e = prvek(`<div class="a-pole a-obrazek ${v.siroke ? 'siroke' : ''}"><span>${popisek}</span><div><div class="misto"></div><label class="tl druhe">Vybrat obrázek<input type="file" accept="image/*" hidden></label><button type="button" class="a-text">Odebrat</button></div><p class="zprava" role="alert"></p></div>`);
     const kr = () => { $('.misto', e).innerHTML = o[k] ? `<img src="${adresa(o[k])}" alt="">` : ''; $('button', e).hidden = !o[k]; };
-    $('input', e).onchange = async x => { const s = x.target.files[0]; x.target.value = ''; if (!s) return; try { o[k] = (await novyObrazek(s, v.slozka, v.jmeno?.(o), v.max)).src; $('.zprava', e).textContent = ''; kr(); zmena(co); } catch (y) { $('.zprava', e).textContent = y.message; } };
+    $('input', e).onchange = async x => { const s = x.target.files[0]; x.target.value = ''; if (!s) return; try { o[k] = (await novyObrazek(s, typeof v.slozka === 'function' ? v.slozka() : v.slozka, v.jmeno?.(o), v.max)).src; $('.zprava', e).textContent = ''; kr(); zmena(co); } catch (y) { $('.zprava', e).textContent = y.message; } };
     $('button', e).onclick = () => { o[k] = ''; kr(); zmena(co); }; kr(); return e;
   }
   const val = esc(o[k] ?? '');
@@ -168,15 +196,24 @@ const oddil = (m, nadpis, popis, ...co) => { const s = prvek(`<section class="a-
 /* ---------- číslo a články ---------- */
 function zCislo(m) {
   if (upravovany) return zClanek(m, upravovany);
-  const c = data.cislo ||= { cislo: null, obdobi: '', rocnik: '', tema: '', hlavni: '', clanky: [] };
-  const nahr = prvek(`<label class="a-pdf"><input type="file" accept="application/pdf"><b>Nahrát nové číslo</b><span>Přetáhni sem PDF časopisu, nebo klikni a vyber ho. Články z minulého čísla se nahradí.</span><progress max="1" value="0" hidden></progress></label>`);
+  const nahr = prvek(`<label class="a-pdf"><input type="file" accept="application/pdf"><b>Nahrát číslo</b><span>Přetáhni sem PDF časopisu, nebo klikni a vyber ho. Přidá se k ostatním číslům. Když už na webu je, nahradí se.</span><progress max="1" value="0" hidden></progress></label>`);
   const vst = $('input', nahr); vst.onchange = () => { if (vst.files[0]) importuj(vst.files[0], nahr); vst.value = ''; };
   for (const u of ['dragenter', 'dragover']) nahr.addEventListener(u, e => { e.preventDefault(); nahr.classList.add('nad'); });
   for (const u of ['dragleave', 'drop']) nahr.addEventListener(u, e => { e.preventDefault(); nahr.classList.remove('nad'); });
   nahr.addEventListener('drop', e => { const s = [...e.dataTransfer.files].find(x => /pdf$/i.test(x.name)); if (s) importuj(s, nahr); });
   m.append(nahr);
-  if (!c.clanky.length) return;
-  oddil(m, `Číslo ${esc(c.cislo ?? '')}`, '', formular(c, [['cislo', 'Číslo', 'cislo'], ['obdobi', 'Období', 'text', { ph: 'leden/únor 2027' }], ['tema', 'Hlavní téma'], ['temaText', 'Text pod tématem'], ['barva', 'Hlavní barva webu', 'color', { po: () => obarvi(c.barva, c.akcent) }], ['akcent', 'Doplňková barva', 'color', { po: () => obarvi(c.barva, c.akcent) }], ['temaObr', 'Velká fotka k tématu', 'obr', { slozka: 'cislo', jmeno: () => 'tema', max: 2400, siroke: true }]], 'cislo'));
+  const rozdel = [...upravena].filter(o => !o.cislo), v = [...zaklad.filter(z => !smazana.has(z.cislo) && ![...upravena].some(o => o.cislo === z.cislo || sl(o)?.puvodni === z.cislo)), ...[...upravena].filter(o => o.cislo)].sort((a, b) => b.cislo - a.cislo);
+  if (!ec && !v.length) return;
+  const vy = prvek(`<div class="a-vyber"><label>Upravit číslo<select>${rozdel.map(() => '<option value="nove">Nové číslo bez označení</option>').join('')}${v.map(o => `<option value="${o.cislo}">${o.cislo}: ${esc(o.tema)}${[...upravena].some(x => x.cislo === o.cislo) ? ' (neuložené změny)' : ''}</option>`).join('')}</select></label><button type="button" class="a-text smaz">Smazat číslo z webu</button></div>`);
+  const sel = $('select', vy); sel.value = ec?.cislo || 'nove';
+  sel.onchange = async () => { sel.disabled = true; try { ec = sel.value === 'nove' ? rozdel[0] : await otevriCislo(+sel.value); obarvi(ec.barva, ec.akcent); kresli(); } catch (e) { sel.disabled = false; lista(e.message); } };
+  $('button', vy).onclick = async x => {
+    const b = x.target; if (!b.dataset.jiste) { b.dataset.jiste = 1; b.textContent = `Opravdu smazat všechny články čísla ${ec.cislo || ''}?`; setTimeout(() => { if (b.isConnected) { delete b.dataset.jiste; b.textContent = 'Smazat číslo z webu'; } }, 4000); return; }
+    const p = sl(ec); if (p) smazana.set(p.puvodni, p.obr); upravena.delete(ec); sled.delete(ec); ec = null; zmeneno.add('cislo');
+    try { await prehled(); } catch {} ec = data.cislo; prekresli(); kresli();
+  };
+  m.append(vy); const c = ec; if (!c) return;
+  oddil(m, `Číslo ${esc(c.cislo ?? '')}`, '', formular(c, [['cislo', 'Číslo', 'cislo'], ['obdobi', 'Období', 'text', { ph: 'leden/únor 2027' }], ['tema', 'Hlavní téma'], ['temaText', 'Text pod tématem'], ['barva', 'Hlavní barva webu', 'color', { po: () => obarvi(c.barva, c.akcent) }], ['akcent', 'Doplňková barva', 'color', { po: () => obarvi(c.barva, c.akcent) }], ['temaObr', 'Velká fotka k tématu', 'obr', { slozka: () => `cislo/${c.cislo || 'nove'}`, jmeno: () => 'tema', max: 2400, siroke: true }]], 'cislo'));
   const s = prvek('<ul class="a-clanky"></ul>');
   const kr = () => s.replaceChildren(...c.clanky.map((k, i) => {
     const o = prvniObr(k), txt = k.bloky.some(b => b.t !== 'obr');
@@ -195,7 +232,7 @@ function zCislo(m) {
   }));
   kr();
   const p = prvek('<button type="button" class="tl druhe">Přidat článek ručně</button>');
-  p.onclick = () => { const k = { id: 'clanek-' + Date.now().toString(36), nazev: 'Nový článek', podtitul: '', rubrika: '', autor: '', zdroj: '', spoluprace: '', uvodnik: '', strana: '', bloky: [{ t: 'p', h: '' }] }; c.clanky.push(k); zmena('cislo'); upravovany = k; kresli(); scrollTo(0, 0); };
+  p.onclick = () => { const k = { id: 'clanek-' + Date.now().toString(36), nazev: 'Nový článek', podtitul: '', rubrika: '', autor: '', zdroj: '', spoluprace: '', podklady: '', uvodnik: '', strana: '', bloky: [{ t: 'p', h: '' }] }; c.clanky.push(k); zmena('cislo'); upravovany = k; kresli(); scrollTo(0, 0); };
   oddil(m, 'Články', 'Hlavní článek je na webu první a největší. Pořadí ostatních odpovídá tomuto seznamu.', s, p);
 }
 
@@ -206,9 +243,9 @@ async function importuj(soubor, nahr) {
     pdfjs.GlobalWorkerOptions.workerSrc = new URL('../vendor/pdf.worker.min.mjs', import.meta.url).href;
     const r = await imp.nactiCasopis(pdfjs, new Uint8Array(await soubor.arrayBuffer()), { platno, postup: (t, v) => { st.textContent = t; pr.value = v * .9; } });
     if (!r.clanky.length) throw new Error('V PDF jsem nenašel žádný článek. Je to export z Affinity s textem, ne jen obrázky?');
-    const v = r.vydani; if (!jeBarva(v.barva)) v.barva = data.cislo?.barva || '#22345f'; v.akcent = akcentZ(r.obalka, v.barva);
-    const t = v.temaObr; delete v.temaObr; if (t) { v.temaObr = `obrazky/cislo/tema-${Date.now().toString(36)}.jpg`; pridej(v.temaObr, await doBlobu(t, .76)); }
-    const pre = `${v.cislo || 'x'}-${Date.now().toString(36).slice(-4)}`, uz = new Set();
+    const v = r.vydani; if (!jeBarva(v.barva)) v.barva = ec?.barva || '#22345f'; v.akcent = akcentZ(r.obalka, v.barva);
+    const t = v.temaObr; delete v.temaObr; if (t) { v.temaObr = `obrazky/cislo/${v.cislo || 'nove'}/tema-${Date.now().toString(36)}.jpg`; pridej(v.temaObr, await doBlobu(t, .76)); }
+    const pre = `${v.cislo || 'nove'}/${Date.now().toString(36).slice(-4)}`, uz = new Set();
     let i = 0;
     for (const c of r.clanky) {
       i++; st.textContent = `Zmenšuji obrázky (${i} z ${r.clanky.length})`; pr.value = .9 + .1 * i / r.clanky.length;
@@ -216,15 +253,17 @@ async function importuj(soubor, nahr) {
       let k = 0; for (const b of c.bloky) if (b.t === 'obr') { const p = b.data; b.src = `obrazky/cislo/${pre}-${i}-${++k}.jpg`; b.w = p.width; b.h = p.height; pridej(b.src, await doBlobu(p)); delete b.data; p.width = 0; }
     }
     const vhodny = c => c.uvodnik && prvniObr(c);
-    data.cislo = { ...v, hlavni: (r.clanky.find(c => /^TÉMA/.test(c.rubrika) && vhodny(c)) || r.clanky.find(vhodny) || r.clanky[0]).id, clanky: r.clanky };
-    prekresli(); zmena('cislo'); kresli(); lista(`Našel jsem ${r.clanky.length} článků. Projdi je a zveřejni.`);
+    const nahr2 = v.cislo && (zaklad.some(z => z.cislo === v.cislo) || [...upravena].some(o => o.cislo === v.cislo)) && !smazana.has(v.cislo) ? await otevriCislo(v.cislo) : null;
+    const nov = { ...v, hlavni: (r.clanky.find(c => /^TÉMA/.test(c.rubrika) && vhodny(c)) || r.clanky.find(vhodny) || r.clanky[0]).id, clanky: r.clanky };
+    if (nahr2) { if (sled.has(nahr2)) sled.set(nov, { ...sled.get(nahr2), zPdf: true }); sled.delete(nahr2); upravena.delete(nahr2); }
+    ec = nov; zmena('cislo'); try { await prehled(); } catch {} prekresli(); obarvi(ec.barva, ec.akcent); kresli(); lista(`Našel jsem ${r.clanky.length} článků. Projdi je a zveřejni.`);
   } catch (e) { nahr.classList.remove('bezi'); pr.hidden = true; st.textContent = e.message; console.error(e); }
 }
 
 function zClanek(m, k) {
   const z = prvek('<button type="button" class="a-text zpatky">← Zpět na seznam článků</button>'); z.onclick = () => { upravovany = null; kresli(); }; m.append(z);
   const nahl = prvek('<p class="tit t2 a-nahled-tit"></p>'), kn = () => nahl.innerHTML = titulek(k.nazev); kn(); m.append(nahl);
-  m.append(formular(k, [['nazev', 'Titulek', 'text', { siroke: true, rada: 'Část mezi dvojicemi hvězdiček bude tučně modrá: Jak se jede **do Brna!**', po: kn }], ['podtitul', 'Podtitulek', 'text', { siroke: true }], ['rubrika', 'Rubrika'], ['autor', 'Autor'], ['zdroj', 'Foto (ikona foťáku)'], ['spoluprace', 'Spolupráce'], ['strana', 'Strana v časopise'], ['uvodnik', 'Úvodník', 'dlouhy', { radky: 4 }]], 'cislo'));
+  m.append(formular(k, [['nazev', 'Titulek', 'text', { siroke: true, rada: 'Část mezi dvojicemi hvězdiček bude tučně modrá: Jak se jede **do Brna!**', po: kn }], ['podtitul', 'Podtitulek', 'text', { siroke: true }], ['rubrika', 'Rubrika'], ['autor', 'Autor'], ['zdroj', 'Foto (ikona foťáku)'], ['spoluprace', 'Spolupráce'], ['podklady', 'Zdroje informací'], ['strana', 'Strana v časopise'], ['uvodnik', 'Úvodník', 'dlouhy', { radky: 4 }]], 'cislo'));
   const e = prvek(`<div class="a-editor"><div class="listek" role="toolbar" aria-label="Úpravy textu"><button type="button" data-p="bold"><b>Tučně</b></button><button type="button" data-p="italic"><i>Kurzíva</i></button><button type="button" data-p="H3">Mezititulek</button><button type="button" data-p="P">Odstavec</button><button type="button" data-p="ul">Odrážky</button><button type="button" data-p="hl">Hláška</button><label>Vložit obrázek<input type="file" accept="image/*" hidden></label></div><div class="plocha telo" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Text článku"></div></div>`);
   const pl = $('.plocha', e);
   const fig = b => { const f = prvek(`<figure contenteditable="false"><img src="${adresa(b.src)}" alt=""><div class="fa"><input value="${esc(b.popis)}" placeholder="Popisek" aria-label="Popisek"><label><input type="radio" name="uvodka"> úvodní</label><button type="button" data-f="-1" aria-label="Posunout výš">↑</button><button type="button" data-f="1" aria-label="Posunout níž">↓</button><button type="button" class="smaz" data-f="x">Smazat</button></div></figure>`); f.blok = b; $('input[type=radio]', f).checked = prvniObr(k)?.src === b.src; return f; };
@@ -253,7 +292,7 @@ function zClanek(m, k) {
   pl.addEventListener('click', x => { const b = x.target.closest('[data-f]'); if (!b) return; const f = b.closest('figure'); if (b.dataset.f === 'x') f.remove(); else if (b.dataset.f === '-1') f.previousElementSibling?.before(f); else f.nextElementSibling?.after(f); sber(); f.isConnected && f.scrollIntoView({ block: 'nearest' }); });
   $('.listek', e).onmousedown = x => { if (x.target.closest('button')) x.preventDefault(); };
   $('.listek', e).onclick = x => { const p = x.target.closest('button')?.dataset.p; if (!p) return; pl.focus(); if (p === 'hl') { const v = getSelection(); let u = v.rangeCount && pl.contains(v.anchorNode) ? v.anchorNode : null; while (u && u.parentNode !== pl) u = u.parentNode; const q = hlaska({ h: '„Citát“', kdo: 'Kdo a kdy' }); u ? u.after(q) : pl.append(q); } else if (p === 'ul') document.execCommand('insertUnorderedList'); else if (/^[HP]/.test(p)) document.execCommand('formatBlock', false, p); else { document.execCommand('styleWithCSS', false, false); document.execCommand(p); } sber(); };
-  $('.listek input', e).onchange = async x => { const s = x.target.files[0]; x.target.value = ''; if (!s) return; try { const o = await novyObrazek(s, 'cislo'); const f = fig({ t: 'obr', popis: '', ...o }); const v = getSelection(); let u = v.rangeCount && pl.contains(v.anchorNode) ? v.anchorNode : null; while (u && u.parentNode !== pl) u = u.parentNode; u ? u.after(f) : pl.append(f); sber(); } catch (y) { lista(y.message); } };
+  $('.listek input', e).onchange = async x => { const s = x.target.files[0]; x.target.value = ''; if (!s) return; try { const o = await novyObrazek(s, `cislo/${ec.cislo || 'nove'}`); const f = fig({ t: 'obr', popis: '', ...o }); const v = getSelection(); let u = v.rangeCount && pl.contains(v.anchorNode) ? v.anchorNode : null; while (u && u.parentNode !== pl) u = u.parentNode; u ? u.after(f) : pl.append(f); sber(); } catch (y) { lista(y.message); } };
   m.append(e);
 }
 
@@ -280,7 +319,7 @@ function zAktuality(m) {
 }
 function zKontakt(m) {
   oddil(m, 'Kontakty', '', seznam(data.web.kontakt.osoby, { pridat: 'Přidat kontakt', nazev: o => o.role, nova: () => ({ role: '', jmeno: '', email: '', telefon: '' }), popis: [['role', 'Nadpis'], ['jmeno', 'Jméno'], ['email', 'E-mail', 'email'], ['telefon', 'Telefon', 'tel']] }));
-  oddil(m, 'Tlačítko pro redaktory', 'V hlavičce webu.', formular(data.web.odkazy, [['odevzdaniText', 'Text tlačítka'], ['odevzdani', 'Odkaz', 'url'], ['odevzdaniZpusob', 'Jak se otevře', 'vyber', { moznosti: { web: 'Uvnitř webu', karta: 'V nové kartě' } }]], 'web'));
+  oddil(m, 'Tlačítko pro redaktory', 'V hlavičce webu.', formular(data.web.odkazy, [['odevzdaniText', 'Text tlačítka'], ['odevzdani', 'Odkaz', 'url'], ['odevzdaniZpusob', 'Jak se otevře', 'vyber', { moznosti: { web: 'Uvnitř webu', karta: 'V nové kartě' } }], ['odevzdaniMail', 'E-mail pro články lidí mimo redakci', 'text', { ph: 'ja.krovacek@pekcloud.cz' }]], 'web'));
   oddil(m, 'Sociální sítě', '', formular(data.web.site, [['nadpis', 'Nadpis baneru'], ['text', 'Text baneru', 'dlouhy', { radky: 2 }]], 'web'), formular(data.web.odkazy, [['instagram', 'Odkaz na Instagram', 'url'], ['instagramNazev', 'Název účtu na Instagramu'], ['facebook', 'Odkaz na Facebook', 'url']], 'web'));
 }
 function zPristup(m) {

@@ -1,0 +1,1440 @@
+{
+ "cislo": 20,
+ "obdobi": "listopad/prosinec 2021",
+ "rocnik": "V",
+ "tema": "Skutečnost a sen",
+ "temaText": "Oběma nohama na zemi",
+ "temaObr": "",
+ "barva": "#b5441f",
+ "akcent": "#15d6e3",
+ "hlavni": "sporty-v-mlade-boleslavi",
+ "clanky": [
+  {
+   "nazev": "**Příprava** na zimní olympijské hry",
+   "podtitul": "",
+   "rubrika": "FOTO",
+   "autor": "",
+   "zdroj": "Reuters",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "",
+   "strana": 4,
+   "konec": 5,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/01-1.jpg",
+     "popis": "Příprava na zimní olympijské hry",
+     "w": 1800,
+     "h": 1219
+    },
+    {
+     "t": "p",
+     "h": "V Číně lze nalézt více jak 700 lyžařských areálů, ty jsou většinou ale vzájemně nepropojené a malé. Pouze asi 20 bychom mohli považovat za rekreační střediska. Řadí se mezi ně např. Taiwoo a blízký Genting Resort Secret Garden, který bude hostit i disciplíny freestyle lyžování a snowboardingu na Olympijských hrách."
+    },
+    {
+     "t": "p",
+     "h": "ZHANGJIAKOU, ČÍNA"
+    }
+   ],
+   "id": "priprava-na-zimni-olympijske-hry"
+  },
+  {
+   "nazev": "**Sporty** v Mladé Boleslavi",
+   "podtitul": "",
+   "rubrika": "SPORT",
+   "autor": "Karel Schamberger (1. A)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "V aktuálním Student revue se zaměříme na představení klasických, ale pro někoho i poměrně exotických sportů, které lze vykonávat v Mladé Boleslavi a jejím blízkém okolí.",
+   "strana": 6,
+   "konec": 9,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/02-1.jpg",
+     "popis": "Nejpopulárnější sport – se v Mladé Boleslavi hraje na té nejvyšší možné úrovni v podobě prvoligového FK Mladá Boleslav.",
+     "w": 1300,
+     "h": 497
+    },
+    {
+     "t": "p",
+     "h": "Pokud jste se pod sportem, který provozujete, nenašli, tak přijměte omluvu, ale zřejmě jste nevyplnili náš dotazník zaslaný na váš mail, nebo na něj odpověděli později. Začneme rovnou představováním všech sportů, protože jich není vůbec málo."
+    },
+    {
+     "t": "h",
+     "h": "Fotbal"
+    },
+    {
+     "t": "p",
+     "h": "Nejpopulárnější sport na planetě, který snad ani není nutno představovat se v Mladé Boleslavi hraje na té nejvyšší možné úrovni v podobě prvoligového FK Mladá Boleslav. Ovšem to není ani zdaleka jediný z fotbalových klubů na Mladoboleslavsku, protože fotbal se jako jeden z mála sportů hraje i na vesnicích. Fotbal se hraje buď v ligách (FORTUNA LIGA, PREMIER LEAGUE, BUNDESLIGA atd.), kdy většinou hraje každý tým s každým dvakrát za celou sezonu, nebo v krátkém turnaji po vylosovaných skupinách a následuje vyřazovací fáze (LIGA MISTRŮ, EVROPSKÁ LIGA, KONFERENČNÍ LIGA, ANGLICKÝ LIGOVÝ POHÁR atd.)"
+    },
+    {
+     "t": "li",
+     "h": "Slavní hráči fotbalu ve světě – Cristiano Ronaldo, Lionel Messi, Pelé"
+    },
+    {
+     "t": "li",
+     "h": "Slavní čeští hráči fotbalu – Petr Čech, Tomáš Souček, Josef Masopust"
+    },
+    {
+     "t": "li",
+     "h": "Hráči fotbalu na GJP – Jakub Žižka, Tomáš Jeřábek, Vít Šlégl, Natálie Tichá, Michal Kurc, Martin Tykva"
+    },
+    {
+     "t": "h",
+     "h": "Florbal"
+    },
+    {
+     "t": "p",
+     "h": "V podstatě hokej bez puku, ale s míčkem, bez bruslí, ale s botami. Florbal je týmový sport, který je ještě v plenkách."
+    },
+    {
+     "t": "p",
+     "h": "Na světěje totiž asi jen 40 let, přesto je v České republice hodně rozšířený a v Mladé Boleslavi obzvlášť, jelikož boleslavský superligový tým PŘEDVÝBĚR MLADÁ BOLESLAV vyhrál samostatnou soutěž již dvakrát. Florbal se hraje převážně jen v ligách, což znamená, že každý tým hraje s každým dvakrát za sezonu, následuje vyřazovací fáze jako např. v hokeji. O popularitě florbalu svědčí taktéž to, že ho hraje několik našich studentů, mimochodem na kroužek florbalu se lze na GJP přihlásit (více info na konci článku)."
+    },
+    {
+     "t": "li",
+     "h": "Slavní čeští hráči florbalu – Filip Langer, Lukáš Bauer, Jiří Curney"
+    },
+    {
+     "t": "li",
+     "h": "Hráči florbalu na GJP – Karel Pažout, Barbora Simunková, Lukáš Vlček, Vojtěch Čížek, Filip Vala, Lucie Skálová, Kristýna Koliášová, Anežka Hradcová, Jakub Šourek"
+    },
+    {
+     "t": "h",
+     "h": "Hokej"
+    },
+    {
+     "t": "p",
+     "h": "Typický zimní sport. Boleslavský tým taktéž působí v nejvyšší možné soutěži, a to v hokejové extralize. Samostatný boleslavský tým však žádný titul nemá, avšak v posledních letech se BKMB zvedá na hokejový vrchol. Česká republika má několik slavných úspěchů, a to jak ze Zimních olympijských her, tak Mistrovství světa. V posledních letech se však hokejovému národu tolik nedaří. Hokej se taktéž hraje většinou v ligách, ale změna oproti fotbalu je, že vyvrcholení ligy přichází s vyřazovací částí, do které postupuje např. jen prvních osm ze základní skupiny."
+    },
+    {
+     "t": "li",
+     "h": "Slavní hráči hokeje ve světě: Wayne Gretzky, Alexander Ovechkin, Connor McDavid"
+    },
+    {
+     "t": "li",
+     "h": "Slavní čeští hráči hokeje: Jaromír Jágr, Dominik Hašek, David Pastrňák"
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/02-2.jpg",
+     "popis": "Hokej bez puku, ale s míčkem, bez bruslí, ale s botami – Boleslavský superligový tým PŘEDVÝBĚR MLADÁ BOLESLAV vyhrál samostatnou soutěž již dvakrát.",
+     "w": 676,
+     "h": 425
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/02-3.jpg",
+     "popis": "Volejbal – Zápasy boleslavského mančaftu můžete sledovat v městské sportovní hale u Kauflandu, a to jak mužské, tak ženské zápasy.",
+     "w": 707,
+     "h": 467
+    },
+    {
+     "t": "li",
+     "h": "Hráči hokeje na GJP – Adam Matějovský, Daniel Forst"
+    },
+    {
+     "t": "h",
+     "h": "Volejbal"
+    },
+    {
+     "t": "p",
+     "h": "Boleslavský volejbal je na úrovni krajského přeboru. Zápasy boleslavského mančaftu můžete sledovat v městské sportovní hale u Kauflandu, a to jak mužské, tak ženské zápasy. Tento míčový sport se hraje na dvou polovinách rozdělených sítí, cílem hry je dostat míč na zem v polovině soupeře. Volejbalu se podobá také beach volejbal, který se jen hraje na písku a většinou v menším počtu hráčů. Volejbal má taktéž svoji vlastní ligu."
+    },
+    {
+     "t": "li",
+     "h": "Slavní hráči volejbalu ve světě – Ivan Zaytsev, Kim Yeon-koung"
+    },
+    {
+     "t": "li",
+     "h": "Slavní čeští hráči volejbalu – Michal Finger, Markéta Sluková"
+    },
+    {
+     "t": "li",
+     "h": "Hráči volejbalu na GJP – Tereza Zikmundová, Johanka Sejkorová, Eliška Králová, Anna Lubiková, Karolína Kautzká"
+    },
+    {
+     "t": "h",
+     "h": "Tenis"
+    },
+    {
+     "t": "p",
+     "h": "Také sport světového formátu, který se hraje na každém z kontinentů. Sport je to převážně individuální, ale možná je také čtyřhra – hra 2 na 2. Tady přichází první překvapení, jelikož tenis se nehraje v ligách, ale po světových turnajích, takzvaných grandslamech. Tenis je taktéž vrcholem Letních olympijských her. Tenisté jsou řazeni do tenisových žebříčků podle dané výkonnosti."
+    },
+    {
+     "t": "li",
+     "h": "Slavní hráči tenisu ve světě – Novak Djokovic, Rafael Nadal, Ashleigh Barty"
+    },
+    {
+     "t": "li",
+     "h": "Slavní čeští hráči tenisu – Karolína Plíšková, Barbora Krejčíková, Petra Kvitová"
+    },
+    {
+     "t": "li",
+     "h": "Hráči tenisu na GJP – Veronika Šprojcarová, Matěj Neuhäuser, Barbora Slivková, Barbora Bártová, Klára Zvěřinová, Amira Taha, Agáta Prokorátová, Kateřina Hrabánková, Petr Beneda, Tereza Hellerová, Matyáš Orlovský, Tereza Sedláčková, Karolína Kautzká"
+    },
+    {
+     "t": "h",
+     "h": "Házená"
+    },
+    {
+     "t": "p",
+     "h": "Míčový kolektivní sport, který se hraje po sedmi lidech v každém týmu. Házená je sport s bohatou historií. Už ve starém Řecku házenou používali jako přípravu na dospělost nebo také jako slavnostní obřad. Systém sezóny je stejný jako např. u hokeje."
+    },
+    {
+     "t": "li",
+     "h": "Slavní hráči házené ve světě – Nikola Karabatic, Mikkel Hansen, Luc Abalo"
+    },
+    {
+     "t": "li",
+     "h": "Slavní čeští hráči házené – Martin Galia, Iveta Luzumová, Filip Jícha"
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/02-4.jpg",
+     "popis": "Tenis – Nehraje se v ligách, ale po světových turnajích, takzvaných grandslamech. Lyžování – Dá se provozovat v mnoha disciplínách, např. skoky na lyžích, sjezd, superobří slalom, obří slalom, slalom.",
+     "w": 831,
+     "h": 621
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/02-5.jpg",
+     "popis": "",
+     "w": 1300,
+     "h": 868
+    },
+    {
+     "t": "li",
+     "h": "Hráči házené na GJP – Barbora Vančurová, Matyáš Heinsch, Adam Benedikt, Tereza Sedláčková"
+    },
+    {
+     "t": "h",
+     "h": "Požární sport"
+    },
+    {
+     "t": "p",
+     "h": "Hasičský sport je už v České republice poměrně rozšířený a provozuje se i na vesnicích. Sportovci jsou většinou zároveň dobrovolní hasiči nebo profesionální hasiči. Hasičský sport má několik disciplín a taktéž několik pozic, jelikož se jedná o sport týmový."
+    },
+    {
+     "t": "li",
+     "h": "Hasiči na GJP – Monika Pokorná"
+    },
+    {
+     "t": "h",
+     "h": "Lyžování"
+    },
+    {
+     "t": "p",
+     "h": "Klasický zimní sport, který se dá provozovat v mnoha disciplínách, např. skoky na lyžích, sjezd, superobří slalom, obří slalom, slalom. Samozřejmě můžeme hodit do podobného pytle běžky a s tím i úzce související biatlon."
+    },
+    {
+     "t": "li",
+     "h": "Slavní lyžaři a biatlonisté ve světě – Ingemar Stenmark, Martin Fourcade, Johannes Thingnes Bø"
+    },
+    {
+     "t": "li",
+     "h": "Slavní čeští lyžaři a biatlonisté – Ondřej Moravec, Ondřej Bank, Ester Ledecká, Gabriela Koukalová"
+    },
+    {
+     "t": "li",
+     "h": "Lyžaři a biatlonisté na GJP – Bára Krejcarová, Tereza Schejbalová"
+    },
+    {
+     "t": "h",
+     "h": "Taneční sport – Taneční sport"
+    },
+    {
+     "t": "p",
+     "h": "Taneční sport je sportovní disciplína, která vychází ze společenského tance. Taneční páry tancují figury zvolené podle předepsaných pravidel na vybranou hudbu odpovídající tanci a snaží se co nejlépe vyjádřit charakteristické rysy tance i rytmus, melodii a strukturu hudby. Na GJP máme mnoho tanečníků a mnoho prváků chodí do tanečních kurzů."
+    },
+    {
+     "t": "li",
+     "h": "Tanečníci na GJP – Anna Lubíková, Tereza Hellerová, Simona Malátová, Evelína Bázlerová, Karolína Vajcová, Anna Vlasáková, Tereza Prskavcová, Anežka Slavíková, Evelína Kobryn, Adéla Rejmonová, Adéla Urbanová, Alice Knoblochová, Ivana Kubíková, Emma Babáková, Michaela Růžičková, Karolína Anna Kolmanová, Diana Vančová, Markéta Musilová"
+    },
+    {
+     "t": "p",
+     "h": "<b>Atletika –</b> souhrn pohybových činností: běhy, vrhy, skoky, hody, pochody a víceboje. Vysvětlovat každou disciplínu nebudeme, protože jistě chápete, jak se liší běh na 400 metrů a vrh koulí. Atletika je výborný soubor sportů, protože vždy alespoň zlomek těchto sportů lze vykonávat ve volné přírodě."
+    },
+    {
+     "t": "li",
+     "h": "Slavní atleti ve světě – Usain Bolt, Dick Fosbury, Ivana Španovićová"
+    },
+    {
+     "t": "li",
+     "h": "Slavní čeští atleti – Emil Zátopek, Zuzana Hejnová, Barbora Špotáková"
+    },
+    {
+     "t": "li",
+     "h": "Atleti na GJP – Bára Krejcarová, Jakub Kolín, Markéta Lindáková, Karolína Kautzká, Anna Králíková, Eliška Brixí"
+    },
+    {
+     "t": "p",
+     "h": "Další sporty, které nemusíme představovat:"
+    },
+    {
+     "t": "h",
+     "h": "Plavání:"
+    },
+    {
+     "t": "li",
+     "h": "Slavní plavci ve světě: Michael Phelps, Katie Ledecka"
+    },
+    {
+     "t": "li",
+     "h": "Slavní čeští plavci: Barbora Seemanová, Jan Micka"
+    },
+    {
+     "t": "li",
+     "h": "Plavci na GJP: Kryštof Zouhar, Kristýna Čanaky, Eliška Louková, Lucie Müllerová, Eva Svobodová, Simona Malátová, Matyáš Orlovský"
+    },
+    {
+     "t": "h",
+     "h": "Badminton:"
+    },
+    {
+     "t": "li",
+     "h": "Slavní hráči badmintonu ve světě: Kento Momota, Viktor Axelsen"
+    },
+    {
+     "t": "li",
+     "h": "Slavní čeští hráči badmintonu: Petr Koukal"
+    },
+    {
+     "t": "li",
+     "h": "Hráči badmintonu na GJP: Linda Vernerová, Tamara Pelikánová"
+    },
+    {
+     "t": "h",
+     "h": "Šachy:"
+    },
+    {
+     "t": "li",
+     "h": "Slavní hráči šachů ve světě: Magnus Carlsen"
+    },
+    {
+     "t": "li",
+     "h": "Slavní čeští hráči šachů: Jiří Pelikán"
+    },
+    {
+     "t": "li",
+     "h": "Hráči šachů na GJP: Matěj Novák"
+    },
+    {
+     "t": "h",
+     "h": "Stolní tenis:"
+    },
+    {
+     "t": "li",
+     "h": "Slavní hráči stolního tenisu ve světě: Ma Lung"
+    },
+    {
+     "t": "li",
+     "h": "Slavní čeští hráči stolního tenisu: Petr Koukal"
+    },
+    {
+     "t": "li",
+     "h": "Hráči stolního tenisu na GJP: Martin Veselý, Filip Novotný, Adam Čapek"
+    },
+    {
+     "t": "h",
+     "h": "Cyklistika:"
+    },
+    {
+     "t": "li",
+     "h": "Slavní cyklisté ve světě: Chris Froome, Lance Armstrong"
+    },
+    {
+     "t": "li",
+     "h": "Slavní čeští cyklisté: Roman Kreuziger"
+    },
+    {
+     "t": "li",
+     "h": "Cyklisté na GJP: Tomáš Doležal, Kristýna Zemanová, Tereza Cibulková"
+    },
+    {
+     "t": "h",
+     "h": "Bojové sporty:"
+    },
+    {
+     "t": "p",
+     "h": "Box, Taekwondo, Krav maga, šerm, karate"
+    },
+    {
+     "t": "li",
+     "h": "Bojovníci na GJP: Petra Stará, Albert Kalík, Jakub Komárek, Aneta Nekorancová, Adéla Šafránková, Albert Trabalík, Matěj Sluka, Tereza Netrvalová, Josefa Anna Zavadilová, Marie Kočí"
+    },
+    {
+     "t": "h",
+     "h": "Gymnastika:"
+    },
+    {
+     "t": "li",
+     "h": "Gymnasté na GJP: Evelína Bázlerová, Karolína Vajcová, Kateřina Hanusová"
+    },
+    {
+     "t": "h",
+     "h": "Krasobruslení:"
+    },
+    {
+     "t": "li",
+     "h": "Krasobruslaři na GJP: Šárka Hradiská"
+    }
+   ],
+   "id": "sporty-v-mlade-boleslavi"
+  },
+  {
+   "nazev": "Dotazník týkající se **sportu na našem gymnáziu**",
+   "podtitul": "",
+   "rubrika": "ANKETA",
+   "autor": "Karel Schamberger (1. A)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "",
+   "strana": 10,
+   "konec": 10,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/03-1.jpg",
+     "popis": "",
+     "w": 1300,
+     "h": 1300
+    },
+    {
+     "t": "h",
+     "h": "Pokud jsi u 1. otázy zaškrtl ano - za nějaký klub nebo spolek, zaškrtni,  jak často trénujete"
+    },
+    {
+     "t": "h",
+     "h": "Vykonáváš aktivně nějaký sport?"
+    },
+    {
+     "t": "h",
+     "h": "Děkuji moc všem, kteří se zúčastnili dotazníku!"
+    },
+    {
+     "t": "p",
+     "h": "Dohromady se 88,3 % dotazovaných studentů nějak sportuje, a to buď v nějakém klubu či spolku, nebo formou domácího cvičení."
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/03-2.jpg",
+     "popis": "106 odpovědí",
+     "w": 1300,
+     "h": 1300
+    },
+    {
+     "t": "p",
+     "h": "Taktéž jsem zjistil, jak často trénujete."
+    },
+    {
+     "t": "p",
+     "h": "Na závěr připomínám nabídku sportovních kroužků na GJP."
+    },
+    {
+     "t": "p",
+     "h": "Na našem gymnáziu lze vykonávat: Basketbal, kondiční cvičení, sportovní gymnastika, sportovní hry."
+    }
+   ],
+   "id": "dotaznik-tykajici-se-sportu-na-nasem-gymnaziu"
+  },
+  {
+   "nazev": "**Ochránce** všech maturantů",
+   "podtitul": "Text s prvky líčení maturitní stužky třídy 4. B",
+   "rubrika": "ZE ŠKOLY",
+   "autor": "Tereza Hellerová, Lída Kusá, Daniela Simonová, Karolína Soukupová (4. B)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "",
+   "strana": 11,
+   "konec": 11,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/04-1.jpg",
+     "popis": "Mauranti 4.b – Pilotní událostí je stužkovací večírek, při němž se studentům na hruď připne malá stužka a oficiálně se z nich stávají maturanti.",
+     "w": 1300,
+     "h": 674
+    },
+    {
+     "t": "p",
+     "h": "Maturitní ročník není jen o nekonečném biflování, stresu a nedostatku času. Je protkaný tradicemi, které z tohoto školního roku dělají výjimečné období. Pilotní událostí je stužkovací večírek, při němž se studentům na hruď připne malá stužka a oficiálně se z nich stávají maturanti. Stužka se stává jejich součástí … mou součástí…"
+    },
+    {
+     "t": "p",
+     "h": "Stužko, tvé pentličky, jež váže bělavá kytička symbolizující myšlení, mi připomínají ohon komety. S něžností a lehkostí o sebe jemně šramotí, jako by si s nimi pohrával větřík. Modroučké odstíny, které mezi sebou proplétají jako pramínky vlásků, mi dávají inspiraci a klid. Tvůj poslední stříbrný pramínek mi přináší naději a motivuje mě ke zdolání jedné z životních etap. Tvé vlastnosti a vnitřní kouzlo vyjadřují pozitivní energii. Všechny tři barvy stuh spolu ladí a dohromady tvoří jeden nezaměnitelný a harmonický celek."
+    },
+    {
+     "t": "p",
+     "h": "Je nepsaná pověra, že kdo stužku do maturity ztratí, u zkoušky neuspěje … Každý by ji tedy měl střežit jako oko v hlavě … nebo toto pomyslné štěstí zavřít do trezoru a nastražit kolem něj pasti, aby neunikl ani kousíček víry v zdárný vstup do dospělého života? Kdepak. Nyní půjdeme společnou cestou a já doufám, stužtičko, že mi, tak jako ostatním, přineseš štěstíčko."
+    }
+   ],
+   "id": "ochrance-vsech-maturantu"
+  },
+  {
+   "nazev": "Kam směřují **studenti GJP**",
+   "podtitul": "",
+   "rubrika": "TÉMA",
+   "autor": "PaedDr. Patočková (statistiky)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "",
+   "strana": 12,
+   "konec": 13,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/05-1.jpg",
+     "popis": "",
+     "w": 1043,
+     "h": 789
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/05-2.jpg",
+     "popis": "",
+     "w": 947,
+     "h": 788
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/05-3.jpg",
+     "popis": "",
+     "w": 1187,
+     "h": 1187
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/05-4.jpg",
+     "popis": "",
+     "w": 717,
+     "h": 1195
+    },
+    {
+     "t": "p",
+     "h": "Přehled podaných přihlášek k dalšímu studiu - absolventi SŠ s dosaženým středním vzděláním s maturitní zkouškou a absolnnti VOŠ. Z grafu vyplývá, že 97,3% absolventů školy podalo ve školním roce 2018/19 přihlášku na vysokou školu."
+    },
+    {
+     "t": "h",
+     "h": "Absolventi a jejich další uplatnění"
+    },
+    {
+     "t": "p",
+     "h": "Přehled podaných přihlášek k dalšímu studiu - absolventi SŠ s dosaženým středním vzděláním s maturitní zkouškou a absolnnti VOŠ. Z grafu vyplývá, že 99,3% absolventů školy podalo ve školním roce 2020/21 přihlášku na vysokou školu."
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/05-5.jpg",
+     "popis": "",
+     "w": 1043,
+     "h": 752
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/05-6.jpg",
+     "popis": "",
+     "w": 947,
+     "h": 751
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/05-7.jpg",
+     "popis": "",
+     "w": 1187,
+     "h": 1187
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/05-8.jpg",
+     "popis": "",
+     "w": 717,
+     "h": 1061
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/05-9.jpg",
+     "popis": "",
+     "w": 1180,
+     "h": 1179
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/05-10.jpg",
+     "popis": "",
+     "w": 1120,
+     "h": 1180
+    },
+    {
+     "t": "h",
+     "h": "Absolventi a jejich další uplatnění"
+    }
+   ],
+   "id": "kam-smeruji-studenti-gjp",
+   "uvodka": "obrazky/cislo/20/05-8.jpg"
+  },
+  {
+   "nazev": "**Animační** den",
+   "podtitul": "",
+   "rubrika": "TÉMA",
+   "autor": "Jakub Křováček (3. O)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "",
+   "strana": 14,
+   "konec": 16,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/06-1.jpg",
+     "popis": "Vr brýle – Základem virtuální reality je běžně stereoskopické (vytváření různých vjemů pro každé oko – navozující iluzi 3D) zobrazující zařízení v podobě náhlavní soupravy.",
+     "w": 700,
+     "h": 1039
+    },
+    {
+     "t": "h",
+     "h": "Jedeme animovat!"
+    },
+    {
+     "t": "p",
+     "h": "Je slunečné čtvrteční ráno a naše třída čeká před budovou gymnázia. Dnes totiž po několika odkladech jedeme do Prahy, kde si prohlédneme filmové muzeum a vyzkoušíme si animovat krátké filmy s profesionální výbavou. Je přesně půl osmé a přijíždí autobus. Nastupujeme a můžeme vyrazit!"
+    },
+    {
+     "t": "h",
+     "h": "Pražský chaos"
+    },
+    {
+     "t": "p",
+     "h": "Okolo půl deváté se ocitáme na okraji hlavního města a je to poznat. Kromě výhledu na majestátní pražské stavby si nelze nevšimnout toho, že už přes deset minut popojíždíme v koloně na Pražském okruhu. Nedá se nic dělat, naštěstí jsme s tím počítali, a proto jsme vyrazili s menším časovým předstihem."
+    },
+    {
+     "t": "h",
+     "h": "Konečně na Žižkově"
+    },
+    {
+     "t": "p",
+     "h": "Po hodině a půl cesty dostáváme instrukce o rozdělení třídy – první část třídy bude vystupovat a půjde animovat, zatímco druhá polovina pojede nejdříve do muzea. Autobus zastavuje a my hbitě vyskakujeme ven, zavírají se dveře a máváme druhé části třídy, která odjíždí pryč. Kde jsme? Vytahujeme mapu, koukáme na názvy ulic a snažíme se zorientovat. Nakonec přecházíme rušnou silnici a po pár minutách nacházíme Aeroškolu."
+    },
+    {
+     "t": "h",
+     "h": "Jaká jsou pravidla animování?"
+    },
+    {
+     "t": "p",
+     "h": "Usedáme po menších skupinkách ke stolům a vytahujeme si předpřipravené scény a postavičky. Bedlivě posloucháme výklad dvou odborníků, kteří nás budou celé dopoledne animováním provázet. Dozvídáme se, že pokud si dáme na některé věci pozor, tak vytváření 2D animací není vůbec těžké. Představujeme instruktorům naše příběhy a pomáhají nám vylepšit pár drobností. Nakonec z papíru vystřihneme poslední věci a máme vše připravené."
+    },
+    {
+     "t": "h",
+     "h": "Cvak, cvak, cvak…"
+    },
+    {
+     "t": "p",
+     "h": "Konečně se přesouváme do animační místnosti. Každá skupinka si zabírá jeden ze čtyř stolů a připravuje si své výrobky. Zaostřujeme fotoaparáty, vytváříme v profesionálním animačním programu novou scénu a bereme si do ruky ovladač s pár tlačítky. Zkoušíme a dozvídáme se, co k čemu slouží. Fotíme, posouváme, fotíme, posouváme… Na čtyřech různých pozadích celkem stíháme nafotit okolo 250 snímků a exportujeme výsledný film. Překvapuje nás zpráva, že za chvíli budeme odjíždět a rychle si videa posíláme na email. Uklízíme po sobě pracovní místo, oblékáme se a každý si bereme svůj batoh. Když přicházíme na zastávku, vidíme přijíždějící autobus."
+    },
+    {
+     "t": "h",
+     "h": "Další čekání"
+    },
+    {
+     "t": "p",
+     "h": "Nastupujeme do autobusu. Druhá půlka abecedy teď jde animovat a my se jedeme dozvědět něco o historii filmu. V ulicích Prahy se za tři hodiny nic nezměnilo, a proto stejně jako ráno stojíme v koloně. Po půl hodině cesty vystupujeme na parkovišti u Hlavního nádraží, dál musíme pěšky. Procházíme ulicemi Prahy, vyhýbáme se několika skupinám lidí a dáváme pozor na auta a tramvaje. Nakonec procházíme napříč Václavským náměstím a po průchodu jednou z pasáží objevujeme vchod do Národního filmového muzea."
+    },
+    {
+     "t": "h",
+     "h": "Od Laterny magiky po hologramy"
+    },
+    {
+     "t": "p",
+     "h": "První část muzea představuje historii filmu. Zkoušíme si Purkyněho pokusy, proxinoskop, obsluhujeme první promítačky, dostáváme se do virtuální reality, obdivujeme hologram a v ruchárně si zkoušíme ozvučit film. Se skvělým výkladem paní průvodkyně se ponořujeme do historie filmu a zjišťujeme, jakým vývojem muselo filmařství projít, než se zdokonalilo do takové podoby, jakou známe dnes."
+    },
+    {
+     "t": "h",
+     "h": "Walt Disney a česká klasika"
+    },
+    {
+     "t": "p",
+     "h": "Po schodech scházíme do druhé části muzea, která je věnovaná pouze animování. Procházíme okolo výtvorů Walta Disneyho a usedáme před promítacím plátnem. Sledujeme starý český animovaný film O místo na slunci a zjišťujeme, že i přes to, jak je film jednoduchý, se bez problémů vyrovná propracovaným postavičkám z Ameriky. Naší poslední zastávkou je animační stůl, a protože jsme si animaci už dnes vyzkoušeli, a máme málo času, tak si uděláme pouze jednu kraťoučkou scénu a vracíme se zpět k autobusu."
+    },
+    {
+     "t": "h",
+     "h": "Přes Žižkov zpět do Boleslavi"
+    },
+    {
+     "t": "p",
+     "h": "Jedeme směr Žižkov, cestu už známe a chvíli po třetí hodině zastavujeme. U animační dílny nastupuje druhá skupina, která na nás už čekala a všichni se vracíme zpět ke gymnáziu. Provoz se trochu uklidnil, v autobuse si s druhou skupinou vyměňujeme poznatky z muzea, ukazujeme filmy z dílny a do Boleslavi dorážíme dokonce o pár minut dříve, než bylo v plánu. Doma si ještě sestříháme film a jsme rádi, že jsme si zkusili něco nového."
+    },
+    {
+     "t": "p",
+     "h": "<i>Anna Drboutová, Markéta Šepsová (3. O)</i>"
+    },
+    {
+     "t": "h",
+     "h": "II."
+    },
+    {
+     "t": "h",
+     "h": "Začátek dne"
+    },
+    {
+     "t": "p",
+     "h": "Dne 18.11. se budíme s nadšením, že se dnes koná dlouho očekávaná akce v Praze. Scházíme se před školou a čekáme na autobus. Už sedíme v autobuse a paní profesorka nás seznamuje s tím, jak jsme rozdělení a co budeme celý den dělat."
+    },
+    {
+     "t": "h",
+     "h": "Příjezd do Prahy"
+    },
+    {
+     "t": "p",
+     "h": "Přijíždíme do Prahy a jedna skupina míří do animačního studia a druhá do filmového muzea."
+    },
+    {
+     "t": "h",
+     "h": "Animační studio"
+    },
+    {
+     "t": "p",
+     "h": "Přicházíme do studia a vítají nás dva milí pánové. Co nás zde čeká? Budeme animovat vlastní krátký film! Vysvětlují nám, jak budou probíhat následující tři hodiny. Nějaké podklady máme již připravené, ale některé nám chybí. Ve studiu jsou věci, které si můžeme vypůjčit. Připravujeme si zbytek věcí a zdokonalujeme náš příběh. Postupně vše doděláváme a míříme přímo na samotný proces animace. Učíme se s tím pracovat, ale to nám netrvá dlouho, protože jsme si něco podobného již zkoušeli. Čas nás tlačí, a tak musíme zrychlit naší práci. Blížíme se ke konci a animaci dokončujeme. Uklízíme pracoviště a loučíme se s našimi průvodci. Přicházíme k autobusu, kde se střídáme s druhou skupinou."
+    },
+    {
+     "t": "h",
+     "h": "Muzeum „NaFiLM“"
+    },
+    {
+     "t": "p",
+     "h": "Přecházíme přes Václavské náměstí a blížíme se k muzeu. Odkládáme si věci a již nás vítá milá paní. O čem exkurze je? O tom, kdy a jak vznikal film. Během prohlídky si zkoušíme samé zajímavé věci, například nadabovat krátký film nebo nasadit si brýle s virtuální realitou. Zjišťujeme také mnoho nových a zajímavých informací o historii filmu. Prohlídka končí a my se pomalu přemisťujeme zpět k autobusu."
+    },
+    {
+     "t": "h",
+     "h": "Cesta zpátky domů"
+    },
+    {
+     "t": "p",
+     "h": "Jedeme k animačnímu studiu, kde se k nám připojuje druhá skupina a vracíme se zpět domů. Okolo půl páté přijíždíme do Mladé Boleslavi, loučíme se a každý odchází domů."
+    },
+    {
+     "t": "h",
+     "h": "A jak se nám tento výlet líbil?"
+    },
+    {
+     "t": "p",
+     "h": "Tento výlet se nám moc líbil! Animaci jsme zkoušeli již ve škole, ale ve studiu to bylo mnohem lepší. Máme novou zkušenost a zjistili jsme spoustu nových věcí. Moc rádi bychom se tam opět vrátili a doufáme, že znovu zažijeme něco podobného."
+    },
+    {
+     "t": "p",
+     "h": "Dnes 18. 11. 2021 vyrážíme na návštěvu muzea NaFiLM a do Aeroškoly. Všichni se moc těšíme a jsme nedočkaví, co vše prožijeme. Než dorazíme na místo, rozdělíme se na dvě skupiny. První skupina se vydává do muzea a druhá do Aeroškoly. Za chvíli už obě skupiny vnikají do světa animací. V muzeu se dozvídáme, jak vlastně film vznikl a také zkoušíme vynálezy jako je například zoetrope."
+    },
+    {
+     "t": "p",
+     "h": "Máme možnost si nejen nadabovat film, ale také se přesunout do virtuální reality. Ve spodní části muzea společně sledujeme dva animované filmy. Po jejich zhlédnutí si zkoušíme vytvořit vlastní animovanou scénu. Myslíte si, že se nám povede?"
+    },
+    {
+     "t": "p",
+     "h": "Po dokončení zadané práce se měníme s druhou skupinou a přesouváme se do Aeroškoly."
+    },
+    {
+     "t": "p",
+     "h": "Zde si připravujeme věci, které použijeme na naše animace. Pracujeme s různým materiálem, například s kameny, mechem nebo třeba modelínou. Když máme vše připravené, začínáme animovat. Každý má svůj příběh, s nímž pracuje. Po dokončení všech animací uklízíme nepořádek, co po nás zbyl. Loučíme se s našimi průvodci, kteří nám se vším pomáhali."
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/06-2.jpg",
+     "popis": "Prohlídka muzea – V muzeu se dozvídáme, jak vlastně film vznikl a také zkoušíme vynálezy jako je například zoetrope.",
+     "w": 692,
+     "h": 517
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/06-3.jpg",
+     "popis": "Národní filmové muzeum – Během prohlídky si zkoušíme samé zajímavé věci, například nadabovat krátký film nebo nasadit si brýle s virtuální realitou.",
+     "w": 691,
+     "h": 517
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/06-4.jpg",
+     "popis": "Exkurze – Skupina třídy 3.O.",
+     "w": 1300,
+     "h": 696
+    },
+    {
+     "t": "p",
+     "h": "Vydáváme se zpět do autobusu a po cestě zpátky si vyprávíme zážitky, které jsme nasbírali za celý den. Výlet jsme si všichni moc užili. Byla to skvělá zkušenost!"
+    },
+    {
+     "t": "p",
+     "h": "<i>Emma Vlčková (3. O)</i>"
+    },
+    {
+     "t": "h",
+     "h": "III."
+    },
+    {
+     "t": "h",
+     "h": "Výprava do muzea NaFilm a do Aeroškoly"
+    }
+   ],
+   "id": "animacni-den"
+  },
+  {
+   "nazev": "**Studentský parlament** a jeho projekty",
+   "podtitul": "",
+   "rubrika": "ZE ŠKOLY",
+   "autor": "Karel Schamberger (1. A)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Studentský parlament nejenže již zná oproti Parlamentu České republiky svoje složení, které vám představím za chvíli, ale již i koná. V následujícím článku vám představím několik projektů Studentského parlamentu.",
+   "strana": 17,
+   "konec": 17,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/07-1.jpg",
+     "popis": "",
+     "w": 342,
+     "h": 342
+    },
+    {
+     "t": "p",
+     "h": "Složení Studentského parlamentu:"
+    },
+    {
+     "t": "p",
+     "h": "Markéta Lindáková - předsedkyně Amálie Poklembová - 1. místopředsedkyně Marek Balog - 2. místopředseda <b>Studijní výbor</b>: Studijní výbor má na starosti záležitosti spojené se studiem na našem gymnáziu. Mezi ně se řadí napří klad podpora akademických i mimoš-kolních zájmů studentů či komunikace s profesory."
+    },
+    {
+     "t": "p",
+     "h": "Alice Knoblochová, 6.O<br>Matyáš Pískač, 1.O<br>Kristýna Křováčková, 2.O<br>Simona Černá, 3.O<br>Anežka Slavíková, 4.O<br>Vít Pachovský, 1.C<br>Vojtěch Borovský, 6.O<br>Věra Bočková, 2.A<br>Kateřina Špytková, 4.B<br><b>Organizační výbor</b>: Organizační výbor Parlamentu se zabývá organizací projektů pro studenty. Vymýšlí návrhy a nápady na akce."
+    },
+    {
+     "t": "p",
+     "h": "Adam Hurt, 1.O<br>Michaela Bruchová, 5.O<br>Milana Vanovich, 5.O<br>Adam Čapek, 2.B<br>Adam Duňka, 2.B<br>Lukáš Hepnar, 2.B<br>Eliška Vizingrová, 4.C<br><b>Výbor pro vnější zastoupení</b>: Výbor pro vnější zastoupení má na starosti komunikaci Parlamentu s veřejností a s partnerskými organizacemi Parlamentu."
+    },
+    {
+     "t": "p",
+     "h": "Karolína Anna Kolmanová, 6.O<br>Amira Taha, 1.O<br>Karel Schamberger, 1.A<br>Markéta Janasová, 1.B<br>Vilém Havrda, 3.A<br>Barbora Krejcarová, 3.A<br>Julie Skrbková, 4.C<br><b>Navštěvování základních škol -</b> Z průzkumu u třeťáků a čtvrťáků gymnázia vyšlo, že deváťáci dávají při výběru střední školy nejvíce na své spolužáky, kamarády a vrstevníky. Proto gymnázium pod záštitou studentského parlamentu posílá dobrovolníky, gymnazisty, na základní školy, kde se s žáky baví o studiu u nás."
+    },
+    {
+     "t": "p",
+     "h": "<b>Stravovací komise -</b> Studentský parlament bude na žádost žáků organizovat stravovací komisi, která bude čas od času řešit pestrost jídel, vegetariánská jídla, výživové údaje jídel a další. Mimochodem v jídelně už jsou zprovozněny mikrovlnné trouby."
+    },
+    {
+     "t": "p",
+     "h": "<b>Fórum GJP -</b> Pokud se chceš zlepšovat v předmětech, které tě baví, tak toto je právě pro tebe! Poznáš spolužáky se stejnými zájmy, můžeš vylepšovat výuku v daném předmětu. Fórum GJP je stvořeno za účelem sdružovat studenty se stejnými zájmy. Jednotlivé kluby, fóra pak nabízejí účasti na olympiádách, simulacích a organizaci akcí na škole. Můžeš úzce spolupracovat s některými kantory. Více najdeš na parlament.pekcloud.cz <b>Sleduj parlamentní instagram!:</b> <b><i>sp_gjp</i></b>"
+    }
+   ],
+   "id": "studentsky-parlament-a-jeho-projekty"
+  },
+  {
+   "nazev": "Skončili jsme **„ulepení od hlavy až k patě“**",
+   "podtitul": "",
+   "rubrika": "DOFE",
+   "autor": "Karolína Anna Kolmanová (6. O)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Říká se, že štědrost je jako medicína a že pomoc druhým nemá pozitivní účinky jen na toho, komu je pomáháno, ale prospívá i těm, kteří pomáhají.",
+   "strana": 18,
+   "konec": 19,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/08-1.jpg",
+     "popis": "Zvířata a rostliny v lese aneb jak je připravit na zimu – Studenti z projektu DofE se žáky ZŠ Speciální",
+     "w": 760,
+     "h": 1140
+    },
+    {
+     "t": "p",
+     "h": "Z tohoto důvodu jsme se já a dalších téměř 40 studentů z naší školy rozhodli pravidelně pomáhat prostřednictvím dobrovolnické činnosti v rámci programu Mezinárodní ceny vévody z Edinburghu (DofE)."
+    },
+    {
+     "t": "p",
+     "h": "S pomocí paní profesorky Vladěny Floriánové se část z nás domluvila s Mgr. Gabrielou Solničkovou, ředitelkou ZŠ speciální v Mladé Boleslavi, a naplánovala náš první společný projekt – Zvířata a rostliny v lese aneb jak je připravit na zimu."
+    },
+    {
+     "t": "p",
+     "h": "Když ve středu 24. listopadu přicházejí děti ze Základní školy speciální v doprovodu svých učitelek a asistentek do venkovního areálu GJP, už na ně v naší menší skupince dívek z 1. a 2. ročníku čekáme s připravenými aktivitami."
+    },
+    {
+     "t": "p",
+     "h": "Po krátkém seznámení formou míčové hry se děti dělí do dvojic a začínají obcházet námi připravená stanoviště, která jsou tematicky zaměřena na rostliny a zvířata žijící v České republice ve volné přírodě. „Dokážeš chodit po stopách tak jako medvěd?“ Kolem jezírka vedle sportovní haly děti kráčejí typickou chůzí medvědů a čápů a hledají jejich stopy na zemi. Následně se vydávají objevovat domečky hmyzu a ptáků na stromech i pod keři v okolí. Poté hádají, kde mohou bydlet zvířata, která jim ukazujeme – krtci, včely nebo třeba kapři. Ale žádný strach, jsou jenom na obrázku! Krom toho děti čekají ještě stanoviště s poznáváním plodů a rostlin, házením šišek na terč nebo přiřazováním obrázků mláďat k jejich zvířecím rodičům. A za splněné úkoly si sladkou odměnu zaslouží jistě každý! Pak následuje krátká přestávka na rychlý odpočinek a kelímek horkého čaje. Kdo by si za tak sychravého počasí nedal?"
+    },
+    {
+     "t": "p",
+     "h": "V druhé části programu se přesuneme k pracovním stolům, kde už čekají připravené přírodní materiály jako kaštany, žaludy, šišky, větve, kůra a mnoho dalšího, co lze v tomto podzimním čase v lese nalézt a co se našemu organizačnímu DofE týmu podařilo „ukořistit“ během příprav na dnešní den. Společně s dětmi stříháme větve na menší kusy a spolu s šiškami a žaludy je máme za úkol „nacpat“ do kartonových krabiček a rourek. Do několika desítek minut tak na našich stolcích vznikají tři parádní hmyzí domečky, v nichž budou moci broučkové v klidu přečkat zimu. Nádhera!"
+    },
+    {
+     "t": "p",
+     "h": "Nakonec ještě vyzkoušíme výrobu krmítek pro ptáky ze zrní a medu, naneštěstí ale právě v tu chvíli vysvitne sluníčko, med začne tát a není k zastavení. Po chvíli aktivitu raději vzdáme, protože jsme všichni „ulepení od hlavy až k patě“, a uděláme si společnou fotku."
+    },
+    {
+     "t": "p",
+     "h": "Ačkoliv šlo pro většinu z nás o první akci podobného druhu a objevili jsme pár drobných mušek, které by bylo dobré pro příště vychytat, celý projekt se povedl. Děti byly nadšené, ostatně stejně jako my, a všichni už se těšíme na další spolupráci."
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/08-2.jpg",
+     "popis": "Společný projekt – Po krátkém seznámení formou míčové hry se děti dělí do dvojic a začínají obcházet námi připravená stanoviště, která jsou tematicky zaměřená.",
+     "w": 700,
+     "h": 1144
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/08-3.jpg",
+     "popis": "",
+     "w": 1300,
+     "h": 975
+    }
+   ],
+   "id": "skoncili-jsme-ulepeni-od-hlavy-az-k-pate"
+  },
+  {
+   "nazev": "Jakub **Siřínek**",
+   "podtitul": "",
+   "rubrika": "ROZHOVOR",
+   "autor": "Klára Marková (4. A)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "První dvě listopadová úterý na společenskovědní seminář zavítal náš absolvent, advokát Jakub Siřínek, který studentům netradičním způsobem představil právo.",
+   "strana": 20,
+   "konec": 22,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/09-1.jpg",
+     "popis": "",
+     "w": 1300,
+     "h": 617
+    },
+    {
+     "t": "p",
+     "h": "Pod jeho vedením si studenti vyzkoušeli, jak probíhá hlavní líčení soudního procesu z pozice soudců, advokátů i obhájců. V následujícím rozhovoru se dozvíte nejen co obnáší povolání advokáta, ale i jak pan Siřínek vzpomíná na naši školu, ke které se hrdě hlásí."
+    },
+    {
+     "t": "h",
+     "h": "Jak vzpomínáte na roky strávené na našem gymnáziu?"
+    },
+    {
+     "t": "p",
+     "h": "Velmi hezky. Maturoval jsem před deseti lety. Strávil jsem zde krásné čtyři roky. Byla to krásná doba, ve které jsem poznal plno přátel, se kterými se vídám dodnes. Ve finále jsem opět zde ve škole, protože mám i dobrý vztah k mým, dnes již bývalým, profesorům."
+    },
+    {
+     "t": "h",
+     "h": "Pomohla vám výuka základů společenských věd, zvláště práva, připravit se na přijímací řízení na vysokou školu? Vzbudila ve Vás školní výuka zájem o obor?"
+    },
+    {
+     "t": "p",
+     "h": "Určitě ano. Výuka ve škole byla asi hlavní hnací silou, která mě vedla k podání přihlášky na práva. Nad rámec klasické výuky jsem navštěvoval i společenskovědní seminář a maturoval ze základů společenských věd. Vše nasvědčovalo tomu, že se na práva vydám. Samozřejmě by se to neobešlo ještě bez samostatné přípravy nad rámec školy."
+    },
+    {
+     "t": "h",
+     "h": "Co vše obnáší studium práva na vysoké škole?"
+    },
+    {
+     "t": "p",
+     "h": "Většina lidí si studium práv představuje jako něco, co se ve velké míře „bifluje“ a jako něco, kde je mnoho čtení. Svým způsobem je tento předpoklad výstižný, ale je dobré i plno věcí pochopit. Ačkoli se právo někdy rozchází se selským pojetím a běžným lidským chápáním, pořád se dá plno věcí pochopit. Když člověk zná konsekvence, tak si myslím, že se dá právu porozumět docela jednoduše. Dle mého názoru jsou studenti gymnázia na budoucí studijní dráhu na vysoké škole připraveni asi nejlépe ze všech středoškoláků. Objem studia na této škole je dostatečně velký, aby si člověk uvědomil, že do budoucna přijde ještě něco „horšího“, něco objemnějšího."
+    },
+    {
+     "t": "h",
+     "h": "Jak poznat, zda má člověk vlohy ke studiu práva?"
+    },
+    {
+     "t": "p",
+     "h": "Člověk by se měl umět rychle rozhodovat, měl by si stát za tím, co jde dělat. Je mnoho povolání, která mohou ze studia práv vyplynout. Rozhodně nemusí být všichni nutně advokáti. Nemyslím si, že by existovala nějaká škatulka, která by striktně určovala, kdo má a kdo nemá jít práva studovat. Na druhou stranu je to relativně vznešené povolání, proto je potřeba dostatečná dávka kuráže a odhodlání. Člověk musí vědět, co a jak chce."
+    },
+    {
+     "t": "h",
+     "h": "Jak jste dospěl k rozhodnutí věnovat se advokacii?"
+    },
+    {
+     "t": "p",
+     "h": "Řekl bych, že jsem komunikativní člověk. Povolání advokáta bylo tím pádem do značné míry dáno mými povahovými rysy. Měl jsem plno spolužáků, kteří byli tišší, méně průbojní nebo i neradi mluvili na veřejnosti, a tak se vydali třeba na dráhu právníků tzv. v in-housu (právníci, kteří zastupují konkrétní společnosti pozn. red.). Výhodou studia je, že se po ukončení školy právu nemusíte vyloženě věnovat, protože právní povědomí je přínosné i pro běžný život. Dost mých spolužáků je nyní manažery v různých společnostech nebo si založili vlastní firmu."
+    },
+    {
+     "t": "h",
+     "h": "Jak získáváte klienty?"
+    },
+    {
+     "t": "p",
+     "h": "Klienta si může advokát vyhledat sám. Osloví společnost, která vykonává agitační, obchodní činnost. Já mám většinu klientů ale tak, že si mě vyhledali na základě doporučení od někoho, koho jsem již zastupoval. U získávání klientů hraje důležitou roli marketing a kontakty obecně."
+    },
+    {
+     "t": "h",
+     "h": "Co vše obnáší práce advokáta?"
+    },
+    {
+     "t": "p",
+     "h": "Poté, co za mnou přijde klient a sdělí mi svůj problém, tak je důležité nastavit si správný styl komunikace. Jsou různé typy lidí i problémů. Když se řeší případ spadající pod rodinné právo, třeba rozvod, tak je kladen mnohem větší důraz na intimní stránku zpovědi klientů. Právník je z velké části i psycholog, protože klienti přichází s žádostí o pomoc. Advokát se jim snaží pomoci vyřešit jejich problém."
+    },
+    {
+     "t": "p",
+     "h": "Dále následuje projednání případu a spor běží. Bohužel právo u nás není úplně rychlá věc, a tak se spory často táhnou mnoho měsíců. V průběhu sporu musíte klienta průběžně informovat, jak se spor vyvíjí a jak má postupovat. Musíte si umět obhájit kroky, které při řešení případu učiníte."
+    },
+    {
+     "t": "p",
+     "h": "Součástí práce je i administrativní činnost, vedení kanceláře."
+    },
+    {
+     "t": "h",
+     "h": "Jakým právním odvětvím se v rámci Vaší advokátní praxe věnujete?"
+    },
+    {
+     "t": "p",
+     "h": "Věnuji se občanskému právu, finančnímu právu, investicím, obchodnímu, trestnímu, stavebnímu a sportovnímu právu."
+    },
+    {
+     "t": "h",
+     "h": "Z jakého právního odvětví řešíte nejvíce případů?"
+    },
+    {
+     "t": "p",
+     "h": "Nejvíce případů mám z obchodního práva, které se prolíná se stavebním právem v rámci developerských projektů a podobně. Primárně se ovšem nejvíce věnuji obchodnímu právu, což je ve finále velmi příjemné, protože je to pozitivnější než třeba trestní právo. Obchodní právo je i finančně zajímavější. Primární aspekt je, že něco buduju pro někoho jiného nebo někomu pomáhám budovat vlastní byznys. Trestní právo také dělám svým způsobem rád, ale je tam dost omezený okruh lidí, kterým jsem schopen a ochoten právní služby poskytnout. Nerad bych zastupoval osoby, které mi nejsou úplně lidsky příjemné, dopouštějící se nějakých závažnějších trestných činů. Z toho důvodu je trestní právo pro mě více okrajové."
+    },
+    {
+     "t": "h",
+     "h": "Kolik případů máte rozpracovaných najednou?"
+    },
+    {
+     "t": "p",
+     "h": "Maximální množství bylo kolem 60 případů. Nyní mám něco přes 40. Samozřejmě tím, že se spory kolikrát táhnou, tak to hned neznamená, že se vše řeší společně. Standardní doba trvání sporu u soudu je rok až tři roky."
+    },
+    {
+     "t": "h",
+     "h": "Je běžné odmítání případů?"
+    },
+    {
+     "t": "p",
+     "h": "Obecně nedokáži odpovědět. Záleží na právním odvětví. U trestního práva k odmítnutí dochází nejčastěji, protože tam je daná problematika nejvíce propojena s mým osobním morálním pohledem na věc. Kolikrát se může stát, že s něčím nemusím souhlasit, z toho důvodu pak případ odmítnu. Ve finále mohu říci, že v globálu je zhruba každý 40. případ odmítnutý."
+    },
+    {
+     "t": "h",
+     "h": "Ovlivnila coronavirová pandemie Vaši práci?"
+    },
+    {
+     "t": "p",
+     "h": "Advokacie je potřebná za jakékoli doby. Začínal jsem činnost advokáta jako takového s vlastní kanceláří dva roky zpátky."
+    },
+    {
+     "t": "p",
+     "h": "De facto pět měsíců před začátkem pandemie. Vlivem Covidu se práce znásobila třikrát. Mezi negativa na druhou stranu patřilo přesunutí komunikace s klienty do virtuálního prostředí."
+    },
+    {
+     "t": "h",
+     "h": "Myslíte si, že (byla) jsou pro běžného občana srozumitelná protipandemická opatření?"
+    },
+    {
+     "t": "p",
+     "h": "Situace byla nepřehledná. Tápalo v ní i mnoho advokátů. Smršť nařízení a opatření, které stát během pandemie vydával, působila z mého, ať už lidského nebo právního pohledu, nelogicky a vládní kroky nebyly zcela v souladu s právem. U některých opatření se dělaly chyby v samotném slovosledu a v terminologii."
+    },
+    {
+     "t": "h",
+     "h": "Je markantní rozdíl mezi prezentací páva prostřednictvím českých krimiseriálů a právem v reálném životě?"
+    },
+    {
+     "t": "p",
+     "h": "Většinou se říká, že právníci a advokáti jsou velmi suší. Ve většině seriálů mají jednoho či dva odborníky, kteří by měli dohlédnout, aby seriál alespoň trošku odpovídal realitě. Televizní pořady se ovšem primárně točí, aby ukojily potřeby diváka."
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/09-2.jpg",
+     "popis": "Advokát Jakub Siřínek, který studentům netradičním způsobem představil právo – Na společenský seminář zavítal první dvě listopadová úterý.",
+     "w": 1300,
+     "h": 822
+    },
+    {
+     "t": "h",
+     "h": "V čem má právo největší význam pro běžného člověka?"
+    },
+    {
+     "t": "p",
+     "h": "S právem se každý člověk setkává de facto každý den, byť si to třeba ani neuvědomuje. Je znakem vyspělé společnosti, musí se starat o společnost jako takovou. Advokáti musí dohlížet na to, aby se právo neměnilo vůči právě vládnoucí garnituře. Mnoho lidí má právo a právníky spojené s nějakým svým negativním pohledem, protože řeší nějaké problémy. Právo může být ovšem i pozitivní. Primárně by měl advokát, právník pomoci lidem předcházet sporům a problémům. Toto se ovšem kolikrát neděje, protože lidé do kanceláře přijdou až ve chvíli, kdy už je oheň na střeše a řeknou, pojďme ho uhasit."
+    },
+    {
+     "t": "h",
+     "h": "Chtěl byste něco vzkázat studentům?"
+    },
+    {
+     "t": "p",
+     "h": "Užijte si celé čtyři roky. Doba na gymnáziu je opravdu skvělá. Dospělost je také fajn, ale dětství je hezčí. Všichni byste se měli důkladně zamyslet nad tím, co chcete. Myslím si, že je lepší se správně rozhodnout a více si sáhnout na dno při studiu a mít pak jednodušší budoucí život než se rozhodnout špatně, a pak následky svého rozhodnutí nést celý život."
+    }
+   ],
+   "id": "jakub-sirinek"
+  },
+  {
+   "nazev": "Mýtus Salieri **versus Mozart**",
+   "podtitul": "",
+   "rubrika": "DIVADLO",
+   "autor": "Klára Marková (4. A)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Hra anglického dramatika Petera Shaffera Amadeus, jejímiž hlavními postavami jsou Wolfgang Amadeus Mozart a Antonio Salieri, měla premiéru v roce 1979 v Royal National Theatre v Londýně.",
+   "strana": 23,
+   "konec": 23,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/10-1.jpg",
+     "popis": "Amadeus – Spolu se stejnojmenným filmem přispěla Schafferova hra k negativnímu vnímání Salieriho.",
+     "w": 673,
+     "h": 967
+    },
+    {
+     "t": "p",
+     "h": "Drama Amadeus získalo několik prestižních divadelních ocenění jako Evening Standard Award for Best Play nebo Tony Award for Best Play. V roce 1984 Shaffer hru přepracoval do podoby filmového scénáře oscarového filmu Amadeus, který režíroval česko-americký režisér Miloš Forman. Shafferova hra je na motivy skutečných událostí. Spolu se stejnojmenným filmem přispěla k negativnímu vnímání skladatele Salieriho. Na počátku 19. století se rozšířila fáma, že Salieri zavraždil Mozarta. Slavný ruský romantik Alexander Puškin dokonce v roce 1832 vydal drama Mozart a Salieri, ve kterém je Salieri Mozartovým vrahem. Dodnes se ovšem nenašel žádný důkaz, který by Salieriho z Mozartovy vraždy usvědčil. Naopak z dobové korespondence je patrné, že se tito dva přední skladatelé navzájem respektovali a podporovali. V roce 2016 se v Praze našla skladba Per la ricuperata salute di Ophelia z roku 1785, kterou Mozart a Salieri zkomponovali společně."
+    },
+    {
+     "t": "p",
+     "h": "Mladoboleslavská inscenace Amadeus, kterou režírovala Lenka Smrčková, začíná Árií Královny noci z Mozartovy opery Kouzelná flétna v podání Kateřiny Cavalieri, která představuje Anděla smrti. Děj hry je velice podobný filmové verzi. Stejně jako ve filmu příběh vypráví Antonio Salieri (Petr Mikeska), který se na začátku představení pokusí o sebevraždu, protože si vyčítá Mozartovu smrt (Daniel Bambas). Celá hra se točí okolo soupeření Mozarta a Salieriho. Děj posouvají dopředu tři Větříčkové (Milan Ligač, Veronika Bajerová a Karolina Frydecká). V závěru hry nemocný, společností nepochopený Mozart umírá. Excelentní výkony herců podtrhávají krásné rokokové kostýmy a hudební vložky."
+    }
+   ],
+   "id": "mytus-salieri-versus-mozart"
+  },
+  {
+   "nazev": "Mgr. Dana **Patočková**",
+   "podtitul": "„Vzdělávání je celoživotní proces. To je potřeba přijmout ne jako trest, ale jako cestu.“",
+   "rubrika": "ROZHOVOR",
+   "autor": "Jakub Škvrna (4. A)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Mgr. Dana Patočková vyučuje předměty Český jazyk a Základy společenských věd.",
+   "strana": 24,
+   "konec": 27,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/11-1.jpg",
+     "popis": "",
+     "w": 896,
+     "h": 1300
+    },
+    {
+     "t": "p",
+     "h": "Zároveň je i výchovnou poradkyní, která se mimo jiné zabývá i kariérovým poradenstvím a pomáhá tak studentům, např. s podáváním přihlášek na vysoké školy. Co nepodcenit při podávání přihlášek? Co dělat, když nevím, kam dále směřovat?"
+    },
+    {
+     "t": "h",
+     "h": "Když jste u nás před pár týdny ve třidě přednášela o vysokých školách, mluvila jste o tom, že se počet podaných přihlášek každý rok zvyšuje. Čím to podle Vás je? Jak si to vysvětlujete?"
+    },
+    {
+     "t": "p",
+     "h": "Je to pravděpodobně tím, že se zvyšuje podíl oborů, na které je potřeba podat raději více přihlášek. V posledních dvou letech jsou to zejména lékařské fakulty. Možná je také na vině trochu koronavirus a dlouhodobá distanční výuka. Studenti si chtějí pojistit přijetí, tak podávají raději více než jednu přihlášku."
+    },
+    {
+     "t": "h",
+     "h": "Jaká je pak úspěšnost přijetí studentů, kteří si podají přihlášky?"
+    },
+    {
+     "t": "p",
+     "h": "Úspěšnost přijetí studentů na vysoké školy se pohybuje nad 95 %, v posledních dvou letech je to 97- 98 %, a to z toho důvodu, že v současném systému přijímání na vysoké školy a možnosti podávání si více přihlášek, není problém být na nějakou vysokou školu přijat. Existují i soukromé vysoké školy, které nemusí dělat přijímací řízení, existují i školy, bohužel jde hlavně o technické školy, které nenaplní kapacitu v prvním kole, tak vypisují druhé, kde ty podmínky už jsou velmi mírné, nebo přijímají i úplně bez přijímaček."
+    },
+    {
+     "t": "p",
+     "h": "Druhý problém je pak tu vysokou školu dokončit, případně i být přijat na tu vysokou školu, kde chci studovat."
+    },
+    {
+     "t": "p",
+     "h": "Z těchto důvodů je procento úspěšnosti přijetí velmi vysoké, je to něco, co se nemůže srovnávat mezi školami stejné úrovně navzájem (např. mezi gymnázii), protože to opravdu nemá výpovědní hodnotu o studiu a přípravě na dané střední škole."
+    },
+    {
+     "t": "h",
+     "h": "Zmínila jste problém s dostudováním vysoké školy. Vím, že na to nejsou k dispozici žádné statistiky, dokážete odhadnout, kolik procent studentů tu danou školu dokončí?"
+    },
+    {
+     "t": "p",
+     "h": "Odhad si zodpovědně netroufám říct. Mám informaci, že řada studentů po dokončení semestru, ročníku přestupuje na jiné školy, případně i mění obory. Statistiku žádnou nemám, protože nemáme možnost to od našich absolventů nijak zjistit, oni nemají povinnost nám takovéto informace poskytovat."
+    },
+    {
+     "t": "p",
+     "h": "Mám informace jen od studentů, které jsem dříve učila, a vím, že to není ojedinělý jev. Je to buď kvůli tomu, že někomu studium na té původní škole přijde z nějakého důvodu obtížné nebo že na začátku studia zjistí, že se to neslučuje s jeho původní představou."
+    },
+    {
+     "t": "h",
+     "h": "Jaké zaměření si nejčastěji studenti vybírají?"
+    },
+    {
+     "t": "p",
+     "h": "Nejvíce přihlášek se už 3 roky podává na přírodovědecké obory, je to více než třetina. Patří tam všechny medicíny, další nelékařské obory. Dále i zemědělské, chemické, farmaceutické a biologické obory, je to opravdu široká škála a významně v posledních třech letech stouply i podávané přihlášky na obor fyzioterapie. Roste i počet podaných přihlášek na pedagogické obory. S porovnáním s předchozími lety, např. s rokem 2015 to byla pětina všech přihlášek, maximálně čtvrtina."
+    },
+    {
+     "t": "h",
+     "h": "Blíží se období podávání přihlášek. Máte nějaká doporučení, co nepodcenit?"
+    },
+    {
+     "t": "p",
+     "h": "Co nepodcenit u podávání přihlášek je jedna věc, co pak u přijímacího řízení je věc druhá."
+    },
+    {
+     "t": "p",
+     "h": "U podávání přihlášek doporučuji si nechat na všechno čas, neodkládat výběr školy na poslední chvíli. Koronavirus způsobil, že se výrazným způsobem mění administrativa jak v podávání přihlášek, tak i pak v samotném přijímacím řízení. Naprostá většina vysokých škol v loňském roce přešla na elektronické podávání přihlášek, a i elektronickou formu dokládání, např. jazykových certifikátů apod. Jde většinou o záležitosti, které si student ve většině případů může vyřešit naprosto sám, bez účasti ze strany školy."
+    },
+    {
+     "t": "p",
+     "h": "Pak existují i školy, kde je potřeba něco doložit, např. prospěch nebo účast v nějakých soutěžích, případně třeba i výpis z katalogového listu. Je proto důležité počítat s tím, že tato administrativa trvá přinejlepším do druhého dne, nejde to okamžitě."
+    },
+    {
+     "t": "p",
+     "h": "Dostatečně dopředu je potřeba si zaprvé zjistit, co je potřeba k podávání přihlášek. Zadruhé dokdy je uzavírka podávání přihlášek. V neposlední řadě, je potřeba to řešit včas. A to i z toho důvodu, že se mohou vyskytnout nejasnosti při podávání přihlášek a pak je potřeba vznést dotaz na konkrétní studijní oddělení."
+    },
+    {
+     "t": "h",
+     "h": "Kde bychom měli hledat informace k přihláškám, přijímacímu řízení?"
+    },
+    {
+     "t": "p",
+     "h": "Všechny čtvrté ročníky prošly jednohodinovou přednáškou, kterou mají k dispozici ve virtuální učebně. Odkazy, které v ní naleznete, jsou i k vidění na nástěnce výchovného poradce v prvním patře. Nejvíce užívaným odkazem je Infoabsolvent, popřípadě Vysoké školy. Jde o takové rozcestníky, kde si můžeme filtrovat obory podle druhu studia (prezenční, kombinované apod.), typu školy (státní, veřejná, soukromá). Tyto stránky nás pak nasměrují na webové stránky jednotlivých škol a veškeré informace jsou pak k nalezení tam."
+    },
+    {
+     "t": "p",
+     "h": "Každý rok se tyto informace aktualizují, a to vždy se začátkem nového akademického roku. Dalším zdrojem informací jsou dny otevřených dveří a veletrhy vysokých škol (zejm. Gaudeamus v Brně, v Praze). Teď se většina z nich přesouvá do online prostředí, což doporučuji navštívit. Najdete tam prezentaci dané školy a můžete se ptát prostřednictvím chatu, kde z většiny těmi odpovídajícími jsou právě studenti té dané vysoké školy."
+    },
+    {
+     "t": "h",
+     "h": "Když je někdo nerozhodnutý a vůbec neví, kam dále směřovat. Co byste mu poradila?"
+    },
+    {
+     "t": "p",
+     "h": "Pokud je někdo absolutně nerozhodnutý a nepomohou mu ty informace, které jsem maturantům poskytla, pak jsou možnosti absolvovat volně přístupné různé testy, testy silných stránek, osobnostní testy apod., které určitým směrem pomohou nasměrovat."
+    },
+    {
+     "t": "p",
+     "h": "Případně si pak se mnou mohou domluvit schůzku, kde se dalšími metodami, např. osobnostními testy nebo testy profesní orientace, pokusíme něco specifikovat. Nikdy to ale není takové, že student přijde a za hodinu odejde s odpovědí: „Přihlas se na tuto školu, tuto fakultu, tam se dostaneš, budeš úspěšný a budeš lékařem.“ Vždycky je ten největší kus práce na studentovi, protože to rozvažovaní stejně musí vykonat on."
+    },
+    {
+     "t": "h",
+     "h": "V zahraničí je populární tzv. gap year, jde o rok pauzy mezi střední a vysokou školou, kdy studenti jezdí např. do zahraničí pracovat, na jazykové kurzy, … Co si o tom myslíte? Může to být případně i alternativa pro nerozhodnuté studenty?"
+    },
+    {
+     "t": "p",
+     "h": "Může to být alternativa pro nerozhodné studenty a čas od času 1-2 z ročníku tuto možnost volí. Odjedou studovat jazyk s tím, že po složení certifikátu podávají přihlášku na danou vysokou školu, někteří jedou i do zahraničí pracovat. Musí si ale vyřešit otázku statutu studenta, což je právní postavení v daňovém a sociálním systému ČR, kdy student neplatí zdravotní pojištění. Rodiče jej evidují jako vyživované dítě, mají nárok na slevu na dani. Je nutné ověřit, zda po vycestování do zahraničí za konkrétním studiem jazyka statut zůstane, nebo o něj na ten 1 rok přijde. Tyto zkušenosti, např. i nějaká stáž u zahraniční firmy doložená jazykovou znalostí, může být později významným plusem absolventa na trhu práce."
+    },
+    {
+     "t": "h",
+     "h": "Vy jste se toho už trochu dotkla. Jak je to se zdravotním pojištěním, když se studentovi z nějakého důvodu nepodaří složit maturitní zkoušku v řádném termínu?"
+    },
+    {
+     "t": "p",
+     "h": "I toto naleznou studenti na webových stránkách v záložce výchovného poradce. Zde hraje roli, jestli student v prvním termínu zkoušku nekonal např. pro nemoc, nebo u zkoušky neuspěl. Status studenta v prvním případě má až do dne náhradní zkoušky, ve druhém případě do konce prázdnin."
+    },
+    {
+     "t": "h",
+     "h": "Rád bych se zeptal na nějaké Vaše osobní zkušenosti ze studia učitelství. Co byste doporučila studentům, kteří by chtěli jít podobným směrem? Mám na mysli nějaké tipy, co očekávat, čeho se vyvarovat, předcházet…"
+    },
+    {
+     "t": "p",
+     "h": "V posledních letech mírně stoupá počet podaných přihlášek na pedagogické obory, a to opravdu mírně, jde o méně než jednu pětinu všech podaných přihlášek. Pedagogem je ten, který vystuduje daný obor, tudíž má odborné znalosti, a kromě nich musí také ovládat způsoby, jak učit. Určitě si myslím, že jsou důležité i nějaké osobnostní rysy. Tohle všechno se musí sejít dohromady. Nejlepším učitelem nemusí být ten, který má nejvíce titulů a nejvíc toho ví, ale k tomu všemu je ještě potřeba umět učit a naučit."
+    },
+    {
+     "t": "p",
+     "h": "Myslím, že každý z učitelů na naší škole je citlivý, když někdo řekne: „Když mě nevezmou na práva, tak půjdu aspoň studovat pedagogiku.“ Studium učitelství z nouze je špatná volba a v případě, že se takový student stane učitelem, bude nešťastný jak on, tak pravděpodobně i jeho budoucí studenti."
+    },
+    {
+     "t": "h",
+     "h": "Na závěr bych se Vás chtěl zeptat, jestli je něco, co byste chtěla vzkázat maturantům, budoucím absolventům?"
+    },
+    {
+     "t": "p",
+     "h": "Vzkázala bych, ať se připraví na to, že maturitou, vystudováním vysoké školy pro ně vzdělávání a budování profesní dráhy nekončí. Stále více se mluví o tom, že je to celoživotní proces. Podle OECD za 20 let od současnosti může zaniknout až 45 % pracovních pozic, které existují dnes, a v budoucnu už nebudou potřeba. Především díky průmyslu 4.0 a dynamice vývoje všech ekonomických sektorů."
+    },
+    {
+     "t": "p",
+     "h": "Také se udává, že současné děti, které nastoupily do první třídy, budou pracovat v pozicích, z nichž 65 % ještě ani neexistuje, teprve vzniknou. Představa toho, že absolvuji vysokou školu, dostanu titul a mám „krásnou jízdu až do důchodu“, je naprosto lichá, je to celoživotní vzdělávání. To je potřeba přijmout ne jako trest, ale jako cestu."
+    }
+   ],
+   "id": "mgr-dana-patockova"
+  },
+  {
+   "nazev": "Soutěž **Školní časopis roku**",
+   "podtitul": "",
+   "rubrika": "ÚSPĚCHY",
+   "autor": "",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "",
+   "strana": 27,
+   "konec": 27,
+   "bloky": [
+    {
+     "t": "p",
+     "h": "Student revue se umístila v 15. ročníku celorepublikové postupové soutěže <i>Časopis roku</i> pro rok 2021 na celkovém sedmém místě a v kategorii grafiky na 3. místě."
+    },
+    {
+     "t": "p",
+     "h": "K vyhlášení výsledků došlo na Multimediálním dni, jehož hlavním tématem byla sportovní žurnalistika. Možné bylo zhlédnout i fotografickou výstavu ČTK Olympijské okamžiky (před fakultou). Viz https://www. ctk.cz/olympijske-okamziky/."
+    }
+   ],
+   "id": "soutez-skolni-casopis-roku"
+  },
+  {
+   "nazev": "Interview s **Kateřinou Stránskou**",
+   "podtitul": "Vítězkou jedné ze čtyř kategorií v rámci Akademie literární kreativity",
+   "rubrika": "ROZHOVOR",
+   "autor": "prof. Krupička",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "V tomto čísle Student revue Vám představíme jednu ze čtyř vítězek cen Akademie literární kreativity Adama Krupičky.",
+   "strana": 28,
+   "konec": 29,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/13-1.jpg",
+     "popis": "",
+     "w": 694,
+     "h": 1000
+    },
+    {
+     "t": "p",
+     "h": "Ze skoro dvou desítek nejlepších textů, nominovaných na cenu začínajících spisovatelů Gymnázia Dr. Josefa Pekaře, byla vybrána i próza Kateřiny Stránské. Přestože žádná ze soutěžních kategorií nebyla vyhlášena jako hlavní, přeci jen byla kategorie uměleckých kvalit tou nejobtížnější, a tudíž i kategorií s největší prestiží. Právě v ní mladá studentka uspěla."
+    },
+    {
+     "t": "p",
+     "h": "<i>„Výhra pro mě byla velkým překvapením, vůbec jsem to nečekala. Psala jsem hlavně pro sebe, nikdy mě tedy nenapadlo, že bych mohla něčeho takového dosáhnout.“</i> Kateřinu Stránskou jsme požádali o krátký rozhovor, z něhož vám nyní přinášíme několik otázek a odpovědí, protože její literární tvoření a způsob, jakým o fikčních světech uvažuje, je stejně inspirativní jako příběhy, které píše."
+    },
+    {
+     "t": "p",
+     "h": "Jaké místo ve tvém životě má psaní? <i>„Psaní vnímám hlavně jako způsob, jak popsat své pocity. Dělá mi radost, když mě mé zážitky a zkušenosti inspirují k tvorbě něčeho nového. Nejradši mám to, že nemusím nijak omezovat svou fantazii. Ve světě literatury je totiž možné všechno. Bohužel nemám od přechodu na vyšší stupeň gymnázia moc času na psaní. Pevně ale věřím, že se to časem srovná a budu moci zase tvořit.“</i>"
+    },
+    {
+     "t": "p",
+     "h": "Styl, který zatím Kateřina projevuje ve svých povídkách, je subtilní, plný hloubky, která překvapí. Autorka důvěrně zná prožívání svých postav, někdy je pak vede po drsné cestě života, jindy po záhadných stezkách příběhů, kde se pak jednotlivé charaktery proměňují. Taková je i vítězná práce Plameny."
+    },
+    {
+     "t": "p",
+     "h": "Co pro Tebe ocenění právě tohoto příběhu znamená? Změní nějak Tvůj pohled na Tvé dosavadní aktivity?"
+    },
+    {
+     "t": "p",
+     "h": "<i>„Potěšilo mě, že si někdo všiml mé snahy a připadala mu dostatečná. Nikdy jsem si o sobě nemyslela, že bych byla jakkoli výjimečná. Ocenění mi dodalo sebedůvěru, za což jsem moc vděčná.“</i>"
+    },
+    {
+     "t": "p",
+     "h": "Když jsme se Kateřiny ptali, jak by svou tvorbu zhodnotila, odpověděla nesměle: <i>„Je to spíše koníček, nemám v této oblasti nijak vysoké ambice.“</i>"
+    },
+    {
+     "t": "p",
+     "h": "Čtenář se však nesmí touto skromnou odpovědí nechat zmást, Kateřina je nadmíru vnímavá ke svému okolí a i když nebývá středem pozornosti, umí proniknout k jádru debaty, vidí s nadhledem a jasně nejrůznější věci, které jiní dovedou číst mezi řádky jen obtížně. To je ostatně vždy zásadní schopnost talentovaných autorů nebo autorek: nechat svět proplouvat kolem sebe a pak vyprávět příběhy nečekaných souvislostí."
+    },
+    {
+     "t": "p",
+     "h": "Čeho bys jednou v literatuře chtěla dosáhnout?"
+    },
+    {
+     "t": "p",
+     "h": "<i>„Mým snem by bylo vytvořit si svůj vlastní svět, který by byl promyšlený do nejmenšího detailu. Do tohoto světa bych pak mohla umístit několik příběhů. Některé kratší, některé delší, některé by spolu úzce souvisely, některé by spolu naopak neměly vůbec nic společného. Ráda bych pak těmito příběhy inspirovala ostatní.“</i> O Kateřině Stránské v budoucnu jistě uslyšíte, pokud se však chcete s ukázkou z její tvorby (včetně vítězných Plamenů) seznámit již dnes, navštivte internetovou stránku alk.academy (oficiální web Akademie literární kreativity, kde má každý začínající autor a autorka svůj blog)."
+    }
+   ],
+   "id": "interview-s-katerinou-stranskou"
+  },
+  {
+   "nazev": "**Kaligramy**",
+   "podtitul": "",
+   "rubrika": "LITERATURA",
+   "autor": "Gabriela Hanusová (2. A)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "",
+   "strana": 29,
+   "konec": 29,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/14-1.jpg",
+     "popis": "",
+     "w": 1022,
+     "h": 1002
+    },
+    {
+     "t": "p",
+     "h": "Psáno na závodech v Jablonci (kaligram má připomínat hasičskou překážku)"
+    }
+   ],
+   "id": "kaligramy"
+  },
+  {
+   "nazev": "Jiný kraj, **stejný den**",
+   "podtitul": "",
+   "rubrika": "UMĚLECKÁ REPORTÁŽ",
+   "autor": "Alena Blažková (2. A)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Celý svůj dosavadní život jsem žil v domnění, že vím, jak by se takové průměrné nohy měly cítit, když se jim po dlouhé noci snění vrací život.",
+   "strana": 30,
+   "konec": 31,
+   "bloky": [
+    {
+     "t": "p",
+     "h": "Přátelé, byl jsem na omylu. Ještě jsem se neodhodlal pozvednout víčka, ale něco tu nějak nehrálo. Anebo hrálo vše a jen si se mnou stále pohrává mé filmové studio v hlavě, protože si podle něj žádám o přídavek. Ať si každý říká, co chce o snech, ale osobně jsem spíše otráven obručí jakoby z masa zkované, která mi údajně obepíná nohu až podezřele pravidelným, těžkopádným pohupováním a něčím dechem, vonícím rybinou."
+    },
+    {
+     "t": "p",
+     "h": "Představa k popukání, jenže na mě čekají povinnosti. Odhodlaně otvírám oči, připraven čelit svému stropu. S kývající hlavou jsem se ocitl několik metrů nad zemí! Vzhůru nohama. Ve stisku tlamy lva. Dobré jitro."
+    },
+    {
+     "t": "p",
+     "h": "Řekněme, že pokud měl být můj osud takový, alespoň se tomu tak stalo dnes. Bude to rychlé, budu to mít za sebou, a jak jsem rozespalý, třeba ani neucítím bolest. Na poměry krvelačné, dospělce unášející bestie, narostlo mému společníkovi málo zubů – ještě k tomu obalených jemňounkým potahem. Skonám pozřen lvem – stařečkem – uprostřed krví narudlé pouště… Jako mistr sebekontroly nevydávám ani hlásku, i když mám pocit, že mé srdce podá výpověď kvůli přepracování. V takovém stavu visím už hodiny a z dlouhé chvíle, s až udivujícím zápalem zkoumám lví tlapy. Na jedné z nich nejspíše utrpěl zranění, protože z něj vypadává bělavá vata. Doktor nejsem, namlouvám si, že třeba takto se chová stařecká kůže. Nesmím ztrácet zdravý rozum. Svítá mi špetka naděje, vždyť jsem přece ucházející řečník!"
+    },
+    {
+     "t": "p",
+     "h": "Špetka zapadá s novými lidmi/lvi. Zas taková třída nejsem. Nemohu si pomoci, ze lva jako by vyprchala všechna jeho tajemnost v moment, kdy jsem si uvědomil, jak povědomě vypadá. Kdo je lev? Tuto otázku pokládám stranou, máme větší potíže. Lev se dává do cvalu – ano cvalu – a tak znenadání, že mi dal jen zlomek vteřiny vyhnout se máchajícím tlapám. Naštěstí jsem měl nedávno období chuti dělat sedy lehy pro lepší spánek. Lev s tím asi počítal."
+    },
+    {
+     "t": "p",
+     "h": "Tvor řítící se se šílenstvím ve svých krví růžových bělmech rozrývá svou otevřenou tlamou karmínový písek jako divočák hledající bukvice. V duchu si děkuji za svou heterosexualitu. Humor musí být. Požírá vše, co se mu dostane do cesty. Je větší a větší, čím je blíže. Jsme jediní živáčci široko daleko. Nevím, kam míříme. Vidím místy hrůzného tvora a zbytek mého zorného pole zabírají lví ňadra. Nejsem ani veterinář, ani biolog."
+    },
+    {
+     "t": "p",
+     "h": "Jeden mohutný skok. Rozednilo se. Tvor zůstal za námi. Z nějakého důvodu se před ním zavřely dveře, kterými jsme proskočili. Je zde cítit káva. Nemohu nic ztratit. Rozhoupávám se a vypadám jako nitěnka na rybářském háčku. Přitáhnu se lví hřívou nahoru a lev mě ochranářsky pouští, když ucítí, že jsem zajištěn. Sedím mu na zátylku a laskám ho za ušima, abych ho uchlácholil, a bylo pro něj těžší dívat se mi do očí, až mě bude požírat. Vydechnu si, mám rozhled. Tak to mám rád. Krásný přehled a pořádek. Vždy jsem byl perfekcionista, jen nikdy ne tím kancelářským způsobem. Mám na sebe vysoké nároky – vyšší než mívají lidožraví lvouni. Je až paradoxní, že se v této situaci bojím méně, než když jsem se bál začít kariéru umělce. Teď už na tom stejně nesejde. Jedu na obrovitém, chlupatém oři uprostřed neznámého lesíka. Máme slunce přímo nad hlavou a před námi další dveře."
+    },
+    {
+     "t": "p",
+     "h": "Vcházíme znovu do tmy, kterou nám z cesty ometá stříbrná luna – libozvučné slůvko…"
+    },
+    {
+     "t": "p",
+     "h": "Kolem naší cesty chodí obři obrovitější než můj oř. Jako kluk se k němu přitulím a s úlekem zjišťuji – JSEM TO JÁ. Nebo to, co bych chtěl být. Jeden běhá v kruzích a v těsném tričku se mu zatínají pracující svaly. Jeden stojí nehybně, ale s modelským sebevědomím a ráznou aurou. Další krásně zpívá a hbitými prsty tepe na krk kytary. Přešli jsme obra dumajícího, jenž třímal komicky širokou bichli, a uklízeče kmitajícího s koštětem. U posledních dveří stál obr u zrcadla. Nedíval se do něj. Měl na ústech lehký úsměv."
+    },
+    {
+     "t": "p",
+     "h": "Těsně před dveřmi lev ulehl. Slezl jsem a objal ho. Vždyť to byl plyšáček Dupák z mých dětských let! Den to byl jako každý jiný, jen … Po dlouhé době jsem nabyl chuti si ho zopakovat. Vkročil jsem do dveří a padal do peřin."
+    }
+   ],
+   "id": "jiny-kraj-stejny-den"
+  },
+  {
+   "nazev": "**Louskáček**",
+   "podtitul": "",
+   "rubrika": "LITERATURA",
+   "autor": "Hana Lancová (2. A)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "",
+   "strana": 31,
+   "konec": 31,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/20/16-1.jpg",
+     "popis": "Kaligram",
+     "w": 834,
+     "h": 1259
+    }
+   ],
+   "id": "louskacek"
+  }
+ ]
+}

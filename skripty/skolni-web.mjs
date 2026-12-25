@@ -86,7 +86,8 @@ async function aktuality() {
     const nadpis = text((telo.match(/<h3[^>]*>([\s\S]*?)<\/h3>/) || [])[1]);
     const datum = text((telo.match(/<span[^>]*>([\s\S]*?)<\/span>/) || [])[1]);
     const st = stare.get(+id);
-    if (st && st.nadpis === nadpis && i > 2) { out.push(st); continue; } // starší už se nemění
+    const cele = st && (await Promise.all(st.obrazky.map(o => /^https?:/.test(o.src) || access(soubor(o.src)).then(() => true, () => false)))).every(Boolean);
+    if (st && st.nadpis === nadpis && i > 2 && cele) { out.push(st); continue; } // starší už se nemění, leda by chyběl obrázek
     const s = await stahni(`/a/${id}?category=36`);
     let b = prvek(s, 'div', 'content-body')?.vnitrek || '';
     const autor = text((s.match(/<div class="author-box">([\s\S]*?)<\/div>/) || [])[1]).match(/Autor:\s*([^|]+)/)?.[1].trim() || '';

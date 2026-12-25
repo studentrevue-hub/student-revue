@@ -53,7 +53,7 @@ export function podtrzeni(cil) {
   const nastav = a => { $$('a[href^="#/"]', m).forEach(x => x === a ? x.setAttribute('aria-current', 'true') : x.removeAttribute('aria-current')); if (!a) { i.style.opacity = 0; return; } i.style.opacity = 1; i.style.width = a.offsetWidth + 'px'; i.style.transform = `translateX(${a.offsetLeft}px)`; };
   const najdi = k => $(`a[href="#/${k}"]`, m);
   if (cil !== null) { nastav(najdi(cil)); return kroky.push(() => nastav(najdi(cil))); }
-  const sekce = ['aktuality', 'clanky', 'archiv', 'redakce', 'soutez', 'kontakt'];
+  const sekce = ['aktuality', 'clanky', 'archiv', 'archiv-clanku', 'redakce', 'soutez', 'kontakt'];
   kroky.push(() => { let t = ''; for (const k of sekce) { const e = document.getElementById(k); if (e && e.getBoundingClientRect().top <= innerHeight * .42) t = k; } if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) t = 'kontakt'; nastav(najdi(t === 'aktuality' ? '' : t)); });
 }
 

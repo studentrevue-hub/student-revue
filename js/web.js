@@ -1,4 +1,4 @@
-import { obarvi } from './barvy.js';
+import { obarvi, paleta } from './barvy.js';
 import * as pohyb from './pohyb.js';
 export const $ = (s, k = document) => k.querySelector(s);
 export const $$ = (s, k = document) => [...k.querySelectorAll(s)];
@@ -31,6 +31,8 @@ export function vycisti(html) {
 const ZNAK = '<path transform="translate(3.6 21.2)" d="M 7.7 -13 L 7.6 -12.7 L 7.3 -12.6 L 7 -12.6 L 6.8 -12.9 L 7 -13.1 L 7.4 -13.1 Z M 7.5 -13.6 L 7.3 -13.2 L 7 -13.2 L 6.6 -13.4 L 6.2 -13.6 L 5.8 -13.8 L 5.8 -14.1 L 5.3 -14.2 L 5 -14.3 L 4.5 -14.2 L 4 -14.2 L 3.6 -14.2 L 3 -14 L 2.5 -13.7 L 1.8 -13 L 1.6 -12.6 L 1.4 -12.1 L 1.4 -11.5 L 1.6 -11 L 1.8 -10.7 L 2.5 -10.2 L 2.9 -9.9 L 3.3 -9.6 L 3.7 -9.3 L 4.1 -9 L 4.9 -8.5 L 5.3 -8.2 L 5.6 -7.8 L 5.9 -7.6 L 6 -7.3 L 6.4 -6.6 L 6.6 -6.2 L 6.7 -5.8 L 6.9 -5.2 L 7 -4.8 L 7.1 -4.1 L 7 -3.6 L 6.7 -3 L 6.5 -2.5 L 6.2 -2.1 L 6.1 -1.8 L 5.7 -1.4 L 5.4 -1.2 L 4.8 -1 L 4.1 -0.8 L 3.6 -0.7 L 3 -0.8 L 2.6 -0.9 L 2.2 -0.9 L 1.9 -1.1 L 1.7 -1.1 L 1.6 -1.2 L 1.7 -1.5 L 1.8 -1.7 L 2 -1.7 L 2 -1.5 L 2 -1.4 L 2.2 -1.3 L 2.6 -1.1 L 3.4 -1.1 L 3.7 -1.2 L 4.1 -1.1 L 4.6 -1.3 L 5.1 -1.5 L 5.7 -1.9 L 5.8 -2.2 L 6.1 -2.7 L 6.2 -3.1 L 6.4 -3.4 L 6.5 -3.8 L 6.6 -4.4 L 6.5 -4.8 L 6.4 -5.3 L 6.1 -5.7 L 6 -6.1 L 5.8 -6.6 L 5.6 -7 L 5.3 -7.2 L 5 -7.5 L 4.7 -7.7 L 4.4 -8 L 3.8 -8.3 L 3.4 -8.6 L 3.1 -8.7 L 2.7 -9 L 2.2 -9.3 L 2 -9.6 L 1.5 -9.7 L 1 -10.1 L 0.7 -10.5 L 0.2 -11.5 L 0.2 -12.5 L 0.4 -13.1 L 0.7 -13.6 L 0.9 -14 L 1.3 -14.4 L 1.6 -14.7 L 2 -15 L 2.5 -15.2 L 2.9 -15.4 L 3.5 -15.4 L 4 -15.5 L 4.6 -15.6 L 5.1 -15.9 L 5.6 -16 L 5.9 -16.2 L 6.4 -16.1 L 6.7 -15.9 L 6.8 -15.4 L 7 -15.1 L 7.3 -14.9 L 7.5 -14.5 L 7.5 -14.1 Z M 7.5 -13.6 "/><path transform="translate(12.3 21.2)" d="M 12.4 1.1 L 12.3 1.2 L 12.1 1.2 L 11.9 1.1 L 11.6 0.9 L 10.9 0.4 L 10.5 0 L 10 -0.6 L 9.6 -1.1 L 9.3 -1.7 L 8.9 -2.1 L 8.3 -2.8 L 7.7 -3.4 L 7.1 -3.9 L 6.7 -4.5 L 6 -5.2 L 5.6 -6 L 5.1 -6.6 L 4.6 -7.2 L 4 -7.6 L 3.4 -8 L 2.9 -8 L 2.8 -7.6 L 2.7 -7 L 2.5 -6.1 L 2.5 -5.5 L 2.3 -5 L 2.2 -3.7 L 2.1 -2.9 L 2.1 -2.4 L 2 -1.4 L 2 -1.1 L 2.2 -0.9 L 2.4 -0.7 L 2.5 -0.3 L 2.4 -0.1 L 2.3 0 L 2.1 0.2 L 1.8 0.1 L 1.6 -0 L 1.5 -0.2 L 1.2 -0.8 L 1.1 -1.4 L 1.1 -2.2 L 1.2 -3.4 L 1.3 -3.9 L 1.4 -4.2 L 1.4 -4.9 L 1.5 -5.6 L 1.6 -6 L 1.7 -6.6 L 1.8 -7.2 L 1.9 -7.8 L 1.9 -8.5 L 2 -9 L 2.1 -9.5 L 2.1 -10 L 2.1 -10.7 L 2.2 -11.3 L 2.4 -12.7 L 2.5 -13.2 L 2.5 -13.7 L 2.5 -14.4 L 2.7 -14.8 L 2.9 -15.3 L 2.8 -15.7 L 2.9 -16.2 L 2.7 -16.7 L 2.8 -17.1 L 3 -17.5 L 3.5 -17.5 L 4 -17.9 L 4.6 -18 L 5.3 -18 L 6.1 -18 L 7 -17.9 L 7.4 -17.7 L 7.7 -17.6 L 8.1 -17.3 L 8.5 -16.9 L 8.8 -16.4 L 9 -15.9 L 9.3 -15.3 L 9.3 -14.9 L 9.5 -14.4 L 9.5 -13.8 L 9.5 -13.5 L 9.5 -12.9 L 9.4 -12.4 L 9.3 -11.9 L 9.3 -11.3 L 9.2 -10.9 L 8.9 -10.3 L 8.6 -9.9 L 8.2 -9.6 L 7.8 -9.3 L 7.4 -9.1 L 7 -8.9 L 7 -8.4 L 7.2 -8 L 7.3 -7.6 L 7.4 -7.2 L 7.8 -6.4 L 8.3 -5.4 L 8.6 -5 L 8.8 -4.5 L 9.2 -3.8 L 9.4 -3.4 L 9.7 -2.9 L 9.9 -2.3 L 10.1 -1.8 L 10.5 -1.3 L 10.7 -0.9 L 11.1 -0.4 L 11.6 0.1 L 12 0.5 L 12.2 0.8 L 12.3 0.9 Z M 3.9 -5.9 L 3.8 -5.7 L 3.6 -5.7 L 3.6 -5.9 L 3.8 -6 Z M 7.2 -13.5 L 7 -14 L 7.1 -14.6 L 7 -14.8 L 7 -15.8 L 6.7 -16.2 L 6.2 -16.3 L 5.8 -16.5 L 5.6 -16.4 L 5.4 -16.4 L 4.6 -16.2 L 4.4 -15.9 L 4.3 -15.6 L 4.2 -15.2 L 4.1 -14.6 L 4.1 -14.2 L 3.8 -12.8 L 3.6 -12.1 L 3.4 -11.6 L 3.3 -11 L 3.4 -10.7 L 3.3 -10.2 L 3.6 -10 L 4 -9.9 L 4.3 -10.1 L 5 -10.3 L 5.8 -10.4 L 6.2 -10.7 L 6.7 -11.1 L 6.8 -11.5 L 6.8 -11.7 L 6.8 -12 L 6.8 -12.5 L 6.9 -12.9 Z M 7 -14.2 L 6.7 -14.1 L 6.6 -14.3 L 6.7 -14.5 L 7 -14.4 Z M 7 -14.2 "/>';
 export const znak = v => `<svg class="znak" viewBox="0 0 26 26" width="${v}" height="${v}" aria-hidden="true"><path class="znak-p" d="M0 0h26v26H0z"/><g class="znak-t">${ZNAK}</g></svg>`;
 const IK = {
+  lupa: '<svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"><circle cx="10.500" cy="10.500" r="6.500"/><path d="m15.500 15.500 5 5"/></g></svg>',
+  kniha: '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M1 2.500h5.200c.9 0 1.500.5 1.800 1.200.3-.7.9-1.200 1.800-1.200H15V13H9.700c-.8 0-1.400.3-1.700 1-.3-.7-.9-1-1.700-1H1zm6.200 2c0-.3-.3-.6-.8-.6H2.400v7.700h4c.3 0 .6.100.8.200z"/></svg>',
   pero: '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M11.6 1.2 14.8 4.4 5.4 13.8 1 15l1.2-4.4z"/></svg>',
   foto: '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M5.5 2 4.4 3.8H1V14h14V3.8h-3.4L10.500 2zM8 5.600a3.200 3.200 0 1 1 0 6.400 3.200 3.200 0 0 1 0-6.400z"/></svg>',
   lide: '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M5.500 7.500a2.700 2.700 0 1 0 0-5.400 2.700 2.700 0 0 0 0 5.400zM0 14c0-3 2-5 5.500-5S11 11 11 14zM11 7.300a2.300 2.300 0 1 0-.9-4.400 4 4 0 0 1-.4 4.100c.4.200.8.300 1.300.300zM12.500 14H16c0-2.800-1.600-4.700-4.600-4.800 1 1 1.300 2.800 1.100 4.800z"/></svg>',
@@ -41,11 +43,18 @@ const IK = {
   fb: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.600 22v-8.300h2.900l.5-3.500h-3.400V8c0-1 .3-1.700 1.800-1.700H17V3.200C16.700 3.100 15.600 3 14.400 3c-2.700 0-4.500 1.600-4.500 4.600v2.600H7v3.500h2.900V22z"/></svg>',
 };
 
-export const data = { web: null, cislo: null, aktuality: [], archiv: [] };
+// cisla = stručný přehled všech čísel, cislo = celé nejnovější číslo, plna = celá čísla, která už někdo otevřel
+export const data = { web: null, cislo: null, cisla: [], plna: new Map(), aktuality: [], archiv: [] };
+const nactiJson = async (n, d) => { try { const r = await fetch(`data/${n}.json?v=${Math.floor(Date.now() / 60000)}`); if (!r.ok) throw 0; return await r.json(); } catch { return d; } };
 export async function nactiData() {
-  const v = Math.floor(Date.now() / 60000);
-  const j = async (n, d) => { try { const r = await fetch(`data/${n}.json?v=${v}`); if (!r.ok) throw 0; return await r.json(); } catch { return d; } };
-  [data.web, data.cislo, data.aktuality, data.archiv] = await Promise.all([j('web', null), j('cislo', null), j('aktuality', []), j('archiv', [])]);
+  [data.web, data.cisla, data.aktuality, data.archiv] = await Promise.all([nactiJson('web', null), nactiJson('cisla', []), nactiJson('aktuality', []), nactiJson('archiv', [])]);
+  data.cisla.sort((a, b) => b.cislo - a.cislo);
+  if (data.cisla[0]) data.cislo = await nactiCislo(data.cisla[0].cislo);
+}
+export async function nactiCislo(n) {
+  n = +n; if (data.plna.has(n)) return data.plna.get(n);
+  if (!data.cisla.some(c => c.cislo === n)) return null;
+  const c = await nactiJson(`cisla/${n}`, null); if (c) data.plna.set(n, c); return c;
 }
 
 const cas = d => { const m = String(d).match(/(\d+)\.\s*(\d+)\.\s*(\d+)/); return m ? +m[3] * 10000 + +m[2] * 100 + +m[1] : 0; };
@@ -55,26 +64,32 @@ function aktuality() {
   const v = (data.web.vlastniAktuality || []).map((a, i) => ({ ...a, id: 'r' + i, html: vycisti((a.text || '').split(/\n+/).filter(Boolean).map(t => `<p>${esc(t)}</p>`).join('')), obrazky: a.obrazek ? [{ src: a.obrazek, popis: '' }] : [] }));
   return [...v, ...data.aktuality].sort((a, b) => cas(b.datum) - cas(a.datum));
 }
-const text = h => new DOMParser().parseFromString(h || '', 'text/html').body.textContent.trim();
+const text = h => new DOMParser().parseFromString((h || '').replace(/<br\s*\/?>/g, ' '), 'text/html').body.textContent.trim();
 const zkrat = (t, n) => t.length <= n ? t : t.slice(0, t.lastIndexOf(' ', n)).replace(/[\s,;:–-]+$/, '') + '…';
 
 /* ---------- kostra ---------- */
-const NAV = [['clanky', 'Články'], ['archiv', 'Archiv čísel'], ['redakce', 'Redakce'], ['soutez', 'Soutěž'], ['kontakt', 'Kontakt']];
-function kostra() {
-  const o = data.web.odkazy, p = obarvi(data.cislo?.barva, data.cislo?.akcent);
+const NAV = [['clanky', 'Články'], ['archiv', 'Archiv čísel'], ['archiv-clanku', 'Archiv článků'], ['redakce', 'Redakce'], ['soutez', 'Soutěž'], ['kontakt', 'Kontakt']];
+const jeSekce = a => NAV.some(n => n[0] === a);
+// každé číslo má svoji barvu, na stránkách staršího čísla se web přebarví podle něj
+function prebarvi(c = data.cislo) {
+  const p = obarvi(c?.barva, c?.akcent);
   $('link[rel=icon]')?.setAttribute('href', 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 26"><path fill="${p['--h']}" d="M0 0h26v26H0z"/><g fill="${p['--h-na']}">${ZNAK}</g></svg>`));
+}
+function kostra() {
+  const o = data.web.odkazy; prebarvi();
   const uvnitr = o.odevzdaniZpusob !== 'karta', cil = uvnitr ? 'href="#/odevzdat"' : `href="${adresa(o.odevzdani)}" target="_blank" rel="noopener"`;
   const odev = o.odevzdani ? `<a class="tl male" ${cil}>${esc(o.odevzdaniText || 'Odevzdat článek')}${uvnitr ? '' : IK.sipka}</a>` : '';
   $('#hlava').innerHTML = `<div class="obal"><a class="znacka" href="#/" aria-label="Student revue, úvodní stránka">${znak(36)}<span>Student revue</span></a>
     <nav class="menu" id="menu" aria-label="Hlavní"><a href="#/">Aktuality</a>${NAV.map(([k, t]) => `<a href="#/${k}">${t}</a>`).join('')}<i class="ukazatel" aria-hidden="true"></i><span class="v-menu">${odev}</span></nav>
-    <span class="v-hlave">${odev}</span>
+    <a class="lupicka" href="#/hledani" aria-label="Hledat v článcích">${IK.lupa}</a><span class="v-hlave">${odev}</span>
     <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button></div><div id="cteni" aria-hidden="true"></div>`;
   $('.burger').onclick = e => { const a = $('#menu').classList.toggle('otevrene'); e.currentTarget.setAttribute('aria-expanded', a); };
   $('#menu').onclick = e => { if (e.target.closest('a')) { $('#menu').classList.remove('otevrene'); $('.burger').setAttribute('aria-expanded', false); } };
   $('#pata').innerHTML = `<div class="obal"><div><a class="znacka" href="#/">${znak(36)}<span>Student revue</span></a><p>Dvouměsíčník Gymnázia Dr. Josefa Pekaře v Mladé Boleslavi. Vychází od roku 2017.</p></div>
     <ul><li><a href="#/aktuality">Aktuality</a></li>${NAV.map(([k, t]) => `<li><a href="#/${k}">${t}</a></li>`).join('')}</ul>
     <ul><li><a href="${adresa(o.instagram)}" target="_blank" rel="noopener">${IK.ig}Instagram</a></li><li><a href="${adresa(o.facebook)}" target="_blank" rel="noopener">${IK.fb}Facebook</a></li><li><a href="${adresa(o.skola)}" target="_blank" rel="noopener">Web gymnázia</a></li>${o.odevzdani ? `<li><a ${cil}>${esc(o.odevzdaniText || 'Odevzdat článek')}</a></li>` : ''}</ul>
-    <div class="spod"><span>© ${new Date().getFullYear()} Student revue</span><a href="#/admin">Přihlášení pro redakci</a></div></div>`;
+    <div class="spod"><span>© ${new Date().getFullYear()} Student revue</span><a href="#/admin">Přihlášení pro redakci</a></div>
+    <p class="tvurce">Web vytvořil v roce 2026 Jakub Křováček<small>Web byl vyvinut za pomoci umělé inteligence</small></p></div>`;
 }
 
 /* ---------- části úvodní stránky ---------- */
@@ -91,7 +106,7 @@ function aktualitaHtml(a, detail) {
 }
 
 export const prvniObr = c => c.uvodka ? c.bloky.find(b => b.src === c.uvodka) || { src: c.uvodka } : c.bloky.find(b => b.t === 'obr');
-const RADKY = [['autor', 'Text', 'pero'], ['zdroj', 'Foto', 'foto'], ['spoluprace', 'Spolupráce', 'lide']];
+const RADKY = [['autor', 'Text', 'pero'], ['zdroj', 'Foto', 'foto'], ['spoluprace', 'Spolupráce', 'lide'], ['podklady', 'Zdroje', 'kniha']];
 // stejné ikony jako v časopise: pero text, foťák fotografie, skupina spolupráce
 function podpisy(k) {
   const r = RADKY.filter(([x]) => k[x]); if (!r.length) return '';
@@ -100,27 +115,32 @@ function podpisy(k) {
 }
 const autori = c => c.autor ? `<p class="podpis">${IK.pero}<span>${esc(c.autor)}</span></p>` : '';
 const rubrika = r => r ? `<p class="rubrika">${znak(22)}${esc(r)}</p>` : '';
-function karta(c, i, tr) {
+// článek může mít vlastní barvu (Stanislav Zelený je zelený i v červeném čísle)
+const svoje = b => { if (!b) return ''; const p = paleta(b); return ` style="${Object.keys(p).map(k => `${k}:${p[k]}`).join(';')}"`; };
+function karta(c, i, tr, n) {
   const o = prvniObr(c), hl = tr.includes('hlavni'), st = c.strana ? `<span class="strana">str. ${esc(c.strana)}</span>` : '';
-  return `<article class="cl r ${tr}${o ? '' : ' bez'}" data-id="${esc(c.id)}">${o ? `<div class="obr${/KOMIKS|LUŠT/.test(c.rubrika) ? ' cela' : ''}"><img src="${adresa(o.src)}" alt="" ${i > 2 ? 'loading="lazy"' : ''}>${st}</div>` : ''}
-    <div class="slova">${rubrika(c.rubrika)}<h3 class="tit ${hl ? 't2' : 't3'}"><a class="odkaz" href="#/clanek/${esc(c.id)}">${titulek(c.nazev)}</a></h3>
+  return `<article class="cl r ${tr}${o ? '' : ' bez'}" data-id="${esc(n)}/${esc(c.id)}"${svoje(c.barva)}>${o ? `<div class="obr${/KOMIKS|LUŠT/.test(c.rubrika) ? ' cela' : ''}"><img src="${adresa(o.src)}" alt="" ${i > 2 ? 'loading="lazy"' : ''}>${st}</div>` : ''}
+    <div class="slova">${rubrika(c.rubrika)}<h3 class="tit ${hl ? 't2' : 't3'}"><a class="odkaz" href="#/clanek/${esc(n)}/${esc(c.id)}">${titulek(c.nazev)}</a></h3>
     <p class="uvodnik">${esc(c.uvodnik || (c.podtitul && c.rubrika !== 'FOTOPŘÍLOHA' ? hezky(c.podtitul) : ukazka(c)))}</p>${autori(c)}${o ? '' : st}</div></article>`;
 }
 const ukazka = c => { const p = c.bloky.filter(b => b.t === 'p').map(b => text(b.h)).find(x => x.length > 60); return p ? zkrat(p, 170) : ''; };
 const hezky = s => s === s.toUpperCase() ? s[0] + s.slice(1).toLowerCase() : s;
 
 const NAHLED = 10;
+// hlavní článek a pak rytmus řádků: dva široké, tři užší; články bez fotky až na konec
+function mrizka(c, nahled = Infinity) {
+  const hl = c.clanky.find(x => x.id === c.hlavni) || c.clanky[0]; let ost = c.clanky.filter(x => x !== hl);
+  ost = [...ost.filter(prvniObr), ...ost.filter(x => !prvniObr(x))];
+  return `<div class="clanky">${karta(hl, 0, 'hlavni', c.cislo)}${ost.map((x, i) => karta(x, i + 1, (i % 5 < 2 ? 'pul' : '') + (i >= nahled ? ' navic' : ''), c.cislo)).join('')}</div>`;
+}
 function clanky() {
   const c = data.cislo; if (!c?.clanky?.length) return '';
-  const hl = c.clanky.find(x => x.id === c.hlavni) || c.clanky[0], sk = data.archiv.find(a => a.cislo === c.cislo);
-  let ost = c.clanky.filter(x => x !== hl);
-  ost = [...ost.filter(prvniObr), ...ost.filter(x => !prvniObr(x))];
-  const tr = i => i % 5 < 2 ? 'pul' : ''; // rytmus řádků: dva široké, tři užší
+  const sk = data.archiv.find(a => a.cislo === c.cislo);
   const nej = Math.max(6, ...(c.tema || '').split(' ').map(x => x.length));
   return `<section id="clanky"><div class="tema${c.temaObr ? '' : ' bez-fotky'}"><div class="tema-pin"><div class="tema-ram">${c.temaObr ? `<img src="${adresa(c.temaObr)}" alt="">` : ''}</div>
     <div class="obal"><p class="tema-cislo">Číslo ${esc(c.cislo)}<span>${esc(c.obdobi)}</span></p><h2 class="tit" style="--nej:${nej}">${titulek(c.tema)}</h2><div class="tema-spod">${c.temaText ? `<p>${esc(c.temaText)}</p>` : ''}${sk ? `<a class="tl vyrazne" href="${adresa(sk.odkaz)}" target="_blank" rel="noopener">Číst celé číslo${IK.sipka}</a>` : ''}</div></div></div></div>
-    <div class="obal vypis"><div class="clanky">${karta(hl, 0, 'hlavni')}${ost.map((x, i) => karta(x, i + 1, tr(i) + (i >= NAHLED ? ' navic' : ''))).join('')}</div>
-    ${ost.length > NAHLED ? `<p class="vic"><button class="tl" type="button" id="vsechny">Zobrazit všech ${c.clanky.length} článků</button></p>` : ''}</div></section>`;
+    <div class="obal vypis">${mrizka(c, NAHLED)}
+    ${c.clanky.length - 1 > NAHLED ? `<p class="vic"><button class="tl" type="button" id="vsechny">Zobrazit všech ${c.clanky.length} článků</button></p>` : ''}</div></section>`;
 }
 
 const RIM = { I: 1, V: 5, X: 10, L: 50 };
@@ -128,13 +148,14 @@ const rim = r => [...r].reduce((s, z, i, a) => s + (RIM[z] < (RIM[a[i + 1]] || 0
 let zvolenyRocnik = null;
 function rocnikObsah(r) {
   const c = data.archiv.filter(a => a.rocnik === r);
-  return `<p class="rocnik-info"><b>${esc(r)}. ročník</b>, školní rok ${esc(c[0]?.rok)}</p><div class="obalky">${c.map((a, i) => `<a href="#/cislo/${a.cislo}" style="--z:${i}"><span class="ob"><img src="${adresa(a.obalka)}" alt=""></span><b>Číslo ${a.cislo}</b><span>${esc(a.nazev)}</span></a>`).join('')}</div>`;
+  return `<p class="rocnik-info"><b>${esc(r)}. ročník</b>, školní rok ${esc(c[0]?.rok)}</p><div class="obalky">${c.map((a, i) => `<a href="#/cislo/${a.cislo}" style="--z:${i}"><span class="ob"><img src="${adresa(a.obalka)}" alt=""></span><b>Číslo ${a.cislo}</b><span>${esc(a.nazev)}</span>${data.cisla.some(x => x.cislo === a.cislo) ? `<small>Články na webu</small>` : ''}</a>`).join('')}</div>`;
 }
+const pocetClanku = () => data.cisla.reduce((s, c) => s + c.clanky.length, 0);
 function archiv() {
   if (!data.archiv.length) return '';
   const r = [...new Set(data.archiv.map(a => a.rocnik))].sort((a, b) => rim(b) - rim(a));
   if (!r.includes(zvolenyRocnik)) zvolenyRocnik = r[0];
-  return `<section id="archiv"><div class="obal"><div class="nadpis r"><h2 class="tit t2">Archiv <b>čísel</b></h2><p class="meta">${data.archiv.length} čísel od roku 2017</p></div>
+  return `<section id="archiv"><div class="obal"><div class="nadpis r"><h2 class="tit t2">Archiv <b>čísel</b></h2></div>
     <div class="rocniky" role="tablist" aria-label="Ročníky">${r.map(x => `<button role="tab" id="r-${x}" aria-controls="rocnik" aria-selected="${x === zvolenyRocnik}" tabindex="${x === zvolenyRocnik ? 0 : -1}" aria-label="${x}. ročník" data-r="${x}">${x}.</button>`).join('')}</div>
     <div id="rocnik" role="tabpanel" aria-labelledby="r-${zvolenyRocnik}">${rocnikObsah(zvolenyRocnik)}</div></div></section>`;
 }
@@ -177,13 +198,14 @@ function kontakt() {
 
 function uvod() {
   const a = aktuality()[0];
-  return `<h1 class="preskocit" style="position:absolute">Student revue</h1><section id="aktuality">${a ? aktualitaHtml(a) : ''}</section>${clanky()}${archiv()}${site()}${redakce()}${soutez()}${kontakt()}`;
+  return `<h1 class="preskocit" style="position:absolute">Student revue</h1><section id="aktuality">${a ? aktualitaHtml(a) : ''}</section>${clanky()}${archiv()}${archivClanku()}${site()}${redakce()}${soutez()}${kontakt()}`;
 }
 
 /* ---------- podstránky ---------- */
-function strankaClanku(id) {
-  const c = data.cislo, i = c.clanky.findIndex(x => x.id === id), k = c.clanky[i];
-  if (!k) return nenalezeno('Tenhle článek už na webu není. Články se mění s každým novým číslem, starší najdete v archivu.', '#/archiv', 'Otevřít archiv čísel');
+function strankaClanku(c, id) {
+  if (!c) return nenalezeno('Tohle číslo na webu není.', '#/archiv', 'Otevřít archiv čísel');
+  const i = c.clanky.findIndex(x => x.id === id), k = c.clanky[i];
+  if (!k) return nenalezeno('Tenhle článek na webu není.', '#/archiv', 'Otevřít archiv čísel');
   document.title = `${bezHvezd(k.nazev)} | Student revue`;
   const o = prvniObr(k), b = k.bloky.filter(x => x !== o && !(o && x.src === o.src));
   const tvar = x => x.w && x.h && x.h > x.w * 1.05 ? 'vyska' : '';
@@ -199,18 +221,72 @@ function strankaClanku(id) {
   }
   const pred = c.clanky[i - 1], po = c.clanky[i + 1];
   const lust = /luštit|luštění/i.test(k.nazev), poTextu = lust && o; // u luštění jde nejdřív zadání, pak strana
-  const zpet = `<a class="zpet" href="#/clanky">${IK.zpet}Všechny články čísla ${esc(c.cislo)}</a>`;
+  const seznam = c === data.cislo ? '#/clanky' : `#/cislo/${c.cislo}`;
+  const zpet = `<a class="zpet" href="${seznam}">${IK.zpet}Všechny články čísla ${esc(c.cislo)}</a>`;
   return `<div class="obal podstranka"><article class="clanek">${zpet}
     <header>${rubrika(k.rubrika)}<h1 class="tit t1">${titulek(k.nazev)}</h1>${k.podtitul ? `<p class="podtitul">${esc(k.podtitul)}</p>` : ''}${podpisy(k)}${k.uvodnik ? `<p class="uvodnik">${esc(k.uvodnik)}</p>` : ''}</header>
     ${o && !poTextu ? fig(o, jenObr ? 'uvodka strankova' : 'uvodka') : ''}<div class="telo ${b[0]?.t === 'p' && /^[A-ZÁ-Ž]/.test(b[0].h) && b[0].h.length > 200 ? 'inic' : ''}">${telo}</div>${poTextu ? fig(o, 'uvodka strankova') : ''}</article>
-    <nav class="dal" aria-label="Další články">${pred ? `<a class="pred" href="#/clanek/${esc(pred.id)}"><span class="meta">${IK.zpet}Předchozí článek</span><span class="tit t3">${titulek(pred.nazev)}</span></a>` : ''}<a class="vse" href="#/clanky">Všechny články</a>${po ? `<a class="po" href="#/clanek/${esc(po.id)}"><span class="meta">Další článek${IK.vpred}</span><span class="tit t3">${titulek(po.nazev)}</span></a>` : ''}</nav></div>`;
+    <nav class="dal" aria-label="Další články">${pred ? `<a class="pred" href="#/clanek/${c.cislo}/${esc(pred.id)}"><span class="meta">${IK.zpet}Předchozí článek</span><span class="tit t3">${titulek(pred.nazev)}</span></a>` : ''}<a class="vse" href="${seznam}">Všechny články</a>${po ? `<a class="po" href="#/clanek/${c.cislo}/${esc(po.id)}"><span class="meta">Další článek${IK.vpred}</span><span class="tit t3">${titulek(po.nazev)}</span></a>` : ''}</nav></div>`;
 }
-function strankaCisla(n) {
+function strankaCisla(n, c) {
   const a = data.archiv.find(x => String(x.cislo) === n); if (!a) return nenalezeno('Tohle číslo v archivu není.', '#/archiv', 'Otevřít archiv čísel');
   document.title = `Číslo ${a.cislo}: ${a.nazev} | Student revue`; zvolenyRocnik = a.rocnik;
   return `<div class="obal podstranka"><a class="zpet" href="#/archiv">${IK.zpet}Archiv čísel</a><article class="detail"><img src="${adresa(a.obalka)}" alt="Titulní strana čísla ${a.cislo}"><div><p class="meta">Číslo ${a.cislo}, ${esc(a.rocnik)}. ročník, ${esc(a.rok)}</p><h1 class="tit t1"><b>${esc(a.nazev || `Číslo ${a.cislo}`)}</b></h1>
-    <div class="tlacitka"><a class="tl" href="${adresa(a.odkaz)}" target="_blank" rel="noopener">Přečíst online${IK.sipka}</a><a class="tl druhe" href="${adresa(a.pdf)}" target="_blank" rel="noopener">Stáhnout PDF</a>${data.cislo?.cislo === a.cislo ? `<a class="zpet" href="#/clanky">Články z tohoto čísla</a>` : ''}</div><div class="proza">${vycisti(a.popis)}</div></div></article></div>`;
+    <div class="tlacitka"><a class="tl" href="${adresa(a.odkaz)}" target="_blank" rel="noopener">Přečíst online${IK.sipka}</a><a class="tl druhe" href="${adresa(a.pdf)}" target="_blank" rel="noopener">Stáhnout PDF</a></div><div class="proza">${vycisti(a.popis)}</div></div></article>${c ? `<h2 class="tit t2 mezi">Články <b>z čísla ${a.cislo}</b></h2>${mrizka(c)}` : ''}</div>`;
 }
+
+/* ---------- stěna všech článků ---------- */
+function dlazdice(kolik = Infinity) {
+  let i = 0; const b = b => { const p = paleta(b); return `--b:${p['--h']};--t:${p['--h-na']}`; }, h = [];
+  for (const c of data.cisla) { const sv = b(c.barva);
+    for (const k of c.clanky) {
+      if (i >= kolik) return h.join(''); const t = esc(bezHvezd(k.nazev));
+      h.push(`<li><a href="#/clanek/${c.cislo}/${esc(k.id)}" title="${t}" aria-label="${t}, číslo ${c.cislo}" ${kolik < Infinity && i >= 30 ? 'tabindex="-1" ' : ''}style="${k.barva ? b(k.barva) : sv};--i:${Math.min(i++, 160)}"><b>${c.cislo}</b><span>${t}</span></a></li>`);
+    } }
+  return h.join('');
+}
+const steniPopis = () => { const n = pocetClanku(), c = data.cisla.length; return `${n} ${n < 5 ? 'články' : 'článků'} z ${c} čísel. Na dlaždici je číslo časopisu, ve kterém článek vyšel.`; };
+function archivClanku() {
+  if (data.cisla.length < 2) return '';
+  return `<section id="archiv-clanku"><div class="obal"><div class="nadpis r"><h2 class="tit t2">Archiv <b>článků</b></h2><a class="tl druhe" href="#/hledani">${IK.lupa}Hledat v článcích</a></div>
+    <p class="stena-pocet r">${steniPopis()}</p><div class="stena-kus r"><ul class="stena">${dlazdice(100)}</ul></div>
+    <p class="vic"><a class="tl" href="#/vsechny-clanky">Zobrazit všechny články</a></p></div></section>`;
+}
+function strankaVsech() {
+  document.title = 'Všechny články | Student revue';
+  return `<div class="obal podstranka stena-obal"><a class="zpet" href="#/archiv-clanku">${IK.zpet}Úvodní stránka</a><h1 class="tit t1 vstup">Všechny <b>články</b></h1><p class="stena-pocet">${steniPopis()}</p><ul class="stena">${dlazdice()}</ul></div>`;
+}
+
+/* ---------- hledání ---------- */
+const barvaTitulku = b => paleta(b)['--h-tit'];
+const bezD = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+let dotaz = { q: '', cislo: '', rubrika: '' };
+function strankaHledani() {
+  document.title = 'Hledání v článcích | Student revue';
+  const rub = [...new Set(data.cisla.flatMap(c => c.clanky.map(k => k.rubrika)).filter(Boolean))], pocet = new Map(); for (const c of data.cisla) for (const k of c.clanky) pocet.set(k.rubrika, (pocet.get(k.rubrika) || 0) + 1);
+  const casto = rub.sort((a, b) => a.localeCompare(b, 'cs'));
+  return `<div class="obal podstranka"><h1 class="tit t1 vstup">Hledat <b>v článcích</b></h1>
+    <form class="hledani" role="search"><label class="h-pole">${IK.lupa}<input type="search" name="q" placeholder="Název, autor nebo téma" aria-label="Hledat v článcích" autocomplete="off" value="${esc(dotaz.q)}"></label>
+    <select name="cislo" aria-label="Číslo"><option value="">Všechna čísla</option>${data.cisla.map(c => `<option value="${c.cislo}" ${dotaz.cislo == c.cislo ? 'selected' : ''}>Číslo ${c.cislo}: ${esc(c.tema)}</option>`).join('')}</select>
+    <select name="rubrika" aria-label="Rubrika"><option value="">Všechny rubriky</option>${casto.map(x => `<option ${dotaz.rubrika === x ? 'selected' : ''} value="${esc(x)}">${esc(hezky(x))} (${pocet.get(x)})</option>`).join('')}</select></form>
+    <p class="meta h-pocet" role="status"></p><ul class="vysledky"></ul></div>`;
+}
+function ozivHledani() {
+  const f = $('.hledani'), v = $('.vysledky'), KROK = 30; let kolik = KROK;
+  const vse = data.cisla.flatMap(c => c.clanky.map(k => ({ c, k, n: bezD(bezHvezd(k.nazev)), a: bezD(`${k.autor} ${k.foto}`), t: bezD(`${k.text} ${k.rubrika} ${c.tema}`) })));
+  const hledej = () => {
+    dotaz = { q: f.q.value, cislo: f.cislo.value, rubrika: f.rubrika.value };
+    const slova = bezD(dotaz.q).split(/\s+/).filter(Boolean);
+    let r = vse.filter(x => (!dotaz.cislo || x.c.cislo == dotaz.cislo) && (!dotaz.rubrika || x.k.rubrika === dotaz.rubrika));
+    if (slova.length) r = r.map(x => ({ x, b: slova.reduce((b, s) => { const p = x.n.includes(s) ? 5 : x.a.includes(s) ? 3 : x.t.includes(s) ? 1 : -99; return b + p; }, 0) })).filter(y => y.b > 0).sort((p, q) => q.b - p.b).map(y => y.x);
+    const s = r.length; $('.h-pocet').textContent = s ? `${s} ${s === 1 ? 'článek' : s < 5 ? 'články' : 'článků'}` : 'Nic jsme nenašli. Zkuste kratší slovo nebo jinou rubriku.';
+    v.innerHTML = r.slice(0, kolik).map(({ c, k }) => `<li style="--h-tit:${barvaTitulku(k.barva || c.barva)}"><a href="#/clanek/${c.cislo}/${esc(k.id)}">${k.obr ? `<img src="${adresa(k.obr)}" alt="" loading="lazy">` : '<span class="bez"></span>'}<div><p class="meta">Číslo ${c.cislo}${k.rubrika ? `, ${esc(hezky(k.rubrika))}` : ''}</p><h2 class="tit t3">${titulek(k.nazev)}</h2><p>${esc(k.text)}</p>${k.autor ? `<p class="podpis">${IK.pero}<span>${esc(k.autor)}</span></p>` : ''}</div></a></li>`).join('') + (s > kolik ? '<li class="vic"><button type="button" class="tl">Zobrazit další</button></li>' : '');
+  };
+  f.oninput = () => { kolik = KROK; hledej(); }; f.onsubmit = e => e.preventDefault();
+  v.onclick = e => { if (e.target.closest('.vic button')) { kolik += KROK; hledej(); } };
+  hledej();
+}
+
 function strankaAktualit() {
   document.title = 'Aktuality | Student revue';
   return `<div class="obal podstranka"><a class="zpet" href="#/">${IK.zpet}Úvodní stránka</a><h1 class="tit t1 vstup">Všechny <b>aktuality</b></h1><ul class="archiv-aktualit">${aktuality().map(a => { const p = a.publikace && obalkaPublikace(a.publikace), o = a.obrazky?.[0]?.src || p?.obalka; return `<li><p class="meta"><time>${datum(a.datum)}</time></p><div><h2 class="tit t3"><a href="#/aktualita/${esc(a.id)}">${titulek(pulka(a.nadpis))}</a></h2><p>${esc(zkrat(text(a.html.replace(/<\/p>/g, ' </p>')), 210))}</p></div>${o ? `<img src="${adresa(o)}" alt="" loading="lazy">` : ''}</li>`; }).join('')}</ul></div>`;
@@ -227,8 +303,9 @@ function odevzdavani(ukaz) {
   const o = data.web.odkazy; let d = $('#odevzdavani'); document.body.classList.toggle('v-odevzdavani', ukaz);
   if (!ukaz) { if (d) d.hidden = true; return; }
   if (!d) {
-    const u = adresa(o.odevzdani); d = document.createElement('section'); d.id = 'odevzdavani'; d.setAttribute('aria-label', 'Odevzdávací systém');
-    d.innerHTML = `<div class="obal"><h1 class="tit">Odevzdávací <b>systém</b></h1><p>Nejde se přihlásit? <a href="${u}" target="_blank" rel="noopener">Otevřít v nové kartě</a></p></div>${V_NAHLEDU ? '<p class="jen-nahled">V náhledu se vložený systém nezobrazuje, objeví se až na GitHubu.</p>' : `<iframe src="${u}" title="Odevzdávací systém Student revue" allow="clipboard-read; clipboard-write; storage-access *"></iframe>`}`;
+    const u = adresa(o.odevzdani), mail = o.odevzdaniMail || 'ja.krovacek@pekcloud.cz'; d = document.createElement('section'); d.id = 'odevzdavani'; d.setAttribute('aria-label', 'Odevzdávací systém');
+    d.innerHTML = `<div class="obal"><h1 class="tit">Odevzdávací <b>systém</b></h1><p>Nejde se přihlásit? <a href="${u}" target="_blank" rel="noopener">Otevřít v nové kartě</a></p></div>${V_NAHLEDU ? '<p class="jen-nahled">V náhledu se vložený systém nezobrazuje, objeví se až na GitHubu.</p>' : `<iframe src="${u}" title="Odevzdávací systém Student revue" allow="clipboard-read; clipboard-write; storage-access *"></iframe>`}
+      <p class="mimo">Nejste v redakci, ale máte pro nás článek? Pošlete ho na <a href="mailto:${esc(mail)}">${esc(mail)}</a>.</p>`;
     $('#obsah').after(d);
   }
   d.hidden = false;
@@ -263,34 +340,40 @@ function efekt(sekce) {
 const pozice = {}; let posledni = null;
 export async function smeruj() {
   if (location.hash === '#obsah') { $('#obsah').focus(); return; }
-  const cil = decodeURIComponent(location.hash.replace(/^#\/?/, '')), [a, b] = cil.split('/'), m = $('#obsah'), z = zpetny, odkud = posledni;
+  const adr = location.hash, cil = decodeURIComponent(adr.replace(/^#\/?/, '')), casti = cil.split('/'), a = casti[0], m = $('#obsah'), z = zpetny, odkud = posledni;
+  // odkaz na článek: #/clanek/číslo/název, starší odkazy bez čísla vedou do nejnovějšího
+  const cis = a === 'clanek' ? (casti[2] !== undefined ? casti[1] : data.cislo?.cislo) : a === 'cislo' ? casti[1] : null, b = a === 'clanek' ? casti[2] ?? casti[1] : casti[1];
+  let plne = null; if (cis != null) { plne = await nactiCislo(cis); if (location.hash !== adr) return; }
   zpetny = false; if (odkud !== null) pozice[odkud] = scrollY; posledni = cil;
   if (a === 'admin') { odevzdavani(false); pohyb.zrus(); document.title = 'Student revue'; document.body.classList.add('v-adminu'); const s = await import('./admin.js'); await s.otevri(m); pohyb.podtrzeni(''); scrollTo(0, 0); return; }
   document.body.classList.remove('v-adminu'); $('#menu')?.classList.remove('otevrene');
   const jeOdev = a === 'odevzdat' && !!data.web.odkazy.odevzdani; if (!jeOdev) odevzdavani(false);
-  const sekce = NAV.some(n => n[0] === a) ? a : '', doma = sekce || !a, uzDoma = doma && $('#aktuality', m);
+  const sekce = jeSekce(a) ? a : '', doma = sekce || !a, uzDoma = doma && $('#aktuality', m);
   if (uzDoma) { z && pozice[cil] ? scrollTo(0, pozice[cil]) : skoc(sekce, true); return; }
 
-  const kartaObr = id => { const o = id && $(`.cl[data-id="${CSS.escape(id)}"] .obr`); const r = o?.getBoundingClientRect(); return r && r.bottom > 0 && r.top < innerHeight ? o : null; };
+  const kartaObr = id => { const o = id && $$('.cl').find(x => x.dataset.id === id)?.querySelector('.obr'); const r = o?.getBoundingClientRect(); return r && r.bottom > 0 && r.top < innerHeight ? o : null; };
   const prekresli = () => {
-    pohyb.zrus(); document.title = 'Student revue';
-    m.innerHTML = doma ? uvod() : a === 'clanek' ? strankaClanku(b) : a === 'cislo' ? strankaCisla(b) : a === 'aktuality' ? strankaAktualit() : a === 'souteze' ? strankaSoutezi() : jeOdev ? ''
+    const k = a === 'clanek' && plne?.clanky.find(x => x.id === b);
+    pohyb.zrus(); document.title = 'Student revue'; prebarvi(k?.barva ? { barva: k.barva } : plne || data.cislo);
+    m.innerHTML = doma ? uvod() : a === 'clanek' ? strankaClanku(plne, b) : a === 'hledani' ? strankaHledani() : a === 'vsechny-clanky' ? strankaVsech() : a === 'cislo' ? strankaCisla(b, plne) : a === 'aktuality' ? strankaAktualit() : a === 'souteze' ? strankaSoutezi() : jeOdev ? ''
       : a === 'aktualita' ? (x => x ? aktualitaHtml(x, true) : nenalezeno('Tahle aktualita tu není.', '#/aktuality', 'Všechny aktuality'))(aktuality().find(x => String(x.id) === b)) : nenalezeno('Stránka nenalezena.', '#/', 'Na úvodní stránku');
     if (jeOdev) { document.title = 'Odevzdávací systém | Student revue'; odevzdavani(true); }
+    if (a === 'hledani') ozivHledani();
     if (doma) ozivUvod(); else if (odkud !== null) m.focus({ preventScroll: true });
     pohyb.prubehCteni(a === 'clanek' ? $('.clanek') : null);
-    pohyb.podtrzeni(doma ? null : { clanek: 'clanky', cislo: 'archiv', souteze: 'soutez', odevzdat: 'nic' }[a] || '');
-    if (z || (sekce === 'clanky' && odkud?.startsWith('clanek/') && pozice.navrat)) scrollTo(0, z ? pozice[cil] || 0 : pozice.navrat); else if (doma) skoc(sekce, false); else scrollTo(0, 0);
+    pohyb.podtrzeni(doma ? null : a === 'clanek' && plne && plne !== data.cislo ? 'archiv' : { clanek: 'clanky', cislo: 'archiv', 'vsechny-clanky': 'archiv-clanku', souteze: 'soutez', odevzdat: 'nic', hledani: 'nic' }[a] || '');
+    const vracim = odkud?.startsWith('clanek/') && navrat && navrat.y && (navrat.doma ? doma && (!sekce || sekce === 'clanky') : navrat.cil === cil);
+    if (z || vracim) scrollTo(0, z ? pozice[cil] || 0 : navrat.y); else if (doma) skoc(sekce, false); else scrollTo(0, 0);
     if (!doma || !z) pohyb.poSlovech($('.novinka h1, .novinka h2, .clanek h1, .vstup', m));
     pohyb.naklon($('.kniha', m)); pohyb.odkryj(m); pohyb.spust();
   };
-  if (a === 'clanek' && !odkud?.startsWith('clanek/')) pozice.navrat = odkud !== null && !/^(cislo|aktual|soutez)/.test(odkud) ? scrollY : 0;
+  if (a === 'clanek' && !odkud?.startsWith('clanek/')) navrat = odkud === null ? null : { cil: odkud, doma: !odkud || jeSekce(odkud), y: scrollY };
   if (odkud === null || pohyb.klid.matches || !document.startViewTransition || document.hidden) return prekresli();
   // obrázek z karty se plynule promění v úvodní fotku článku a zpátky
-  const ted = a === 'clanek' ? kartaObr(b) : null; if (ted) ted.style.viewTransitionName = 'uvodka';
-  const jeClanek = odkud.startsWith('clanek/'); if (jeClanek && !doma) $('.uvodka', m)?.style.setProperty('view-transition-name', 'none');
+  const ted = a === 'clanek' ? kartaObr(`${cis}/${b}`) : null; if (ted) ted.style.viewTransitionName = 'uvodka';
+  const jeClanek = odkud.startsWith('clanek/'); if (jeClanek && a === 'clanek') $('.uvodka', m)?.style.setProperty('view-transition-name', 'none');
   let cilova = null;
-  const t = document.startViewTransition(() => { prekresli(); if (jeClanek && doma) { cilova = kartaObr(odkud.split('/')[1]); if (cilova) { cilova.closest('.cl').classList.add('vid'); cilova.style.viewTransitionName = 'uvodka'; } } });
+  const t = document.startViewTransition(() => { prekresli(); if (jeClanek && a !== 'clanek') { cilova = kartaObr(odkud.slice(7)); if (cilova) { cilova.closest('.cl').classList.add('vid'); cilova.style.viewTransitionName = 'uvodka'; } } });
   t.ready.catch(() => {}); t.finished.catch(() => {}).then(() => { if (cilova) cilova.style.viewTransitionName = ''; });
 }
 function skoc(sekce, plynule) {
@@ -301,7 +384,7 @@ function skoc(sekce, plynule) {
   e.scrollIntoView({ behavior: b });
   if (!plynule) setTimeout(() => { if (Math.abs(e.getBoundingClientRect().top) < innerHeight * 2) e.scrollIntoView(); }, 350);
 }
-let zpetny = false, klik = 0;
+let zpetny = false, klik = 0, navrat = null;
 function ozivUvod() {
   const v = $('#vsechny'); const nav = $$('.navic');
   if (v) { nav.forEach(n => n.hidden = !rozbaleno); v.parentElement.hidden = rozbaleno; v.onclick = () => { rozbaleno = true; nav.forEach(n => n.hidden = false); v.parentElement.hidden = true; pohyb.odkryj(document); $('a', nav[0])?.focus({ preventScroll: true }); }; }

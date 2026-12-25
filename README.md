@@ -4,7 +4,7 @@ Statický web pro GitHub Pages. Obsah je v `data/` a `obrazky/`, upravuje se př
 
 ## Nasazení
 
-1. GitHub bere přes prohlížeč nejvýš 100 souborů najednou, proto je ZIP rozdělený na dvě části. V repozitáři zvol **Add file > Upload files**, přetáhni tam obsah složky `1-nahraj-prvni` a potvrď **Commit changes**. Totéž zopakuj s obsahem složky `2-nahraj-druhe` včetně složky `.github`. Staré soubory `assets` a `project.mobirise` pak můžeš smazat.
+1. GitHub bere přes prohlížeč nejvýš 100 souborů najednou, proto je ZIP rozdělený do očíslovaných složek. V repozitáři zvol **Add file > Upload files**, přetáhni tam obsah první složky a potvrď **Commit changes**. Totéž zopakuj postupně s dalšími složkami, poslední nahraj až nakonec.
 2. **Settings > Pages**: Deploy from a branch, větev `main`, složka `/ (root)`.
 3. **Settings > Actions > General > Workflow permissions**: Read and write permissions.
 4. Záložka **Actions**, úloha **Aktuality a archiv ze školního webu**, tlačítko **Run workflow**. Tím ověříš, že stahování ze školního webu funguje.
@@ -20,13 +20,15 @@ Tlačítko v hlavičce ho otevře přímo uvnitř webu. Přihlášení může n�
 
 ## Každé nové číslo
 
-1. V administraci otevři **Číslo a články** a přetáhni tam PDF z Affinity.
-2. Web se sám přebarví podle barvy titulků v čísle a převezme fotku z předělové strany tématu. Obojí jde v administraci změnit.
+1. V administraci otevři **Číslo a články** a přetáhni tam PDF z Affinity. Přidá se k ostatním, starší čísla zůstanou. Když už číslo na webu je, nahradí se.
+2. Na úvodní stránce je vždy číslo s nejvyšším pořadím. Web se přebarví podle barvy jeho titulků a převezme fotku z předělové strany tématu. Starší čísla mají své články v archivu, každé ve své barvě.
 3. Projdi články, oprav, co nesedí, a vyber hlavní článek.
-4. **Zveřejnit**. Staré články i jejich obrázky se smažou.
+4. **Zveřejnit**.
 5. V záložce **Soutěže** přidej novou soutěž. Předchozí se sama přesune do archivu.
 
 Aktualitu a záznam v archivu čísel není potřeba dělat, stáhnou se ze školního webu.
+
+Články jsou v `data/cisla/<číslo>.json`, jejich obrázky v `obrazky/cislo/<číslo>/`. Soubor `data/cisla.json` je stručný přehled pro hledání, administrace ho udržuje sama.
 
 ## Podle čeho se PDF čte
 

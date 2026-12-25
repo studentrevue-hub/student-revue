@@ -1,0 +1,918 @@
+{
+ "cislo": 4,
+ "obdobi": "březen/duben 2018",
+ "rocnik": "I",
+ "tema": "330 let tradice",
+ "temaText": "",
+ "temaObr": "",
+ "barva": "#3c636d",
+ "akcent": "#dda734",
+ "hlavni": "z-lavice-za-katedru-jako-bumerang",
+ "clanky": [
+  {
+   "nazev": "Dú **či nedú?**",
+   "podtitul": "",
+   "rubrika": "FEJETON",
+   "autor": "Pavlína Lenghartová",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Všichni známe či znali jsme ta muka. Hodiny plné nejniternějšího utrpení, jež se týkalo především našich mozkových závitů. Každý si vzpomene na bolestně prožité chvilky naprosté bezmoci a nepochopení. Ptali jste se proč - proč to musíte napsat, spočítat, vyplnit? Z jakého důvodu vás takhle trestají a obírají o drahocenný čas? Copak si nezasloužíte špetku volna?",
+   "strana": 2,
+   "konec": 2,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/4/01-1.jpg",
+     "popis": "",
+     "w": 578,
+     "h": 631
+    },
+    {
+     "t": "p",
+     "h": "Řeč je nepochybně o domácích úkolech. Dle mého názoru mají domácí úkoly největší smysl především pro 1. stupeň základní školy. Děti jsou ještě relativně malé, nevzdělané, a dokud se vyvíjejí, je potřeba, aby svůj mozek cvičily, jinak se nenaučí, jak jej správně používat - a to žádný rodič nechce. Kdežto dospívající jedinci, ony staré přemoudřelé hlavy, které (ačkoli touto dobou procházejí velice náročným psychickým obdobím) všechno základní vědí, nepotřebují domácí úkoly. Copak nestačí, že ve škole stráví celý krásný den? Musí se mořit s úkoly ještě doma, ve volném čase, když je stejně vypracuje jeden šprt, načež spolužáci vše opíšou, pečlivě zaměňujíce příliš chytrá slova za výrazy přiměřené své slovní zásobě ( pokud se tedy jedná o slohovou práci nebo odpovědi na otázky)."
+    },
+    {
+     "t": "p",
+     "h": "Obvykle pozoruji dva typy studentů - ty, kteří si doma najdou vhodnou chvíli, ve které obětují své volno, aby splnili povinnost a vypracovali úkol; a studenty typu \"cože, on byl úkol?!\", načež se horlivě pustí do sepisování o přestávce, 10 minut před hodinou."
+    },
+    {
+     "t": "p",
+     "h": "Zajímá mě tedy - má to smysl? Má smysl nutit opravdu všechny studenty k vypracovávání domácích úkolů? Zhodnoťte někdy i vy sami, jak rozdílné jsou úkoly psané doma a o přestávce, vždyť taková práce nemá žádný smysl - a rovněž profesorům nedělá radost číst jeden úkol dvacetkrát. Dokážeme se bez zbytečného stresu především na střední škole obejít? Svůj čas raději věnujme svým zájmům - pak už je jen naše věc, zda-li se flákáme či pilně učíme, nebo údajně připravujeme na maturitu již od prvního ročníku. Každodenní stres drtí studentská ega a snižuje šanci na úspěšně prožitý školní rok."
+    }
+   ],
+   "id": "du-ci-nedu"
+  },
+  {
+   "nazev": "Z lavice za katedru **jako bumerang!**",
+   "podtitul": "",
+   "rubrika": "TÉMA",
+   "autor": "Tomáš Suchý",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Do tohoto čísla časopisu jsme se rozhodli oslovit pár našich absolventů... S jistotou vám můžu říci, že vy všichni je znáte, a pokud kroutíte hlavou, že je to nesmysl, tak není, protože oni si vybrali za své životní poslání předávat vzdělanost další generaci (generacím). Samozřejmě hovoříme o našich profesorech a profesorkách, kteří si v mnoha případech jen na pár let \"odskočili\" na vysokou školu. Zeptali jsme se, jak vzpomínají na čas v roli studentů ( jaké měli známky) a jak vidí naši školu z pohledu studenta a z pohledu profesora.",
+   "strana": 4,
+   "konec": 6,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/4/02-1.jpg",
+     "popis": "",
+     "w": 690,
+     "h": 947
+    },
+    {
+     "t": "h",
+     "h": "RNDr. Jarmila Mulačová (matematika - fyzika)"
+    },
+    {
+     "t": "p",
+     "h": "Já jsem takový inventář našeho gymnázia, tak vám to shrnu."
+    },
+    {
+     "t": "p",
+     "h": "Poprvé jsem do budovy vstoupila v roce 1958 jako prvňáček. Škola se v té době jmenovala Jedenáctiletá střední škola a první třídy (tři místnosti, co jsou teď v přízemí mezi knihovnou a chemií) byly pro prvňáky (pan ředitel to potvrdí, chodil do paralelní 1.C)."
+    },
+    {
+     "t": "p",
+     "h": "Pak jsem v roce 1967 dělala přijímačky do tehdejší SVVŠ, byla přijata a tři roky zde studovala s vyznamenáním. Zažili jsme tu léta \"Pražského jara\", dramatický rok 1968, i nástup normalizace."
+    },
+    {
+     "t": "p",
+     "h": "Setkali jsme se se skutečnými osobnostmi, které nás formovaly na další desetiletí."
+    },
+    {
+     "t": "p",
+     "h": "Jmenovala bych zejména: PhDr. Evu Peškovou, profesora Jaroslava Kováře, třídního Lumíra Doubravu i kontroverzního Dr. Čalouda. O každém bych mohla napsat několik fejetonů..."
+    },
+    {
+     "t": "p",
+     "h": "V roce 1970 jsem odmaturovala( 1,00) a odešla studovat na MatFyz. Ráda jsem se sem vrátila v roce 1975 jako kantorka (M-F). Od té doby tu straším; myslím, že už mám nárok na razítko ZP na pozadí..."
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/4/02-2.jpg",
+     "popis": "",
+     "w": 607,
+     "h": 824
+    },
+    {
+     "t": "p",
+     "h": "Celý svůj profesní život se snažím, aby naše škola (ať už se jmenuje jakkoli) vychovávala charakterní, úspěšné a skvělé absolventy, kteří budou šířit slávu našeho ústavu-ale, hlavně, budou v životě šťastní a úspěšní."
+    },
+    {
+     "t": "h",
+     "h": "PaedDr. Alena Budínová (základy společenských věd, tělesná výchova)"
+    },
+    {
+     "t": "p",
+     "h": "Můj školní příběh je jednoduchý. V roli studentky jsem absolvovala kromě VŠ v Brně pouze dvě boleslavské školy – 6. ZŠ a gymnázium. A podobně to mám i v roli učitelky; po absolvování VŠ jsem učila nejdříve na 6. ZŠ a nyní již dlouho na našem gymnáziu."
+    },
+    {
+     "t": "p",
+     "h": "Na školu jako studentka velmi ráda vzpomínám. Protože většina z naší třídy přešla z atletické třídy na 6. ZŠ, měli jsme neoficiální pojmenování sportovní třída a sjezdili jsme plno závodů a soutěží. Nejen v atletice, ale i v košíkové, volejbalu a dalších sportech. Proto vzpomínek je plno, navíc jsme byli i dobrý a veselý kolektiv. Dodnes se scházíme v intervalu dvou až tří let. Na naše profesory rádi vzpomínáme – především samozřejmě na tělocvikáře Petra Čecha a Ivanu Casanovovou a třídního učitele Josefa Dubského."
+    },
+    {
+     "t": "p",
+     "h": "Srovnávat školu v minulosti a současnosti nejde. Neměli jsme nic z toho, co mají studenti dnes. Neměli jsme školní jídelnu, šatní skříňky, atletické hřiště s umělým povrchem, technické vybavení tříd atd. Chodili jsme na oběd na SPŠ, běhali jsme na škváře a cvičili na kruzích v malé staré tělocvičně, ve třídě byla pouze tabule a křídy. Ale byla to naše škola a bylo nám tu dobře!"
+    },
+    {
+     "t": "p",
+     "h": "Učila a učím zde stále velmi ráda. Oceňuji naše studenty a těším se na každou hodinu s nimi."
+    },
+    {
+     "t": "h",
+     "h": "Mgr. Věra Janečková (český jazyk a literatura - anglický jazyk - francouzský jazyk)"
+    },
+    {
+     "t": "p",
+     "h": "Na gymnázium jsem nastupovala v r.1991 a ve vzduchu pořád ještě stálo porevoluční nadšení z toho, že jsou otevřené hranice…"
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/4/02-3.jpg",
+     "popis": "",
+     "w": 609,
+     "h": 761
+    },
+    {
+     "t": "p",
+     "h": "Z ruštiny jsme pomalu a dost nejistě přecházeli na angličtinu. Pro mě tedy angličtina byl až druhý jazyk. Sama jsem se už dřív učila francouzštinu, a když jsem pak na gymnáziu narazila na paní profesorku Marcjaníkovou, bylo rozhodnuto."
+    },
+    {
+     "t": "p",
+     "h": "S paní profesorkou mám řadu zážitků mimo školu, ze soutěží a zájezdů, ve čtvrťáku si téměř celá naše skupina dělala státnici. Vzpomínám si, jak jsme např. při školním výměnném pobytu s lyceem z Angers, svorně vláli za jejím deštníkem: „Tak, dívejte se , to je Paříž!“"
+    },
+    {
+     "t": "p",
+     "h": "Ptáte se, jak jsem se učila…Studovala jsem s vyznamenáním, což ovšem mělo i jisté praktické nevýhody… Ve třeťáku ke mně do lavice naše angličtinářka přesunula spolužáka Radka. Aby už byl konečně klid. Klid nebyl. Radek měl totiž bytostnou potřebu mluvit, byť by se měl jen zeptat, na které jsme stránce, a nebo co teďka říkala… Před nějakou dobou jsem Radka zahlédla v televizi – jako tiskového mluvčího."
+    },
+    {
+     "t": "p",
+     "h": "A z lavice za katedru? Asi vás udivím, ale nějaký podstatný rozdíl v tom nevidím – škola zůstává školou, v tom pozitivním i negativním smyslu je vlastně neměnná. A vám všem, kteří odsud jednou odejtete, přeji, abyste se kdykoliv rádi zastavili zpátky."
+    },
+    {
+     "t": "h",
+     "h": "Vlastimil Volf (matematika, fyzika)"
+    },
+    {
+     "t": "p",
+     "h": "Výběr byl pro mě jednoznačný, chtěl jsem jít studovat na vysokou školu. A v té době se procento vysokoškoláků pohybovalo kolem 5 – 7%. Pro zajímavost dnes je to asi 70%."
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/4/02-4.jpg",
+     "popis": "",
+     "w": 563,
+     "h": 849
+    },
+    {
+     "t": "p",
+     "h": "Mám to obdobné stejně jako paní profesorka Mulačová, protože jsme společně chodili do paralelní třídy. V té době se škola nazývala jedenáctiletá střední škola, z toho vlastně „gymnázium“ bylo tříleté. Ve škole se nacházelo max. kolem 12 tříd a v učebnách od knihovny dozadu byly třídy vedlejší základní školy."
+    },
+    {
+     "t": "p",
+     "h": "Já jsem tu vlastně zažil jedenáctiletou střední školu, dvanáctiletou střední školu, pak Střední všeobecně vzdělávací školu (3 roky), a když jsem tady končil, tak ti, co šli za námi, přecházeli z tříletého cyklu na čtyřletý a byli poprvé gymnázium – já jsem tady taková chodící historie."
+    },
+    {
+     "t": "p",
+     "h": "A proč jsem začal učit? – Inspiroval mě můj tehdejší učitel fyziky a matematiky pan prof. Klos."
+    },
+    {
+     "t": "p",
+     "h": "Jak vzpomínám na čas strávený na škole? – Asi podobně jako budete vy. Bylo to dřív úplně něco jiného- např. když někdo zakašlal nebo se vysmrkal ve třídě, tak ho profesoři vyhodili z hodin. Já jsem víceméně zažil ještě tu garnituru prvorepublikových profesorů. Ti by před dnešními studenty asi moc dlouho nevydrželi."
+    },
+    {
+     "t": "p",
+     "h": "Devět let jsem učil na učilišti, potom rok v Brandýse na gymnáziu, 3 roky v Boleslavi na průmyslovce a v roce 1990 jsme nastoupil k nám na gympl, tehdy mi bylo 37 let a já tu měl řídit řadu profesorů, kteří mě učili."
+    },
+    {
+     "t": "p",
+     "h": "Největší změny? Bylo toho dost, např. název školy, busta Josefa Pekaře atd."
+    },
+    {
+     "t": "h",
+     "h": "A kdo další:"
+    },
+    {
+     "t": "p",
+     "h": "Mgr. Martina Fousková (Aj) , Mgr. Petr Bárta (Ze, Tv), Mgr. Jaromír Kudra ( Ze,Tv), Mgr. Stanislava Tumajerová (M, Fy, Ikt), Mgr. Jarmila Nováková (Vv, Rj), PhDr. Ladislav Futera (Čj, Nj, D), Mgr. Ludmila Boubínová (Ch, Bi), PaedDr. Zdeňka Kuhnová (Rj, Hv), Mgr. Yvonna Šindelková (Čj, Dě) …"
+    }
+   ],
+   "id": "z-lavice-za-katedru-jako-bumerang"
+  },
+  {
+   "nazev": "Pojďte pane, **půjdeme si hrát!**",
+   "podtitul": "",
+   "rubrika": "ZE ŠKOLY",
+   "autor": "Tomáš Suchý, Tereza Hájková",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Většina ze studentů vidí školu jako nutné zlo, přijdou, vyslechnou si, co musí, napíší pár testů, ale jak odbije 14:10, 15:05 či 15:55 prchají pryč a Palackého ulici se straní jako čert kříže.",
+   "strana": 7,
+   "konec": 9,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/4/03-1.jpg",
+     "popis": "",
+     "w": 1262,
+     "h": 827
+    },
+    {
+     "t": "p",
+     "h": "Ovšem je tu i řádka studentů, která je ochotná se v budově školy zdržovat i po odzvonění poslední hodiny. Zapojili se totiž do aktivit, které naše škola nabízí a které pro ně mají smysl."
+    },
+    {
+     "t": "h",
+     "h": "Připravili jsme pro vás menší fotoreportáž ze školních zájmových kroužků."
+    },
+    {
+     "t": "h",
+     "h": "LYRA"
+    },
+    {
+     "t": "p",
+     "h": "Pro milovníky sborového zpěvu je to jasné: každou středu se můžete pod vedením paní prof. Kuhnové zapojit do tradičního sboru Lyra."
+    },
+    {
+     "t": "h",
+     "h": "KROUŽEK MATEMATIKY"
+    },
+    {
+     "t": "p",
+     "h": "Ač je to k nevíře, i matematika má svůj kroužek, pod vedením paní profesorky Tumajerové, takže nažhavte kalkulačky."
+    },
+    {
+     "t": "h",
+     "h": "VÝTVARNÝ KROUŽEK"
+    },
+    {
+     "t": "p",
+     "h": "Samým blahem, jedním tahem srdce z lásky maluju! Tak hurá na to. Štětec, paleta s barvami a plátno. Pro ty, kteří by měli zájem dál se rozvíjet ve výtvarném umění je připraven kroužek pod vedením pana prof. Hoška."
+    },
+    {
+     "t": "h",
+     "h": "GYMNASTIKA"
+    },
+    {
+     "t": "p",
+     "h": "Pro ty, co jsou pružní jako proutek, rádi běhají, skáčou, točí se atd. Je tu už jenom jediná možnost. Nebojte se využít své schopnosti a navštivte kroužky gymnastiky pod vedením paní prof. Hrdličkové."
+    },
+    {
+     "t": "h",
+     "h": "DRAMATICKÝ KROUŽEK"
+    },
+    {
+     "t": "p",
+     "h": "Jste odvážný, netrpíte trémou a zaujala vás \"prkna, která znamenají svět\"? Milujete komedie a nezaleknete se ani tragédie? Umíte si ze sebe udělat legraci? Pak je zde dramatický kroužek pod vedením paní prof. Mikulecké."
+    },
+    {
+     "t": "p",
+     "h": "Odvážlivcům držím pěsti a jak se u divadla říká zlomte vaz!"
+    },
+    {
+     "t": "h",
+     "h": "FLORBAL"
+    },
+    {
+     "t": "p",
+     "h": "Věděli jste, že žijeme ve městě, kde je florbal nejrozšířenějším sportem mezi mládeží? Dobrou zprávou pro nás milovníky bílého kulatého míčku s dírami je, že i u nás ve škole je možnost se s ním setkat i jinde než v hodinách tělesné výchovy. Kdo si chce rekreačně zahrát florbal, ať navštíví páteční kroužek pana profesora Dostála."
+    },
+    {
+     "t": "h",
+     "h": "KONDIČNÍ CVIČENÍ"
+    },
+    {
+     "t": "p",
+     "h": "Kdo si chce dát pořádně do těla, především z řad dívek, může navštívit kondiční cvičení paní profesorky Hrdličkové."
+    },
+    {
+     "t": "p",
+     "h": "A pak jsme tu my, redakce školního časopisu, která sestává z jednoho šéfredaktora, několika redaktorů, několika přispěvatelů, jedné jazykové a stylistické konzultantky a jednoho grafika. Všichni pro vás hledáme nové náměty a články - především spojené s děním ve škole ."
+    },
+    {
+     "t": "p",
+     "h": "Napište nám náměty na další články, zašlete své články či fejetony, řekněte, o jaké rubriky byste chtěli časopis rozšířit?"
+    },
+    {
+     "t": "h",
+     "h": "STUDENT REVUE 2. V KRAJI!"
+    },
+    {
+     "t": "p",
+     "h": "Student Revue obsadila <b>druhé místo</b> ceny <b>Školní časopis roku-</b> a to rovnou ve dvou kategoriích - v tištěné i elektronické podobě . Časopisy byly posuzovány třemi základními parametry : Titulka (titulní strana), obsah (a jazyková stránka) a samotná grafická úprava časopisu. <b>Moc</b> všem přispěvatelům, kteří se podíleli na vzniku tohoto časopisu, <b>děkujeme!</b>"
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/4/03-2.jpg",
+     "popis": "",
+     "w": 1340,
+     "h": 890
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/4/03-3.jpg",
+     "popis": "",
+     "w": 761,
+     "h": 775
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/4/03-4.jpg",
+     "popis": "",
+     "w": 741,
+     "h": 1282
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/4/03-5.jpg",
+     "popis": "",
+     "w": 814,
+     "h": 801
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/4/03-6.jpg",
+     "popis": "",
+     "w": 1028,
+     "h": 829
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/4/03-7.jpg",
+     "popis": "",
+     "w": 1237,
+     "h": 804
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/4/03-8.jpg",
+     "popis": "",
+     "w": 650,
+     "h": 663
+    }
+   ],
+   "id": "pojdte-pane-pujdeme-si-hrat"
+  },
+  {
+   "nazev": "Naučte se učit, **dokud je čas!**",
+   "podtitul": "Rozhovor s paní profesorkou Jiřinou Balažíkovou",
+   "rubrika": "ROZHOVOR",
+   "autor": "Tomáš Suchý, Tereza Hájková",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Máme za sebou Den učitelů, který se konal 28.března. V souvislosti s tímto datem se i v Mladé Boleslavi uděluje tzv. Ámos. Za naši školu jsme kandidáta vybírali my, studenti. Slavnostní předávaní cen proběhlo 11. 04. v sále taneční školy Zita. A kdo že byl za nás nominován? Milá paní profesorka, se kterou se nikdy nebudete nudit. A ani fyzika či matematika vás rozhodně neuspí. Jak nás, studenty, vidí paní profesorka Jiřina Balažíková, se dozvíte v rozhovoru:",
+   "strana": 10,
+   "konec": 11,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/4/04-1.jpg",
+     "popis": "",
+     "w": 728,
+     "h": 984
+    },
+    {
+     "t": "h",
+     "h": "Co Vás přivedlo ke kariéře učitelky a profesorky?"
+    },
+    {
+     "t": "p",
+     "h": "Stát se učitelkou bylo mým přáním už od dětství, také jsem kvůli tomu byla ochotna osm let hrát na housle v domnění, že je to potřeba. Na základní škole jsem měla dva výborné učitele, konkrétně fyziky a českého jazyka, kteří mě inspirovali."
+    },
+    {
+     "t": "h",
+     "h": "Vyučujete matematiku a fyziku. Proč jste si vybrala zrovna tyto předměty?"
+    },
+    {
+     "t": "p",
+     "h": "Jak jsem zmínila, fyziku mě učil výborný pan učitel Miloslav Albrecht. Byl to po všech stránkách odborník a výborný metodik."
+    },
+    {
+     "t": "p",
+     "h": "Upřímně, nebyla jsem jako ostatní holčičky. Místo panenek mě zajímala auta, motorky apod. Navíc můj pan soused měl vybavenou zámečnickou dílnu, kam jsme mohli s kamarádem chodit."
+    },
+    {
+     "t": "h",
+     "h": "Studenti v dnešní době mají s přírodovědnými předměty problémy (především s matematikou, fyzikou a chemií). V čem je podle Vás zakopaný pes?"
+    },
+    {
+     "t": "p",
+     "h": "Dnešní studenti se učí ve velké většině jen pro známky a s tím je spojené okamžité memorování látky. Nemají zkušenosti s praktickým fungováním věcí. Mnozí nejsou zvyklí manuálně pracovat a nepotřebují uvažovat o principu. Pokažený přístroj se vyhodí a v případě opravy se vymění celý uzavřený blok."
+    },
+    {
+     "t": "h",
+     "h": "Myslíte si, že je vzdělání základ života?"
+    },
+    {
+     "t": "p",
+     "h": "Určitě je to velice důležité pro život, máme jako lidé i jiné potřeby než jídlo, střechu nad hlavou a mobil s ideálně věčnou baterií."
+    },
+    {
+     "t": "h",
+     "h": "Co si myslíte, že by si měl student z gymnázia odnést, a co nejvíce využije v praktickém životě?"
+    },
+    {
+     "t": "p",
+     "h": "Systém práce, rozvržení úkolů, které musí splnit, logické myšlení vedoucí k úspěšným postupům řešení problémů. Všeobecné vzdělání pro orientaci v životních situacích, rozhovorech s chytrými lidmi nebo malými zvídavými dětmi."
+    },
+    {
+     "t": "h",
+     "h": "V čem vidíte největší rozdíl mezi studenty, profesory dnes a před řekněme dvaceti lety (přístup kantorů k dětem a naopak, metody výuky, zájem dětí o studium)?"
+    },
+    {
+     "t": "p",
+     "h": "Studenti měli dříve těžší přístup ke vzdělání. Přijímací zkoušky nebyly vůbec lehké, studovat chodili jen ti, kteří měli dobré známky. Učila jsem také ve sportovních a matematických třídách. Sportovci měli každý den trénink a o víkendu závody, a když jim na vysvědčení vycházely více než dvě trojky, museli odejít. Středoškolské studium na automobilové průmyslovce nebo obor dětská sestra, to bylo jen pro ty nejlepší. Dnes všechno řídí peníze, takže vedení škol musí získat co největší počet studentů. Profesoři měli daleko větší respekt u studentů i rodičů. Metody výuky se vyvíjejí, protože je možné používat nové technologie. Na druhé straně si studenti myslí, že vše je na internetu, proto do hlavy ukládají málo informací, nevidí ani nehledají problémy a nechtějí je řešit. Proto se jejich úroveň znalostí snižuje."
+    },
+    {
+     "t": "h",
+     "h": "Jak by podle Vás měl vypadat ideální student dnešní doby?"
+    },
+    {
+     "t": "p",
+     "h": "Už jsem se o tom zmínila. Stačí, když se naučí myslet, naslouchat, rozumět, řešit problémy a neutíkat od nich. A hlavně vědět, co chce jednou dělat."
+    },
+    {
+     "t": "h",
+     "h": "Dozvěděli jsme se, že jste od studentů navržena na cenu Ámos za naší školu. Co toto ocenění pro vás znamená?"
+    },
+    {
+     "t": "p",
+     "h": "Velice si vážím tohoto ocenění, protože mě vybrali studenti, a ne žádní úředníci. Pro mě je to odměna za celoživotní práci."
+    },
+    {
+     "t": "h",
+     "h": "Jak trávíte nejraději volný čas? Doporučila byste nám nějaké aktivity na jarní volné chvíle?"
+    },
+    {
+     "t": "p",
+     "h": "Mám ráda vodu, hory a slunce."
+    },
+    {
+     "t": "p",
+     "h": "Několik dnů v zimě v Alpách mi stačí na to, abych viděla krásnou modrou oblohu, zasněžené skalní štíty a upravené sjezdovky a zamyslela se."
+    },
+    {
+     "t": "p",
+     "h": "V létě volím pobyt u moře. Zatím mi to vychází dvakrát za léto s paní prof. Bártovou a jejími cvičenkami. Já ovšem jenom plavu a necvičím."
+    },
+    {
+     "t": "p",
+     "h": "Pravidelně také chodím do městského bazénu."
+    },
+    {
+     "t": "h",
+     "h": "Jinak bych měla doporučení!"
+    },
+    {
+     "t": "p",
+     "h": "Udělejte si čas a vydejte se do přírody."
+    },
+    {
+     "t": "p",
+     "h": "Pěšky, na kole, na motorce či autem."
+    },
+    {
+     "t": "p",
+     "h": "Ovšem motory pak zaparkujte a vyrazte pěšky."
+    },
+    {
+     "t": "p",
+     "h": "Máme štěstí, bydlíme blízko Českého ráje a na hory to taky nemáme daleko."
+    },
+    {
+     "t": "h",
+     "h": "10. Chtěla byste vzkázat nějaké moudro, poselství, našim studentům, a především maturantům?"
+    },
+    {
+     "t": "p",
+     "h": "Moudro? Naučte se učit, dokud je čas, pak už by to bylo jenom trápení. Co si chcete zapamatovat, to si opakujte. A na maturitu si vše rozplánujte, ať se v posledním \"Svatém týdnu“, nezhroutíte."
+    },
+    {
+     "t": "h",
+     "h": "Hodně štěstí!"
+    }
+   ],
+   "id": "naucte-se-ucit-dokud-je-cas"
+  },
+  {
+   "nazev": "**Škola,** základ života",
+   "podtitul": "Aneb (ne)konvenční pohled na školu očima studenta",
+   "rubrika": "ÚVAHA",
+   "autor": "Tereza Altmanová",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Škola, dle odborné definice, je společenskou institucí, jejíž tradiční funkcí je poskytovat vzdělání žákům příslušných věkových skupin v organizačních formách podle určitých vzdělávacích programů. Dle více odborné, vzdělávací a vždy pravdivé webové stránky jménem Wikipedie, která se pyšní dlouholetou tradicí v zachraňování prostých studentských životů, je škola místo určené k učení. Avšak pojem „učení“ je v některých případech poněkud zavádějící.",
+   "strana": 12,
+   "konec": 13,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/4/05-1.jpg",
+     "popis": "",
+     "w": 473,
+     "h": 1400
+    },
+    {
+     "t": "p",
+     "h": "Jako malí dospělí nastupujeme do první třídy základní školy, plni snů, představ a přání objevovat svět. S aktovkou, která je větší než my, pilně usedáme do lavic a kontrolujeme, zda máme ořezané všechny pastelky. Je nám dáno vzdělání, které naše nynější společnost považuje za důležité. Hlavně se ale učíme různým nepsaným pravidlům, jako například, že paní učitelka má vždycky pravdu nebo také, že když jsme podprůměrní, je to špatně, ale když naopak myslíme až moc <i>mimo box</i>, je to ještě horší."
+    },
+    {
+     "t": "p",
+     "h": "V patnácti letech končíme „základku“, už jsme trochu větší než malí dospělí, avšak dospělými nejsme, ale myslíme si to. Chuť objevovat stále máme, ale to nám nestačí. Chceme svět změnit, mít vliv, ať už to znamená cokoliv. Někteří z nás už to však v tuto chvíli již vzdali. Po ukončení povinné školní docházky již dále nestudují. Důvody těchto lidí, proč nepokračovat ve vzdělání se shodují jedině v tom, že jsou různé."
+    },
+    {
+     "t": "p",
+     "h": "Ty odvážnější seberou svou kuráž, přihlásí se na gymnázium a ti ještě odvážnější na něj dokonce nastoupí. Já, jakožto studentka 3. ročníku, už tady u nás v „ústavu“ (jak ráda se svými přáteli naše gymnázium přezdívám), nějaký ten pátek působím. Gymnázium, asi tak jako všechno v životě, mi toho spoustu dalo i vzalo. K tomu, co mi za ty 3 roky bylo přínosem, se asi nemá cenu dále vyjadřovat. Vždy je totiž jednodušší chválit, a proto jsou tyto pozitivní zkušenosti známými fakty. Příkladem buď všeobecný rozhled či disciplína obecně, které vnímám asi jako nejdůležitější."
+    },
+    {
+     "t": "p",
+     "h": "Pojďme se ale vrátit k tomu, co mi gymnázium a vlastně škola a celkově školní systém vzal či nedal. Možná vás během čtení tohoto článku zarazil pojem „malí dospělí“, který, uznávám, není úplně běžný, hned vám proto jeho symboliku v tomto textu objasním. Jedním z problémů, se kterým se setkávám čím dál častěji, je fakt, že dospělí podceňují děti. Kdybych měla spočítat, kolikrát jsem v životě slyšela větu: „Tomu bys nerozuměla, jsi moc malá!“ asi bych se nedopočítala. A přitom děti jsou vlastně takový dospělí v kapesním vydání, ale nedostává se jim příležitosti to prokázat a z toho v budoucnu vyplývá spousta problémů."
+    },
+    {
+     "t": "p",
+     "h": "Bude to už asi skoro rok, co jsem vedla poměrně zajímavou konverzaci s jednou z profesorek na téma, proč se studenti o hodině nehlásí, i když ví odpověď na položenou otázku. Přitom důvod tohoto problému je prostý – strach. Malým dospělým je již v útlém věku řečeno, že většině věcí nemohou rozumět, ti „šťastlivci“, které toto nezasáhne, jsou pak zas ovlivněni učiteli, kteří se k nim chovají různě, jen ne hezky a tak dále. A tak tu sedíme, studenti prestižního gymnázia, a bojíme se. Bojíme se toho, že řekneme něco špatně, že nebudeme perfektní. Naše inovativní nápady raději skrýváme a předstíráme, že neumíme mluvit, protože nám to přijde lepší než být nazýváni blbci či zkaženou generací. Učíme se číst, ale ne mezi řádky. Učíme se poslouchat, ale ne naslouchat. Učíme se myslet, ale ne moc do hloubky."
+    },
+    {
+     "t": "p",
+     "h": "Není to ale pouze tak černobílé, jak by se mohlo zdát. I my žáci nejsme úplní „svatoušci“ a pracovat s námi není vždy jednoduché. Ale bývají to právě tiší studenti, kteří křičí o pomoc a křičící studenti, kteří tiše o pomoc šeptají. Cítila bych se docela dotčena, kdyby mi bylo tvrzeno, že to učitelé nevidí, spíše mám pocit, že to někdy nechtějí vidět. Avšak nezazlívám jim to ani trochu, a stejně tak nezazlívám nám studentům, že někdy zapomínáme, že učitelé jsou taky jen lidi, že všichni jsme jen lidi."
+    },
+    {
+     "t": "p",
+     "h": "Trocha lidskosti se špetkou vzájemného pochopení však umí dělat divy, věřte mi. Tak to pojďme, nejen ve škole, zkusit, prosím."
+    }
+   ],
+   "id": "skola-zaklad-zivota"
+  },
+  {
+   "nazev": "**Cestování časem** se zkušeným průvodcem",
+   "podtitul": "",
+   "rubrika": "HISTORIE",
+   "autor": "Pavlína Lenghartová",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Zdravím tě, studente, možná si říkáš, kdo tě to otravuje… Nejspíš tě zaskočím – ovšem snad ne tím, že jsem přes 300 let po smrti, nýbrž tím, co ti chci povědět a ukázat. Nemusíš se bát, ty jsi ještě nezemřel, to nejhorší v životě tě ještě čeká. Proto si teď udělej menší chvilku a věnuj mi trochu své pozornosti. Zavři oči a zhluboka se nadechni. Podnikni se mnou menší výpravu do minulosti – ale neboj se, jediné, co budeš potřebovat, je tvá fantazie. Dýchej, nech se unášet mými slovy, pak pomalu otevři oči.",
+   "strana": 14,
+   "konec": 15,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/4/06-1.jpg",
+     "popis": "",
+     "w": 381,
+     "h": 713
+    },
+    {
+     "t": "p",
+     "h": "Je krásný pozdně letní den, všimni si stromů, jejichž listy si ještě stěží drží zelenou barvu a které nás obklopují. A když se otočíš, uvidíš přímo na moje gymnázium, včetně přistavěného kláštera s kolejí pro studenty. V oboře máme dokonce zřízenou sádku pro chov ryb, tamhle je hřiště a malá zahrada. Víš, chtěl jsem umožnit vzdělání každému, i těm chudším, aby i díky tomu vzrůstal pozitivní vliv gymnázia na výchovu tehdejší mládeže, za což jsme si získali opravdovou prestiž – studovala tu nejen mládež z Boleslavska, ale rovněž z Liberecka či Frýdlantska. Slavnost položení základního kamene proběhla již v květnu, tudíž je to tu klidnější než obvykle, ačkoli dnešním dnem začalo vyučování. Je 13. září roku 1688 – začínáš mít tušení, jak se jmenuji?"
+    },
+    {
+     "t": "p",
+     "h": "Nechci tě dlouho napínat – jsem Heřman Jakub Černín z Chudenic, tehdejší nejvyšší purkrabí českého království. Narodil jsem se roku 1659 a zemřel roku 1710 – náhrobek mám v Chrámu svatého Víta, kde jsem také uložen, ale moje srdce a vnitřnosti leží v kosmonoské Loretě. Hele, tamhle stojím, nemůžeš mě přehlédnout – jsem trošku oblejší, na hlavě mám otřesnou barokní paruku a oblečen jsem celý do jemné černé látky, no vypadám jako typický šlechtic, ale musíš uznat, že mi to sluší, ne? A dívej, na rukávu mám přivázané červené šátky. Přesně takhle mě najdeš všude vyobrazeného."
+    },
+    {
+     "t": "p",
+     "h": "Ale abych zbytečně nezabíhal do detailů o sobě. Především bych ti chtěl přiblížit výuku na piaristickém gymnáziu, aby sis mohl udělat představu. V prvních dvou třídách je vyučovacím jazykem čeština a němčina. Latina, kterou začínáš od třetí třídy, společně s náboženstvím tvoří ty hlavní předměty, ale nezapomínáme tu například ani na matematiku, dějepis, zeměpis či řečtinu… Myslíš, že v této době žáci neměli žádnou motivaci? Ty nejlepší z nich odměňujeme medailemi a zapisujeme do knihy ctí, kdežto neukáznění studenti se musí sami zapsat do takzvané černé knihy… A navíc jsme i umělecky zaměření – milujeme divadlo a hudbu. V gymnáziu máme vybudovaný shromažďovací sál, kde hrajeme nebo nacvičujeme na významné dny, události. Nechci se chlubit, ale roku 1708 byla jedna hra věnována mému synovi, který tu také studuje, a účast byla hojná. A víš, co se týče té hudby, vystudovala zde řada významných barokních skladatelů – například Jiří Benda, František Xaver Brixi nebo Jiří Ignác Linek."
+    },
+    {
+     "t": "p",
+     "h": "Abych ti ve stručnosti shrnul, co se stalo po mé smrti, dej mi chvilku, ať si vzpomenu. Přece jenom vše, čím naší výpravu završím, se stalo dlouho po mé smrti, tudíž není jednoduché si to vše vybavit… Ano, vzpomínám si, po mé smrti nebylo gymnáziu tolik přáno a zažilo si svoje. A jelikož nejvíce žáků pocházelo právě z Mladé Boleslavi, usilovala tato většina o přestěhování gymnázia k nim do města. Konečné přemístění bylo schváleno císařem Josefem II. v roce 1784 a piaristé, i když ne nadšení, se stěhovali do kláštera na Karme-li, kdežto prázdný klášter byl koupen a vznikla zde textilní továrna Cosmanos… A představ si, že roku 1817 vyšlo nařízení, aby se vzhledem k potřebě výuky českého jazyka na gymnázia dosazovali pouze profesoři ovládající češtinu!"
+    },
+    {
+     "t": "p",
+     "h": "V tehdejší budově na Karmeli se učilo dlouho, ovšem zásadní úpravy přišly s rokem 1865 a na zcela novou budovu jsme se, ovšem kromě mě, mohli těšit roku 1868 při slavnostním otevření. To bylo letopočtů, viď? Promiň, že jsem tě zahrnul tolika čísly, samozřejmě si je nemusíš pamatovat, já jen abys měl představu, v jakém období se pohybujeme."
+    },
+    {
+     "t": "p",
+     "h": "Naše výprava je již u konce, snad jsem ti poskytl dostatek informací. Začíná vanout silnější podzimní vichr, který tě nutí přivřít oči. Poddej se a opět zavři oči, tehdejší gymnázium začíná blednout a tuchnout jako stránky staré knihy, cítíš tu vůni? Zhluboka ji nadechni, protože je to poslední z historie, co ucítíš. Když otevřeš oči, procitneš již o 330 let později, ve svém roce 2018…"
+    }
+   ],
+   "id": "cestovani-casem-se-zkusenym-pruvodcem"
+  },
+  {
+   "nazev": "Stará dobrá **rákoska**",
+   "podtitul": "",
+   "rubrika": "HISTORIE",
+   "autor": "Prokopová, Rychlá",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Ano, ano, mnoho věcí se od dob našich rodičů a prarodičů jistě změnilo. Jsou samozřejmě rozepře, zda k lepšímu nebo k horšímu. Obecně bych podpořila názor, že s uvolněním jistého politického systému minulých let, se rovněž alespoň částečně uvolnila křídla studentů. Možnost přihlásit se na jakoukoliv střední, potažmo vysokou školu, se nyní stala samozřejmostí. Vycestovat do zahraničí je další z lákavých benefitů, jichž už využilo nemálo studentů. Ať už jde o Erasmus nebo stipendium. O takovéto studentské „migraci“ se většině našich rodičů, a co teprve prarodičů, ani nesnilo.",
+   "strana": 16,
+   "konec": 17,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/4/07-1.jpg",
+     "popis": "",
+     "w": 1082,
+     "h": 1400
+    },
+    {
+     "t": "p",
+     "h": "Některé věci se ovšem nezmění nikdy. Snaha studentů spoustu věcí „očůrat“ a profesorů jim na to přijít, výmluvy u zkoušení, jedna tragičtější než druhá, a mnoho dalších studentských vychytávek, jak se vyhnout nadcházejícímu trestu. Když už jsme u těch trestů, upřímně bych mnohem radši třeba drhla měsíc tabuli, než dostávala 5 za každý nepřinesený domácí úkol. Vyplela panu školníkovi zahrádku místo napomenutí za pozdě odevzdaný omluvný list. Rozhodně se tomuto způsobu blížili dříve víc než my teď. Pravděpodobně už jenom myšlenka na tělesný trest vám v dnešní době vystačí na úplnou diskreditaci. V dobách minulých, když mladý rošťák něco vyvedl, byl učitel opora rodičů a obráceně. V dnešní době se stává, že se kantoři stali spíše takovým univerzálním viníkem, který stojí za veškerými žákovými nedostatky, co se do akademických i osobnostních kvalit týče."
+    },
+    {
+     "t": "p",
+     "h": "Jedna z mnoha věcí, jež se poměrně změnily v průběhu času, je maturitní zkouška. Lidé, kteří maturovali roku 1989 (a rok před tím), museli povinně složit zkoušku z pěti předmětů, jimiž byly český jazyk, ruský jazyk, matematika, odborný předmět (ekonomie, strojírenství, elektrotechnika atd.) a volitelný předmět. V součtu bylo 7 zkoušek, tři písemné (ruský jazyk, český jazyk a matematika) a čtyři ústní (český a ruský jazyk, odborný a volitelný předmět). Pokud jste měli z matematiky o dva stupně horší známku než na vysvědčení, museli jste jít i na ústní zkoušku."
+    },
+    {
+     "t": "p",
+     "h": "O čtyři roky později se psala jen jedna písemná práce, takže maturita byla lehčí (nerada bych soudila, ale rozhodně to zní líp než maturita v roce 1989)."
+    },
+    {
+     "t": "p",
+     "h": "V roce 2011 se začalo s novým systémem, což znamenalo rozdělení na státní (společnou) část a na školní (profilovou). Stálo (stojí) to hodně papírů a do škol byly dodávány drahé datové digitalizační stanice a výkonné scannery. Dříve byla témata vyhlášena v den maturity celostátním rozhlasem a následně napsána na tabuli. Maturity se zavedly i na odborných školách. Upřímně mi to ale přijde trošku úsměvné, protože až mi instalatér přijde opravit kohoutky, bude mi především záležet na tom, aby to udělal dobře, a ne jestli má maturitu ze slohové práce."
+    },
+    {
+     "t": "p",
+     "h": "Školství bude vždy kontroverzní záležitost a nikdy nebudou všichni stoprocentně spokojení se všemi metodami a systémy. Můžeme být ale vděční, neboť jsme na takové úrovni, kdy si můžeme dokonce stěžovat. Je tolik zemí, kde si tento luxus nemohou ani zdaleka dovolit. Jsou rádi, že vůbec mají něco, co se jen zdaleka podobá institucím, jež my máme v každém větším městě. Měli bychom si to pamatovat, až zase budeme zvedat ruce."
+    }
+   ],
+   "id": "stara-dobra-rakoska"
+  },
+  {
+   "nazev": "Už **doklepává!**",
+   "podtitul": "Hlavní program oslav 330 let od založení piaristické koleje v Kosmonosích a vzniku gymnaziálního vzdělávání v mladoboleslavském regionu",
+   "rubrika": "330 LET ŠKOLY",
+   "autor": "Kateřina Rychlá",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Tak to asi těžko. Naopak čipera jedna se pořád drží a dokonce tak, že letos oslaví své 330 narozeniny. Člověk by řekl, že se na začátku pořádně „nakloktala“ elixíru z kamene mudrců – fanoušci Harryho Pottera zajásají, neboť vědí, že právě ten vám zajistí nesmrtelnost. Teď ale vážně. Je to samozřejmě obrovský úspěch. 330 let není žádná chvilka, i když třeba mamuty nebo homo neanderthalensis byste tím nepochybně urazili. Já už tady studuji skoro 6 let, ale jako okamžik mi to tedy nepřipadá, spíše jako maraton, i když zároveň Athény, které bych tady připodobnila k maturitě, se mi s ubývajícími silami rapidně přibližují...",
+   "strana": 18,
+   "konec": 18,
+   "bloky": [
+    {
+     "t": "h",
+     "h": "Prohlídka prostor budovy současného Gymnázia Dr. Pekaře"
+    },
+    {
+     "t": "p",
+     "h": "<b>10:00–12:00</b> budova gymnázia, Palackého 211, Mladá Boleslav"
+    },
+    {
+     "t": "p",
+     "h": "Prohlídka expozic v budově školy, prodej almanachu studentské tvorby a zvláštního čísla Student revue. Možnost setkání tříd absolventů."
+    },
+    {
+     "t": "h",
+     "h": "Slavnostní historický průvod za účasti potomků zakladatele koleje Heřmana Jakuba hraběte Černína"
+    },
+    {
+     "t": "p",
+     "h": "Slavnostní průvod absolventů a žáků"
+    },
+    {
+     "t": "p",
+     "h": "<b>14:00</b> zámek Kosmonosy (nádvoří)"
+    },
+    {
+     "t": "p",
+     "h": "Průvod bude mít charakter barokního náboženského procesí v dobových kostýmech, které povede Provinciál řádu piaristů. Na jednotlivých zastávkách proběhne přivítání fundátora koleje hraběte Heřmana Jakuba Černína – u kostela rektorem piaristů, v Loretě představiteli obce Kosmonosy, na Černínském náměstí představiteli Obce řemeslnické a Obce selské."
+    },
+    {
+     "t": "p",
+     "h": "Trasa průvodu: zámek Kosmonosy – kostel Povýšení svatého Kříže – Loreta – bývalé piaristické gymnázium (čp. 142 na ulici Boleslavské) – Černínské náměstí – zámek"
+    },
+    {
+     "t": "h",
+     "h": "Program na nádvoří kosmonoského zámku"
+    },
+    {
+     "t": "p",
+     "h": "<b>15:00</b> zámek Kosmonosy (nádvoří)"
+    },
+    {
+     "t": "li",
+     "h": "dramatizace z dějin kosmonoské barokní koleje"
+    },
+    {
+     "t": "li",
+     "h": "ukázky barokních tanců souboru Vilanella"
+    },
+    {
+     "t": "p",
+     "h": "<b>15:30–16:00</b> přestávka"
+    },
+    {
+     "t": "p",
+     "h": "<b>16:00</b> vystoupení studentů Gymnázia Dr. Pekaře z Mladé Boleslavi"
+    },
+    {
+     "t": "h",
+     "h": "Varhanní koncert v kostele Povýšení sv. Kříže"
+    },
+    {
+     "t": "p",
+     "h": "<b>19:00</b> kostel Povýšení sv. Kříže"
+    },
+    {
+     "t": "p",
+     "h": "V rámci 12. ročníku Českého varhanního festivalu zahraje zakladatel festivalu, varhaník a dirigent Adam Viktora."
+    },
+    {
+     "t": "h",
+     "h": "Doprovodný program"
+    },
+    {
+     "t": "p",
+     "h": "Výstava výtvarných prací studentů a informačních panelů z historie a současnosti gymnázia"
+    },
+    {
+     "t": "p",
+     "h": "<i>Oslavy se uskuteční pod záštitou hejtmanky Středočeského kraje Ing. Jaroslavy Pokorné Jermanové, primátora města Mladá Boleslav MUDr. Raduana Nwelatiho, starosty města Kosmonosy Ing. Jiřího Müllera a za finanční podpory Města Kosmonosy.</i>"
+    }
+   ],
+   "id": "uz-doklepava"
+  },
+  {
+   "nazev": "Společenský **život GJP**",
+   "podtitul": "Ze školních kronik",
+   "rubrika": "HISTORIE",
+   "autor": "Čermáková, Kubín, Pavlyčuk",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "",
+   "strana": 19,
+   "konec": 19,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/4/09-1.jpg",
+     "popis": "",
+     "w": 1016,
+     "h": 1400
+    }
+   ],
+   "id": "spolecensky-zivot-gjp"
+  },
+  {
+   "nazev": "**Kalendárium** – květen, červen",
+   "podtitul": "",
+   "rubrika": "KALENDÁRIUM",
+   "autor": "",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Až budete na konci roku finišovat s učením, možná si budete připadat blízko chronickému únavovému syndromu, neklesejte však na mysli, máte mezinárodní podporu. A vůbec co takhle vyrazit si ven na Mezinárodní den muzeí, Evropský den parků či Světový den rybářství? Někteří z vás možná ještě máte zafixovaný MDD jakožto svůj svátek... Všechno nejlepší! A s přibývajícím teplem se do podvědomí nějak vkrádá Sahara...Tak ať vám nevyschne voda!",
+   "strana": 20,
+   "konec": 20,
+   "bloky": [
+    {
+     "t": "h",
+     "h": "Květen"
+    },
+    {
+     "t": "li",
+     "h": "<b>1.5.</b> Svátek práce (Den přijetí ČR do EU- 2004)"
+    },
+    {
+     "t": "li",
+     "h": "<b>4.5.</b> Den hasičů"
+    },
+    {
+     "t": "li",
+     "h": "<b>8. 5.</b> Vzpomínkový den na ty, kdo ztratili život během druhé světové války"
+    },
+    {
+     "t": "li",
+     "h": "<b>12. 5.</b> Mezinárodní den podpory nemocných s chronickým únavovým syndromem"
+    },
+    {
+     "t": "li",
+     "h": "<b>14. 5.</b> Den matek"
+    },
+    {
+     "t": "li",
+     "h": "<b>18. 5.</b> Mezinárodní den muzeí"
+    },
+    {
+     "t": "li",
+     "h": "<b>24. 5.</b> Evropský den parků"
+    },
+    {
+     "t": "li",
+     "h": "<b>25. 5.</b> Den Afriky"
+    },
+    {
+     "t": "h",
+     "h": "Červen"
+    },
+    {
+     "t": "li",
+     "h": "<b>1. 6.</b> Mezinárodní den dětí"
+    },
+    {
+     "t": "li",
+     "h": "<b>12. 6.</b> Mezinárodní den proti dětské práci"
+    },
+    {
+     "t": "li",
+     "h": "<b>17. 6.</b> Mezinárodní den proti rozšiřování pouští a sucha"
+    },
+    {
+     "t": "li",
+     "h": "<b>17. 6.</b> Světový den sdělovacích prostředků"
+    },
+    {
+     "t": "li",
+     "h": "<b>21. 6.</b> Evropský den hudby"
+    },
+    {
+     "t": "li",
+     "h": "<b>23. 6.</b> Světový den házené"
+    },
+    {
+     "t": "li",
+     "h": "<b>27. 6.</b> Den politických vězňů"
+    },
+    {
+     "t": "li",
+     "h": "<b>27.6.</b> Světový den rybářství"
+    }
+   ],
+   "id": "kalendarium-kveten-cerven"
+  },
+  {
+   "nazev": "**Maturitní** ples",
+   "podtitul": "",
+   "rubrika": "MATURITNÍ PLES",
+   "autor": "Tereza Puldová",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "16. březen, den, který bezesporu očekávají nejen všichni maturanti našeho gymnázia. Přípravy samozřejmě probíhaly již několik měsíců dopředu, dalo by se říci že od začátku školního roku. Tento večer vše vrcholí na maturitním plese, organizovaném v Domě kultury.",
+   "strana": 21,
+   "konec": 21,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/4/11-1.jpg",
+     "popis": "",
+     "w": 1400,
+     "h": 638
+    },
+    {
+     "t": "p",
+     "h": "Dveře Domu kultury se pro rodiče, přátele školy a další studenty otevírají před sedmou hodinou. Od této chvíle se celý Velký sál začíná rychle zaplňovat. Moderátorem večera je Petr Cerha, spíše známý jako Nasty, který přidává k dobru pár vtipů . Přesně v osm hodin moderátor slavnostně zahajuje ples. Jako každým rokem i tentokrát nastupuje Lyra pod vedením paní profesorky Kuhnové a následuje předtančení v podání studentů taneční školy Ladislava Fišera."
+    },
+    {
+     "t": "p",
+     "h": "A už přichází na řadu nejočekávanější moment – nástup maturantů. Nejprve několik záběrů předtočeného videa, pak se po zemi rozletí červený běhoun a už je tu samotný magický nástup. Složité choreografické prvky střídají kouzelnické triky. Dívky defilují v překrásných šatech doplněných šperky a profesionálně vytvořenými účesy, pánové v oblecích. Poté, co se třídy zformují na parketu, se slova ujímá pan ředitel. Probíhá slavnostní šerpování, velkolepý zlatý déšť, hromadný přípitek, focení, předání dárků třídním profesorkám a profesorům a také sólo studentů s nimi. Tóny Ego retro music zvou na parket také rodiče a prarodiče..."
+    },
+    {
+     "t": "p",
+     "h": "Po několika dalších vystoupeních, jako například pěveckém vystoupení bývalého studenta Michala Kopala nebo ukázce sportovního aerobiku následuje Půlnoční překvapení, plné tance a tanečních scének.. Parket se ještě na chvíli zaplňuje a všichni si užívají posledních chvil... Většina maturantů se pak po druhé hodině ranní přesouvá do Clubu Forum na afterparty."
+    },
+    {
+     "t": "p",
+     "h": "Tento výjimečný večer končí a zůstávají jen ty nejlepší vzpomínky..."
+    }
+   ],
+   "id": "maturitni-ples"
+  },
+  {
+   "nazev": "**Rébus:** dokážete najít klíč?",
+   "podtitul": "",
+   "rubrika": "LUŠTĚNÍ",
+   "autor": "Richard a Ondra M. ze sekundy",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "",
+   "strana": 23,
+   "konec": 23,
+   "bloky": [
+    {
+     "t": "p",
+     "h": "Shot egg the ness cow Lee men she may done."
+    },
+    {
+     "t": "p",
+     "h": "Team ness me tea than she let."
+    },
+    {
+     "t": "p",
+     "h": "Bead knee op on ant tea then yen two she."
+    },
+    {
+     "t": "h",
+     "h": "Řešení"
+    },
+    {
+     "t": "p",
+     "h": "Šotek dnes koulí menší mejdan.<br>Tým nesmí týden šílet.<br>Bídný oponent týden jen tuší."
+    }
+   ],
+   "id": "rebus-dokazete-najit-klic"
+  }
+ ]
+}

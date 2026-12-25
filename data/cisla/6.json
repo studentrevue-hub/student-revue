@@ -1,0 +1,869 @@
+{
+ "cislo": 6,
+ "obdobi": "září/říjen 2018",
+ "rocnik": "II",
+ "tema": "100. výročí ČSR",
+ "temaText": "",
+ "temaObr": "",
+ "barva": "#2f6179",
+ "akcent": "#cfb338",
+ "hlavni": "nase-vlajka",
+ "clanky": [
+  {
+   "nazev": "Nebezpečný **ctitel**",
+   "podtitul": "",
+   "rubrika": "POVÍDKA",
+   "autor": "Valerie Kopejsková (3. O)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "",
+   "strana": 2,
+   "konec": 2,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/6/01-1.jpg",
+     "popis": "",
+     "w": 595,
+     "h": 841
+    },
+    {
+     "t": "p",
+     "h": "Doufám, že to čteš, a nezahodil jsi to do koše, jako to máš ve zvyku. Trvalo mi dlouho, než jsem se konečně dokopal k tomu tohle napsat. Však mě znáš. I když, vlastně ne. To já znám tebe. Mám pocit, že tě dokonce znám lépe než sebe. Celkem děsivé, co?"
+    },
+    {
+     "t": "p",
+     "h": "Nevím, jak je to možné, ale prostě jsi mě zaujal. Hned, co jsem tě viděl, tak na tobě bylo něco zajímavého. Nedokážu přesně popsat, co to bylo, ale na tom teď nezáleží. Jednoduše jsi ve mně vyvolal pocit zvědavosti. Zajímal mě každý tvůj detail. Potřeboval jsem vědět naprosto vše."
+    },
+    {
+     "t": "p",
+     "h": "Tvé jméno jsem zjistil hned ten den, co jsem tě spatřil. Nebylo to zase tak těžké, stačilo se jen trochu poptat. Další informace jsem si zjišťoval postupně."
+    },
+    {
+     "t": "p",
+     "h": "Bavilo mě to, bylo to něco jako můj nový koníček. Někdo zpívá, někdo tancuje, někdo kreslí, já se zajímal o tebe. Byl jsi moje záliba."
+    },
+    {
+     "t": "p",
+     "h": "Uklidňovalo mě vidět, jak se směješ. Škoda, že nyní už tomu tak není. Bolelo mě, když jsi byl smutný. Teď to na mě má spíše opačný efekt. Ale o tom až později."
+    },
+    {
+     "t": "p",
+     "h": "Po pár měsících jsi začal být paranoidní. Neustále jsi se otáčel, když jsi šel po ulici. Bylo tak vtipné se na tebe koukat. Dokonce jsi začal zatahovat žaluzie. Škoda, že jsem tě sledoval pomocí technologií."
+    },
+    {
+     "t": "p",
+     "h": "Zatáhnul jsi žaluzie, zamknul dveře, prohledal skříň, ale to, že tě sleduju pomocí telefonu, to tě nenapadlo. Byl jsi tak hrozně naivní. Samá radost na tebe pohledět. Bavilo mě to mnohem více než na začátku. Nad tvou naivitou jsem se dokázal smát hodiny. Sledoval jsem tě místo televize."
+    },
+    {
+     "t": "p",
+     "h": "Když potom nastal ten zlomový okamžik. Omrzel jsi mě. Ze začátku jsem si to nechtěl připustit, ale poté jsem si to přiznal, prostě jsi mě přestal bavit. Už jsem o tobě věděl vše, už prostě nebylo, co zjišťovat. Byl jsi pro mě jako písnička, taková ta, co si pouštíš pořád a pořád dokola, až ji nakonec nemůžeš vystát. Tvoje existence mi taky začala pomalu a jistě vadit. Od chtíče, vědět o tobě vše, až k nenávisti. Také nechápu, jak se to mohlo stát."
+    },
+    {
+     "t": "p",
+     "h": "Určitě si říkáš, že když už mě nezajímáš, tak tě nechám být, co? Tak to tě asi zklamu. I když tě nemohu vystát, tak k tobě mám velmi silné, až nezničitelné pouto. Směšné, vždyť ani nevíš, jak vypadám. To ale vůbec nevadí, víš proč? Protože to velmi brzy zjistíš. Řekl jsem si, že jsi zbytečný, když mě už nebavíš, a nikdo jiný tě mít nebude, protože bych mu v tom zabránil. Takže teď tě vyzývám, otoč se a pohleď mi do tváře. Jenom mně. Tvému ctiteli. Tvému stalkerovi..."
+    }
+   ],
+   "id": "nebezpecny-ctitel"
+  },
+  {
+   "nazev": "We met **the experts!**",
+   "podtitul": "",
+   "rubrika": "REPORTÁŽ",
+   "autor": "Eliška Suchánková, Míša Opltová, Elias Schöbel, Aleš Prokop",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Have you ever wondered about what would be your dream profession, where you would work or what your job would involve? In fact, we as students have thought hundred times about the career we might be interested in and on September 18th 2018 we had a one-time opportunity to talk with nine experts from various professions and ask them questions related to their jobs.",
+   "strana": 4,
+   "konec": 5,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/6/02-1.jpg",
+     "popis": "",
+     "w": 1300,
+     "h": 719
+    },
+    {
+     "t": "p",
+     "h": "The first one was Petr Mikeska, who is a wellknown theatre actor and an art director of the MB theatre. Petr studied tourism and worked as guide in Greece. He didn’t start like an actor, but he was highly interested in acting. Eventually, he started to attend the school of acting in Prague. One of his advices was: “If you want to go abroad, then go on your own, not with someone. Just speak and speak and do not use your maternal language.”"
+    },
+    {
+     "t": "p",
+     "h": "Our second guest, Zuzana Knesplová, is the school psychologist. She has liked psychology since the first grade at high school. Many times people simply want her to provide a solution for them. However, she does not like that, because according to her, it’s about finding a solution together. Then she added: „I am here to help people to get orientated in their own thoughts.“"
+    },
+    {
+     "t": "p",
+     "h": "We also met Milena Městecká, who attended our school years ago. She studied at the Faculty of Mathematics and Physics, but she didn’t finish it. She started working for an advertising agency and later worked for companies such as T-mobile, Danone or Škoda Auto. She likes history, travelling and once walked more than 400 km to replicate the exact journey of those who had walked to a Nazi concentration camp. Since then, she has dedicated herself to those projects."
+    },
+    {
+     "t": "p",
+     "h": "The next guest was Patrik Kastner, a lawyer and chairman of the Ethics Committee in the Pharmaceutics Industry. After working at probably the number one consulting company in the world he started his own law firm. His life motto is: “Do not have any regrets. Everything in life is in some strange way a useful experience.” He also said that if you are interested in some field, “study hard, focus on it and keep going despite the fact that it is not always easy.”"
+    },
+    {
+     "t": "p",
+     "h": "Eero Kankainen was born in Finland and became one of the leading car industry designers. His work carrier took him to companies such as Nokia, Volkswagen Torino Italy and Aufeer Design. He said that it’s really difficult to push your idea when you have many competitors around you. You also made it clear that if you want to be better than others, you have to spend a lot of free time working extra hours to get there."
+    },
+    {
+     "t": "p",
+     "h": "Tomáš Dostál left his job in Brno, where he was not satisfied and started travelling. He went to Nepal and taught local children. When he came back to the Czech Republic he started working for ŠKODA AUTO, where he mediates relationships and related projects. He told us that if we have an opportunity to go abroad, we should definitely go. We will learn new things about ourselves. A local politician, Daniel Marek, is the deputy major and a member of MB City council. His responsibilities involve education, leisure activities, culture and external relations. He took an interest in politics when he was a teenager. Some of his immediate plans are to build parking house and to reduce the number of homeless people in Mlada Boleslav."
+    },
+    {
+     "t": "p",
+     "h": "A medical doctor, Martin Janeček, is a former student of our school. He also studied at the Charles University First Faculty of Medicine. We were able to see some surgery tools he brought with him, learned about a surgery process and much more."
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/6/02-2.jpg",
+     "popis": "",
+     "w": 1300,
+     "h": 880
+    },
+    {
+     "t": "p",
+     "h": "Our last guest was Vojtěch Kurka, a PHP developer. His career started as the CTO and cofounder at one of the leading Internet portals called Heureka. He called out that a university is not about learning things. It’s about learning how to learn."
+    },
+    {
+     "t": "p",
+     "h": "We appreciated their visit and realized that one of the most important things in choosing a career is to be truly interested in it. We loved the obvious and true passion of those experts for their jobs. We have also realized that we should enjoy the time we spend thinking and researching our possible future job. It is both a process and a journey. In fact, the first college might not be the right one for us and maybe the first job will not be the right one either. However, we should find what we would like to have a key to and then choose the way that leads and opens the right door."
+    }
+   ],
+   "id": "we-met-the-experts"
+  },
+  {
+   "nazev": "**Naše vlajka**",
+   "podtitul": "Aneb co se na školách neučí a na co se nemyslí",
+   "rubrika": "TÉMA",
+   "autor": "Sofie Anna Janebová (1. O)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Stalo se mi něco úplně nenormálního. Přesunula jsem se v čase!!! Sama bych tomu nevěřila, kdybych neměla důkaz.",
+   "strana": 6,
+   "konec": 7,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/6/03-1.jpg",
+     "popis": "",
+     "w": 1130,
+     "h": 636
+    },
+    {
+     "t": "p",
+     "h": "Ani nevím, jak se to stalo, ale najednou jsem stála uprostřed Prahy. Nalevo jsem měla Pražský hrad. Když jsem se trošku porozhlédla, poznala jsem, že nemůžu být ve své době, protože jsem nikde neviděla žádné stánky se suvenýry a ani socha Masarykova tam nebyla. Najednou ke mně přišel nějaký kluk a pobízel mě:"
+    },
+    {
+     "t": "p",
+     "h": "„Tak si pospěš, Tatíček Masaryk tu bude každou chvíli!“ volal."
+    },
+    {
+     "t": "p",
+     "h": "„No jo, vždyť už jdu!“ odpověděla jsem mu úplně automaticky a šla jsem za ním. Neznala jsem ho, ale vypadal mile a navíc mi odpověděl na otázku, kdy a kde to vlastně jsem."
+    },
+    {
+     "t": "p",
+     "h": "Přidali jsme se k davu, který záhy vytvořil uličku. Chvíli nato se ozvala slavnostní fanfára a sešikovaní vojáci. A pak se objevil…"
+    },
+    {
+     "t": "p",
+     "h": "„Tatíček Masaryk!“"
+    },
+    {
+     "t": "p",
+     "h": "Jeho příjezd způsobil nepopsatelnou radost všech přítomných. Všichni jásali a vítali nového a našeho vůbec prvního prezidenta. Když seskočil z koně, seskupila se kolem něj hromada lidí. Ten kluk mě vtáhnul do víru novinářů a vysvětlil mi, že je jen omezené množství otázek a že my máme dohromady jednu."
+    },
+    {
+     "t": "p",
+     "h": "„Já žádnou otázku nemám, takže je to na tobě.“ Zamyslela jsem se a zatímco můj kamarád sepisoval ty nejzajímavější otázky a odpovědi, já už jsem pomalu šla na řadu."
+    },
+    {
+     "t": "p",
+     "h": "„Co znamenají barvy na naší státní vlajce?“ zněla moje otázka."
+    },
+    {
+     "t": "p",
+     "h": "„Naše vlajka má barvy po našem státním znaku. Bílá symbolizuje lva a červená červené pole za ním.“ Zněla zase odpověď. Kdybych se mohla ptát dál, zeptala bych se: „A co modrá?“ Můj spolupracovník ale asi uměl číst myšlenky, protože mi zašeptal: „Modrý klín symbolizuje Slovensko, ale bude tam připojen až v roce 1919. Tak ahoj!“ A než jsem se stačila zeptat, jak to ví, byla jsem ve svém pokoji. V ruce jsem držela chlapcovy záznamy, které jsou teď důkazem, že se mi to celé nezdálo. Rychle jsem je prostudovala. Stálo tam:"
+    },
+    {
+     "t": "p",
+     "h": "„Proč se jmenujete po své ženě?“"
+    },
+    {
+     "t": "p",
+     "h": "„Chtěl jsem podpořit kladné postavení žen ve společnosti.“"
+    },
+    {
+     "t": "p",
+     "h": "„Proč vzniklo Československo a ne Česko a Slovensko?“ „Bratři Slováci potřebovali pomoct k samostatnosti, tak se k nám připojili.“"
+    },
+    {
+     "t": "p",
+     "h": "„Co Vás zdrželo v Americe, když jste se mohl připojit ke zdejším oslavám?“"
+    },
+    {
+     "t": "p",
+     "h": "„Pravda, vrátil jsem se až 21. prosince 1918. V Americe mě zdržela politická činnost.“"
+    },
+    {
+     "t": "p",
+     "h": "„Proč máte tak vřelý vztah ke koním, zvláště k bílým?“ „Můj otec byl panský kočí a naučil mě tato zvířata milovat."
+    },
+    {
+     "t": "p",
+     "h": "Co se běloušů týče, připadají mi krotcí.“"
+    },
+    {
+     "t": "p",
+     "h": "Den nato jsem se zeptala paní profesorky, která nás má na dějepis, jestli je to všechno pravda. „Ano, Masaryk, náš první prezident, měl příjmení po své manželce, z Ameriky se vrátil jednadvacátého a miloval koně, zvláště bílé. Jeho táta byl kočí.“"
+    },
+    {
+     "t": "p",
+     "h": "„A je pravda, že do 83 let jezdil na koni a svoje děti nutil chodit k jídlu s límcem a kravatou?“ zeptala jsem se, protože jsem to nedávno někde slyšela a nechtěla jsem tomu věřit."
+    },
+    {
+     "t": "p",
+     "h": "„To je taky pravda. Je o tom dokonce i příběh. Chceš ho slyšet?“"
+    },
+    {
+     "t": "p",
+     "h": "„Jsem jedno ucho!“"
+    },
+    {
+     "t": "p",
+     "h": "„Tak dobře. Jednou, když byl čas k obědu, přišel Masarykův nejstarší syn Herbert sice umytý, ale bez límce a kravaty. Masaryk mu řekl: Jdi a vrať se oblečen. Herbert se vrátil s kravatou a manžetami na zápěstích, ale bez košile. Masaryk ho chtěl pokárat, ale ovládl ho smích.“"
+    },
+    {
+     "t": "p",
+     "h": "„Tak na shledanou!“"
+    },
+    {
+     "t": "p",
+     "h": "To je teda situace…. Přijít bez svršku na oběd. To by mě na jeho místě nenapadlo. Taky bych mohla někdy přijít na jídlo jen v tílku, až budu mít někdy období vzdoru. A začnu co nejdřív!"
+    }
+   ],
+   "id": "nase-vlajka"
+  },
+  {
+   "nazev": "**Šampióni** z Francie",
+   "podtitul": "",
+   "rubrika": "SPORT",
+   "autor": "Pavel Prokorát (4. A)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "V červnu a červenci probíhalo v Rusku Mistrovství světa ve fotbale, kterého se zúčastnilo celkem 32 týmů ze všech kontinentů. Po bojích ve skupinách, kde nečekaně brzy vypadli obhájci titulu z Německa, následovalo play-off v podobě pavouka. Překvapením turnaje byl domácí celek, jenž v Osmifinále vyřadil po penaltách silné Španěly a ve čtvrtfinále potrápil následujícího finalistu z Chorvatska.",
+   "strana": 8,
+   "konec": 9,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/6/04-1.jpg",
+     "popis": "",
+     "w": 1191,
+     "h": 842
+    },
+    {
+     "t": "p",
+     "h": "Do bojů o medaile se po dlouhých letech probojovala i Anglie, která prolomila penaltové prokletí z minulých turnajů a vyřadila postupně Kolumbii a Švédsko. Černým koněm turnaje byl už od začátku tým z Belgie. Bookmakery byl před turnajem tipován na medaili, což se i potvrdilo a Belgičané získali bronzové medaile po výhře nad Anglií. Při své cestě za bronzem vyřadili tým kanárků z Brazílie a srdnatě bojující Japonce, s nimiž ještě 20 minut před koncem prohrávali o 2 branky. Oči většiny fanoušků se upínaly na souboj portugalského Ronalda s argentinským Messim. Fotbalovou veřejnost zajímalo, zda jeden z nich dokáže dosáhnout na titul. Tyto týmy se mohly utkat ve čtvrtfinále, ale Argentina vypadla po krásném zápase s Francii a Portugalci se balili po prohře v osmifinále s Uruguayí. Oba týmy tak zůstaly za očekáváním a do bojů o medaile se nedostaly."
+    },
+    {
+     "t": "p",
+     "h": "Do samotného boje o pohár mistra světa se dostaly týmy z Chorvatska a Francie. Oba týmy celý turnaj podávaly kvalitní výkony a snažily se o útočný a líbivý fotbal. Po úvodním gólu, který vstřelila Francie, dokázali Chorvaté odpovědět Perišičem. Poté však Francie vsítila 3 branky, o něž se postarali: Griezmann z pokutového kopu a Pogba s mladičkým Mbappém po střelách z dálky. O zkorigování výsledku se postaral Mandžukič. Využil váhající rozehry gólmana Lorise, kterému míč vypíchl a uklidil míč na 4:2. Tento výsledek byl konečný a Francie se tak mohla po 20 letech opět radovat ze světového prvenství. Nejlepším střelcem turnaje se stal „bramborový“ Angličan Harry Kane se 6 brankami. Nejlepším hráčem byl vyhlášen chorvatský kapitán Luka Modrič, který svými výkony dotáhl svůj tým až ke stříbru. Před turnajem se široká veřejnost bála o bezpečnost. Nutno ale podotknout, že Rusové pořadatelství zvládli na výbornou bez jakéhokoliv problému. Stadiony byly krásné a plné fanoušků. Mírnou kaňkou byl snad jen závěrečný ceremoniál, na kterém se sešly hlavy států z Chorvatska, Ruska a Francie. Při tomto ceremoniálu začalo silně pršet a ochranky opatřily pro své hlavy států deštníky. První, kdo dostal deštník, byl ruský prezident Putin, který ale zbaběle nechal čekat chorvatskou prezidentku Kitarovicovou na dešti, a sám už byl schován. Tento mírný incident se však dá přehlédnout a šampionát se dá zhodnotit jako zdařilý."
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/6/04-2.jpg",
+     "popis": "",
+     "w": 773,
+     "h": 351
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/6/04-3.jpg",
+     "popis": "",
+     "w": 790,
+     "h": 342
+    }
+   ],
+   "id": "sampioni-z-francie"
+  },
+  {
+   "nazev": "Rozhovor s paní profesorkou **Michaelou Šlapákovou**",
+   "podtitul": "Jedna špatná známka z Vás špatného studenta nedělá!",
+   "rubrika": "ROZHOVOR",
+   "autor": "Tomáš Suchý (4. A)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "A zase jeden rozhovor, i v letošním roce se můžete těšit na nahlédnutí do 13. komnaty některých našich profesorů. Napoprvé nám poskytla interview paní profesorka, jejíž vášní je dějepis, který společně s německým jazykem také vyučuje. Současně je i novopečenou třídní učitelkou třídy 5.O. No, teď už asi každý ví, že hovoříme o paní profesorce Michaele Šlapákové.",
+   "strana": 10,
+   "konec": 11,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/6/05-1.jpg",
+     "popis": "",
+     "w": 547,
+     "h": 1300
+    },
+    {
+     "t": "h",
+     "h": "1. Co Vás přivedlo k profesi učitelky (profesorky)? Bylo to vždy vaše přání? Vyzkoušela jste si i jiná povolání?"
+    },
+    {
+     "t": "p",
+     "h": "Ještě v 5. třídě jsem si myslela, že bych chtěla pracovat v lese – jako hajný. Ale změna nastala v 6. třídě, kdy jsme na dějepis dostali paní učitelku, která uměla krásně vyprávět. V této době začala moje velká láska k dějepisu. Jedním ze vzorů pro mě byla i moje profesorka dějepisu na zdejším gymnáziu – paní profesorka Šindelková."
+    },
+    {
+     "t": "p",
+     "h": "Věděla jsem, že v budoucnu chci učit – dějepis ... a něco k tomu. Volba padla ještě na ruský jazyk. Jiná povolání jsem nezkoušela. Nebylo proč."
+    },
+    {
+     "t": "h",
+     "h": "2. Co Vás vedlo k vystudování němčiny a dějepisu. Jaké školy jste vystudovala?"
+    },
+    {
+     "t": "p",
+     "h": "Nejdříve jsem studovala ruštinu a dějepis na Filozofické fakultě Univerzity Karlovy a pak němčinu na Pedagogické fakultě UJEP v Ústí n. Labem. Dějepis byla láska na „první“ pohled, němčina částečně nutnost. Po r. 1989 se nikdo nechtěl rusky učit…"
+    },
+    {
+     "t": "h",
+     "h": "3. Za pár dní proběhne jedno slavné výročí, 100 let od vzniku samostatného Československa. Koho považujete za největší České (československé) velikány a proč?"
+    },
+    {
+     "t": "p",
+     "h": "TGM, za jeho odvahu jít za svými ideály."
+    },
+    {
+     "t": "h",
+     "h": "4. Které období historie Českých zemí a nebo i světa Vás nejvíce zajímá a proč?"
+    },
+    {
+     "t": "p",
+     "h": "Asi nejvíce mám ráda český středověk a dějiny 20. století. A proč? Středověk je česká krajina a hrady, tajemno, možnost zapojit fantazii… A 20. století – současnost moje a mé rodiny…"
+    },
+    {
+     "t": "h",
+     "h": "5. Němčina je s naším regionem spjatá. Jaký máte názor na dlouhodobější pobyty studentů v zahraničí, třeba právě v Německu? Dostala jste vy někdy takovouto šanci, popř. využila byste ji, kdyby Vám byla nabídnuta?"
+    },
+    {
+     "t": "p",
+     "h": "Pobyt v zahraničí je výborná šance na zlepšení jazykové úrovně, odbourání strachu mluvit (co kdybych udělal chybu), na poznání kultury a života v jiné zemi. Já jsem v německy mluvících zemích dlouhodobě nebyla. Kdybych ale měla dříve tuto možnost, určitě bych ji využila."
+    },
+    {
+     "t": "h",
+     "h": "6. V letošním roce jste se poprvé na naší škole vžila do role třídní profesorky? Jaký by podle Vás měl být přístup třídního profesora ke studentům na střední škole?"
+    },
+    {
+     "t": "p",
+     "h": "Třídní profesor by měl být na jedné straně důsledný, ale na druhé straně vstřícný, chápavý a se smyslem pro humor."
+    },
+    {
+     "t": "h",
+     "h": "7. Učíte u nás přibližně rok. Stala se Vám za tuto dobu nějaká vtipná situace. (historka)?"
+    },
+    {
+     "t": "p",
+     "h": "Vtipné jsou přeřeky či „ překlepy“ studentů, kdy máme možnost se společně zasmát. Např. “Vlašský dvůr byl dvůr, na kterém rostly vlašské ořechy.” “Proč Král železný?” “Nosil na sobě hodně zbroje, proto železný.” “Seit 1961 hat viele Občanů geutekln.”"
+    },
+    {
+     "t": "h",
+     "h": "8. Jak se Vám spolupracuje se současnými studenty?"
+    },
+    {
+     "t": "p",
+     "h": "Jsem velice spokojena. Jsem moc ráda, že jsou ochotni zkusit či vyzkoušet něco nového či občas asi pro ně i neobvyklého."
+    },
+    {
+     "t": "h",
+     "h": "9. Jsou před námi pochmurné podzimní dny. Jak byste nám doporučila trávit volný čas? A jak ho ráda trávíte vy?"
+    },
+    {
+     "t": "p",
+     "h": "Každý tráví rád svůj volný čas podle sebe. Pro mě je radostí strávit svůj volný čas se svou rodinou, s přáteli, s knihou."
+    },
+    {
+     "t": "p",
+     "h": "<b>10. Měla byste nějaký vzkaz nebo “poselství” pro naše studenty, a především a) pro nově nastupující prváky</b> Jedna špatná známka z vás špatného studenta nedělá. Ne za všechny špatné známky může učitel."
+    },
+    {
+     "t": "p",
+     "h": "<b>b) naše maturanty</b> Čas ve 4. ročníku běží podle svých pravidel. Čím blíže k maturitě, tím se zrychluje."
+    }
+   ],
+   "id": "rozhovor-s-pani-profesorkou-michaelou-slapakovou"
+  },
+  {
+   "nazev": "Kalendárium – **září, říjen**",
+   "podtitul": "Neslyšící, senioři nebo stromy? – Kdo slaví?",
+   "rubrika": "KALENDÁRIUM",
+   "autor": "Tomáš Suchý (4. A)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Ahoj všichni, asi byste tomu ani nevěřili, ale v uběhlých a v těch následujících dnech si můžete prožít řadu Dní, o kterých možná nemáte ani tušení. Na úvod by mě zajímalo, kolik odvážlivců z řad čerstvých držitelů řidičských průkazů, oslavilo Den bez aut a vyrazilo do té naší dopravní džungle po svých. O den později nastal čas naučit se něco nového, tak kdo z vás už ovládá něco z Brejlova písma? V říjnu si vzpomeňte, že máte taky babičky a dědečky, a nezapomeňte se usmívat od ucha k uchu... Mimo to můžete zasadit pár stromů a podpořit tak naši zeleň. A na konci října buďte hrdí na to, že jste taky Češi a společně oslavme 100 let od vzniku Československa.",
+   "strana": 12,
+   "konec": 12,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/6/06-1.jpg",
+     "popis": "",
+     "w": 607,
+     "h": 577
+    },
+    {
+     "t": "h",
+     "h": "Září"
+    },
+    {
+     "t": "li",
+     "h": "<b>07.09.</b> Den otevřených dveří památek v ČR"
+    },
+    {
+     "t": "li",
+     "h": "<b>08.09.</b> Mezinárodní den gramotnosti"
+    },
+    {
+     "t": "li",
+     "h": "<b>21.09.</b> Mezinárodní den Alzheimerovy choroby"
+    },
+    {
+     "t": "li",
+     "h": "<b>22.09.</b> Mezinárodní den bez aut"
+    },
+    {
+     "t": "li",
+     "h": "<b>22.09.</b> Mezinárodní den antikoncepce"
+    },
+    {
+     "t": "li",
+     "h": "<b>23.09.</b> Mezinárodní den pro neslyšící"
+    },
+    {
+     "t": "li",
+     "h": "<b>27.09.</b> Světový den cestovního ruchu"
+    },
+    {
+     "t": "li",
+     "h": "<b>28.09.</b> Den české státnosti"
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/6/06-2.jpg",
+     "popis": "",
+     "w": 1300,
+     "h": 850
+    },
+    {
+     "t": "h",
+     "h": "Říjen"
+    },
+    {
+     "t": "li",
+     "h": "<b>01.10.</b> Mezinárodní den vegetariánství"
+    },
+    {
+     "t": "li",
+     "h": "<b>01.10.</b> Mezinárodní den seniorů"
+    },
+    {
+     "t": "li",
+     "h": "<b>02.10.</b> Mezinárodní den nenásilí"
+    },
+    {
+     "t": "li",
+     "h": "<b>05.10.</b> Mezinárodní den úsměvu"
+    },
+    {
+     "t": "li",
+     "h": "<b>10.10.</b> Světový den zraku"
+    },
+    {
+     "t": "li",
+     "h": "<b>17.10.</b> Světový den proti chudobě"
+    },
+    {
+     "t": "li",
+     "h": "<b>20.10.</b> Den stromů"
+    },
+    {
+     "t": "li",
+     "h": "<b>28.10.</b> 100 let od vzniku samostatného Československa"
+    },
+    {
+     "t": "li",
+     "h": "<b>31.10.</b> Den UNICEF"
+    }
+   ],
+   "id": "kalendarium-zari-rijen",
+   "uvodka": "obrazky/cislo/6/06-2.jpg"
+  },
+  {
+   "nazev": "Gymnázium a 28. říjen 1918 **v Mladé Boleslavi**",
+   "podtitul": "",
+   "rubrika": "HISTORIE",
+   "autor": "prof. Futtera",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "V pondělí 28. října ráno se oktavánovi Zdeňku Kalistovi do školy nechtělo. Raději zašel do „redakce“ studentského časopisu Domov, který se spolužáky vedl. Na mladoboleslavském gymnáziu (sídlilo tehdy v křídle městského úřadu na dnešním Komenského náměstí) mezitím vládl naprostý klid. Kalista se o půl čtvrté vydal na nádraží, rozhodnut zajet do Benátek za rodiči (a pro potraviny, jichž se na sklonku války zoufale nedostávalo).",
+   "strana": 13,
+   "konec": 16,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/6/07-1.jpg",
+     "popis": "",
+     "w": 970,
+     "h": 1300
+    },
+    {
+     "t": "p",
+     "h": "Došel jenom k Havelskému hřbitovu, když „vidím, jak Riegrovou třídou [dnešní třídou Václava Klementa] se valí jakýsi zástup, jehož konce jsem nemohl dohlédnout. Lidé na chodníku vzrušeně, v pobíhali. Někteří se objímali. Jiní vyskakovali bláznivou radostí. Vrhnul jsem se vstříc davu jehož prvních řadách jsem rozeznával montérky dělníků z Laurinky. A sotva jsem uběhl pár kroků, postihl jsem nápisy na standartách nad hlavami prvních pochodujících: ‚Rakousko-Uhersko kapitulovalo‘, ‚Ať žije naše samostatnost‘.“"
+    },
+    {
+     "t": "p",
+     "h": "V Mladé Boleslavi se zvěst o proklamaci státní samostatnosti rozšířila právě od dělníků z automobilky, kteří byli napojeni na domácí odboj. Průvod dorazil na Staroměstské náměstí, kde sídlily úřady. V hotelu Věnec se ustavoval Revoluční okresní Národní výbor, jehož úkolem bylo převzít moc a kontrolu nad situací, a jeho členové k davu promlouvali, vysvětlovali situaci a nabádali ke klidu."
+    },
+    {
+     "t": "p",
+     "h": "Leč neklidní oktaváni chtěli místo klidu dělat revoluci. Před necelými dvěma lety ještě coby sextáni upřímně vyjadřovali „hlubokou bolest“ nad úmrtím císaře Františka Josefa I. V létě 1918 již tytéž žáky zajatců ve městě, s nimiž se snažili navázat kontakty. Rakousko-Uhersko v jejich očích (ostatně jako v očích většiny české společnosti) již ztratilo i zbytky legitimity. Studenti svůj postoj dali jasně najevo na svátek svatého Václava. Od května 1916 platilo nařízení, že každá školní mše musela být zakončena zpěvem hymny „Zachovej nám, Hospodine!“ Studenti měli jasno: „1918 však svatováclavský svátek nemohl vyzněti rakouskou hymnou!“ A tak 28. září 1918 „jen katecheta u oltáře, jeden z profesorů a dva nebo tři primáni začali zpívat“, zbytek mlčel."
+    },
+    {
+     "t": "p",
+     "h": "Když se dělníci z automobilky začali trousit ze Staroměstského náměstí pryč, studenti se zmocnili praporu a účtování se starým řádem mohlo pokračovat. Nyní se šlo do kasáren v Jičínské ulici žádat propuštění italských zajatců. Posádka byla ostře vyzbrojená, nikdo však neměl zájem eskalovat napětí. Narychlo povolaný zástupce Národního výboru se dohodl s velitelem, že zajatci budou propuštěni. Za tuto akci se však studenti vděku nedočkali. A nešlo pouze o nebezpečí, které hrozilo. Přítomnost Italů ve městě totiž nevzrušovala výhradně dospívající mládež, ale – a možná ještě více – ženskou část populace. Předsednictvo Národního výboru si stýskalo, že „od chvíle, kdy italským důstojníkům poskytnuta byla svoboda, zapřadá s nimi celá řada žen a děvčat známosti, které vymykají se taktu a prosté společenské slušnosti“."
+    },
+    {
+     "t": "p",
+     "h": "Den zdaleka nekončil a další hrdinské skutky na studenty ještě čekaly. Jakmile se dozvěděli, že Národní výbor hledá dobrovolníky na noční hlídky, okamžitě se chvátali do Věnce přihlásit. Za to již vděk následoval, ovšem průběh hlídky tak čacký nebyl. Zdeněk Kalista na místním nádraží narazil na vojáka, který střežil nákladní vlak a o světodějných událostech nic netušil. Sice hájil fakticky zhroucenou moc, ale na rozdíl od obránců rodící se moci měl pušku, a tak Kalista strategicky ustoupil."
+    },
+    {
+     "t": "p",
+     "h": "V úterý ráno již Kalista na gymnázium dorazil. Stejně se nedalo čekat, že se bude vyučovat. Hned ráno žáci, „většinou ozdobeni národními stuhami“, pomohli korpulentnímu školníkovi Kolínskému sejmout z průčelí dvouhlavého rakouského orla, načež se – ke zděšení opatrného zastupujícího ředitele Aloise Hubky – jali likvidovat portréty císařského páru a radili se, jak samostatnost oslavit. Neméně horečně se ovšem rokovalo i ve sborovně. Nakonec byli žáci odvedeni do školní kaple, kde jim Hubka ozřejmil situaci. Poté nastala chvíle dějepisáře Zdeňka Kampera. Je nevděčnou úlohou učitele dějepisu uvádět v průběhu jakéhokoliv dějinného zlomu aktuální dění v soulad s tradicí. Před necelými čtyřmi lety Zdeněk Kamper přednášel u příležitosti výročí intronizace Františka Josefa I. „o významu vlády Jeho Veličenstva pro říši a hlavně pro naši vlast“. V letech válečných pak dělal řediteli častý doprovod na hejtmanství, kde ujišťovali o loajálním smýšlení sboru i žáků „s prosbou, aby na stupních Nejvyššího trůnu bylo tlumočeno“. Ať už se mu 29. října 1918 v hlavě honilo cokoliv, Kamper v sobě v oné chvíli nezapřel žáka Josefa Pekaře a svůj projev pojal státoprávně – jako historii české státnosti. Všichni zazpívali „Kde domov můj?“ a tím vyučování skončilo. Oktaváni se již stihli dohodnout, že na večer připraví lampionový průvod, a tak všichni prchali, aby vzali útokem papírnictví a prodejny svíček, „o občany profesory jsme se nestarali – bylať svoboda!“"
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/6/07-2.jpg",
+     "popis": "Učitel dějepisu a zeměpisu Zdeněk Kamper, roku 1937 inicioval pojmenování gymnázia po Josefu Pekařovi.",
+     "w": 821,
+     "h": 1300
+    },
+    {
+     "t": "p",
+     "h": "Ani tím se však oslavy nevyčerpaly: na pátek 1. 11. svolal Národní výbor velikou manifestaci a tábor lidu celého Pojizeří „na oslavu naší svrchované samostatnosti“, samozřejmě i s účastí studentů. A aby oslav nebylo málo, na 8. listopad byla na všech školách nařízena připomínka výročí bitvy na Bílé hoře (v dobovém výkladu příčiny „staleté potupy a pohany“, kterou smyla státní samostatnost). Ve výroční zprávě vedení školy neopomnělo zdůraznit, že slavnost se uskutečnila přesně „podle daných pokynů“."
+    },
+    {
+     "t": "p",
+     "h": "Právě na tom lze ilustrovat rozpor mezi přístupem studentů a učitelů k novému státu. Studenti proklamovanou svobodu a demokracii přijali bez výhrad. Sami se svou aktivitou stali hlavním činitelem přechodu gymnázia do nové reality. U učitelů, ačkoliv vznik Československa rovněž vítali, naopak přetrval postoj subalterních státních zaměstnanců. Sami do vývoje nezasahovali, nýbrž vyčkávali na pokyny od nadřízených orgánů. Současně však nijak neblokovali, ba nakonec i podporovali veřejné angažmá svých žáků. I když 8. listopadem slavnostní dny skončily, výuka se toho roku nemohla pořádně rozeběhnout (a to ji již na počátku října přerušila epidemie nebezpečné španělské chřipky): „Dne 12. listopadu byl v prvých dvou hodinách vyučovacích přečten výsledek porady a vyučování pak pro naprostý nedostatek paliva na neurčitou dobu zastaveno. Vyučovati se opět počalo teprve dne 3. ledna 1919.“"
+    },
+    {
+     "t": "p",
+     "h": "Aktivity oktavánů si mezitím nalezly jiný cíl: zkostnatělé předpisy. Na gymnáziu se rodily zárodky studentské samosprávy. Většina učitelů se vůči žákům chovala maximálně vstřícně. Kalista správně postřehl, že „některým profesorům vyvstávala před očima trochu nepříjemně jejich loajální činnost za války, kterou se hradili proti náporům všelijakých asentýrunků a povolání vojenských, a jak se zdá, báli se, aby jim ji někdo nevytkl“. Bylo však zřejmé, že prozatím nejasná hranice mezi právy a povinnostmi žáků bude muset být dříve či později opět vymezena. Představy žáků a učitelů na sebe musely dříve či později narazit."
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/6/07-3.jpg",
+     "popis": "Zdeněk Kalista, na podzim 1918 oktaván, pozdější historik, žák Josefa Pekaře.",
+     "w": 1057,
+     "h": 811
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/6/07-4.jpg",
+     "popis": "Titulní list slavnostního čísla Mladoboleslavských listů z 1. listopadu 1918.",
+     "w": 1057,
+     "h": 1300
+    },
+    {
+     "t": "p",
+     "h": "V listopadu 1918 zůstávalo otevřené, kdo z tohoto střetu vzejde jako vítěz. A tak se prvním vítězem října 1918 staly dívky. Gymnázium bylo totiž stále ještě školou chlapeckou, dívky zde studovat mohly, ovšem pouze jako privatistky. Jednalo se o omezující postavení a např. k účasti v nepovinných předmětech musely podávat žádosti. Již 19. listopadu 1918 ministerstvo školství a národní osvěty tento omezující předpis zrušilo a privatistky převedlo do kategorie veřejných žákyň (s jedinou výjimkou, že se nemohly účastnit tělocviku)."
+    },
+    {
+     "t": "p",
+     "h": "Dne 14. února se pedagogický sbor sešel k pololetní poradě. V jejím závěru si vzal slovo učitel Josef Bradáč a „poukázal na rozpor mezi kázeňským řádem a zjevy vyšlými z organisace studentstva“. Seznam porušovaných zákazů byl dlouhý a pestrý: „účast ve spolcích, pořádání samostatných zábav a přednášek, kouření, návštěva hostinců, pořádání tanečních a jiných zábav bez dovolení a vědomí učitelského sboru.“ Bradáč uhodil na citlivé místo. Rozproudila se dlouhá diskuse. Sbor se shodl, že sice studentskou samosprávu dosud podporoval, avšak „shledává, že by snahy ty, jak se nyní jeví a organisačně provádějí, nevedly ke zdárným výsledkům výchovným ani vyučovacím.“ Revoluční doba volnosti končila, nastával čas masarykovské drobné, užitečné práce…"
+    }
+   ],
+   "id": "gymnazium-a-28-rijen-1918-v-mlade-boleslavi"
+  },
+  {
+   "nazev": "Moje **letní práce** v USA",
+   "podtitul": "",
+   "rubrika": "ZE ZAHRANIČÍ",
+   "autor": "Vojta Voldán (4. B)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Jak se říká, tak s věkem přichází moudrost. Každým rokem poznáváme, že i když se nám nechce, musíme pracovat. Střední škola je ideální dobou, kdy si můžeme zkoušet různá povolání a získávat tak potřebné zkušenosti pro náš budoucí život. Dle mého názoru, čím víc povolání člověk za mlada vyzkouší, tím spíš bude vědět, kde se chce později uchytit.",
+   "strana": 17,
+   "konec": 17,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/6/08-1.jpg",
+     "popis": "",
+     "w": 1039,
+     "h": 953
+    },
+    {
+     "t": "p",
+     "h": "<b>Osobně jsem již zakusil několik druhů práce, převážně humanitně zaměřené, ovšem ani jedna mi nepřinesla tolik jako práce v USA. Samozřejmě není jednoduché legálně práci ve Spojených státech sehnat a ne každému se to povede. Ovšem pokud se to povede, je to stejně jako studium v zahraničí obrovský soubor zkušeností. Jak tedy práci v USA sehnat a co to vlastně obnáší? Jako jakákoliv jiná návštěva USA, i tato pracovní návštěva vyžaduje vízum. Aby vám bylo vízum uděleno, je třeba mít práci již domluvenou a potvrzenou předem. K tomu slouží nespočet agentur operujících po celé České republice. Taková organizace ve Spojených státech vyhledává zaměstnavatele a domlouvá s nimi spolupráci. Na základě vašich osobních informací vám organizace najde několik nabídek a vy si dle vlastního výběru můžete zvolit. I přesto, že byste se rozhodli jet a pracovat, doporučuji nechat si nějaké peníze do začátku, aby bylo do první výplaty z čeho žít. I když pronajmutí organizace a letenky něco stojí, tak si jde v USA dobře vydělat. Aktuální průměrný plat je $865 za týden, tedy asi 19.700Kč týdně. Za měsíc si tedy s dobrou prací vyděláte asi 75.000Kč čisté mzdy. Já osobně jsem byl toto léto na pět týdnů pracovat v USA a nemohu si zkušenosti vynachválit. Osobně jsem dělal ve firmě Western Roofing, Idaho, kde jsem měl plat $13/h. Samozřejmě je třeba počítat s výdaji za případný pronájem bytu či auta a stravu. Když se ale ohlédnu zpět na práce, které jsem již předtím sám zakusil, tak tahle byla ta nejpřínosnější -a to hlavně pro zlepšení jazyka, pochopení jiné kultury a cizí politiky. Proto plně doporučuji práci v zahraničí zkusit. Zkušenosti, jež to přináší jsou neocenitelné, a u nás pravděpodobně nezískatelné.</b>"
+    }
+   ],
+   "id": "moje-letni-prace-v-usa"
+  },
+  {
+   "nazev": "**Studentský parlament** Gymnázia Dr. Josefa Pekaře",
+   "podtitul": "",
+   "rubrika": "ZE ŠKOLY",
+   "autor": "Martin Šlachta (7. O)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Dne 4.10.2018 se na naší škole uskutečnily již tradiční studentské volby, které studentům umožňují vyzkoušet si volby nanečisto a rozšiřují povědomí studentů o politice. Tentokrát se jednalo o volby komunální. Volby probíhaly opět pod záštitou studentského parlamentu a materiály poskytla organizace JSNS. Voleb se mohli zúčastnit studenti vyššího gymnázia a také již patnáctiletí studenti ze 4.O. K volbám chodili studenti v rámci vyučovacích hodin se svými profesory.",
+   "strana": 18,
+   "konec": 19,
+   "bloky": [
+    {
+     "t": "p",
+     "h": "Letos si volební komise pochvalovala vysokou účast a spořádanost voličů. Dohromady se voleb zúčastnilo 326 studentů a volby vyhráli STAROSTOVÉ A NEZÁVISLÍ."
+    },
+    {
+     "t": "p",
+     "h": "Rád bych touto cestou poděkoval za precizní organizaci Studentskému parlamentu naší školy, především členům volební komise, a samozřejmě také všem kantorům, studentům a vedení školy, kteří se voleb zúčastnili nebo se na nich jinak podíleli."
+    },
+    {
+     "t": "p",
+     "h": "Celkové výsledky voleb:"
+    },
+    {
+     "t": "li",
+     "h": "STAROSTOVÉ A NEZÁVISLÍ"
+    },
+    {
+     "t": "li",
+     "h": "OBČANSKÁ DEMOKRATICKÁ STRANA"
+    },
+    {
+     "t": "h",
+     "h": "1.STAROSTOVÉ A NEZÁVISLÍ 2.OBČANSKÁ DEMOKRATICKÁ STRANA 3.ANO 2011+VOLBA PRO MLADOU BOLESLAV 4.TOP 09 5.KOALICE KDÚ-ČSL A STRANY ZELENÝCH 6.STRANA PŘÍMÉ DEMOKRACIE – TOMIO OKAMURA (SPD)"
+    },
+    {
+     "t": "h",
+     "h": "7.KOMUNISTICKÁ STRANA ČECH A MORAVY 8.ČESKÁ STRANA SOCIÁLNĚ DEMOKRATICKÁ 9.KRÁSNÁ MLADÁ BOLESLAV"
+    }
+   ],
+   "id": "studentsky-parlament-gymnazia-dr-josefa-pekare"
+  },
+  {
+   "nazev": "Kde skončili naši **absolventi** z r. 2018",
+   "podtitul": "",
+   "rubrika": "ZE ŠKOLY",
+   "autor": "prof. Patočková, Tomáš Suchý (4. A)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Aktuální téma hlavně pro nás, čtvrťáky. Ač se to nezdá, čtyři roky na střední utečou jako nic a i vy se budete rozhodovat, kterým směrem se bude obracet vaše budoucnost. Pojďme se společně podívat, jakou cestou se rozhodli jít naši absolventi, kteří maturovali v minulém školním roce.",
+   "strana": 20,
+   "konec": 20,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/6/10-1.jpg",
+     "popis": "",
+     "w": 921,
+     "h": 1300
+    },
+    {
+     "t": "p",
+     "h": "V roce 2018 absolvovalo na našem gymnáziu celkem 116 žáků, z tohoto počtu 98,3 %, což je 114 studentů, podalo přihlášku k dalšímu vzdělávání."
+    },
+    {
+     "t": "p",
+     "h": "Celkem bylo zaevidováno: 331 přihlášek (což činí 2,85 přihlášky na absolventa)."
+    },
+    {
+     "t": "p",
+     "h": "Z toho:"
+    },
+    {
+     "t": "p",
+     "h": "<b>306</b> – přihlášek na tuzemské vysoké školy<br><b>21</b> – přihlášek na zahraniční školy<br><b>4</b> – přihlášky na jinou formu pomaturit ního studia<br>Z počtu přihlášek na vysoké školy bylo:"
+    },
+    {
+     "t": "p",
+     "h": "<b>24,5 %</b> na přírodovědné obory<br><b>16 %</b> technické obory<br><b>23,5 %</b> na humanitní a sociální studia <b>17,2 %</b> na ekonomické obory<br><b>12,6 %</b> pedagogické obory<br><b>3,6 %</b> na FTVS, PA, UO<br><b>2,6 %</b> na umělecké VŠ"
+    },
+    {
+     "t": "h",
+     "h": "A jak to dopadlo:"
+    },
+    {
+     "t": "p",
+     "h": "Celkem na další formu studia nastoupilo 112 ze 116 absolventů."
+    },
+    {
+     "t": "p",
+     "h": "VŠ v ČR – 104 absolventů<br>VŠ v zahraničí – 4 absolventi<br>Jiná forma pomaturitního studia – 4 absolventi Trendy ve srovnání s předchozím rokem:"
+    },
+    {
+     "t": "li",
+     "h": "snížení zájmu o studium práv (12 přihlášek, 4 absolventi nastoupí ke studiu)"
+    },
+    {
+     "t": "li",
+     "h": "zvýšení zájmu o studium zahraničních VŠ (20 přihlášek, 4 absolventi nastoupí ke studiu) -studium medicíny: 22 přihlášek, 2 nastoupí"
+    },
+    {
+     "t": "p",
+     "h": "Děkujeme paní prof. Daně Patočkové (výchovné poradkyni), že nám poskytla potřebná data."
+    }
+   ],
+   "id": "kde-skoncili-nasi-absolventi-z-r-2018"
+  },
+  {
+   "nazev": "**Doteky státnosti** – exkurze druháků",
+   "podtitul": "",
+   "rubrika": "REPORTÁŽ",
+   "autor": "Leontýna Dutá, Petra Suntychová (2. C)",
+   "zdroj": "Michal Štandera (2. C)",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Už když jsem se ráno 24.září blížila ke škole, bylo mi jasné, že počasí naší exkurzi přát nebude. Na tvářích některých studentů se mísila ospalost s nachlazením, a i přesto, že jsme byli osvobozeni od pondělního vyučování, málokdo skákal nad tímto výletem radostí.",
+   "strana": 21,
+   "konec": 23,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/6/11-2.jpg",
+     "popis": "",
+     "w": 882,
+     "h": 1289
+    },
+    {
+     "t": "p",
+     "h": "Naším cílem bylo zhlédnout výstavu Doteky státnosti, uspořádanou u příležitosti stého výročí vzniku Československé republiky v areálu Jízdárny na Pražském hradě. Ještě předtím jsme ale měli v plánu udělat malou prohlídku okolí, a to i přesto, že někteří z nás podcenili krutost počasí a už před školou se klepali jako osiky."
+    },
+    {
+     "t": "p",
+     "h": "Naší první zastávkou se stalo III. nádvoří Pražského hradu, a to rovnou ze dvou důvodů: prvním z nich byl obelisk, umístěný sem r. 1928 při desátém výročí vzniku Československa, jenž je úzce spjat s posvátným pahorkem Žiži, na kterém se konala volba knížat; druhým byla sama majestátní katedrála svatého Víta, jež je nejvýznamnějším českým římskokatolickým kostelem a ozdobou Prahy."
+    },
+    {
+     "t": "p",
+     "h": "Katedrála však není původní budovou, která na tomto místě stála. Původně to byla rotunda, kterou nechal postavit kníže Václav a v níž byl také pohřben. Ta měla být na přání Spytihněva II. přestavěna kvůli nedostačujícím rozměrům na baziliku sv. Víta, Vojtěcha a Panny Marie. Následně se kvůli povýšení pražského biskupství na arcibiskupství rozhodl Jan Lucemburský roku 1344 položit základní kámen Katedrály svatého Víta a tím započít další přestavbu."
+    },
+    {
+     "t": "p",
+     "h": "Mezi lety 1873–1929 byla přistavěna zadní část katedrály spolu s dvěma věžemi, přičemž jejich dostavba se chystala k tisíciletému výročí zavraždění svatého Václava."
+    },
+    {
+     "t": "p",
+     "h": "Dále jsme navštívili baziliku svatého Jiří, která patří mezi nejstarší české kostely a sloužila také jako pohřebiště Přemyslovců, například knížete Vratislava I. či svaté Ludmily."
+    },
+    {
+     "t": "p",
+     "h": "Po krátkém putování po památkách jsme dostali rozchod, což ale mělo ve většině případů za následek jediné: úprk do vyhřátých obchodů, kde jsme si mohli nechat rozmrznout kosti. Mimoto jsme volno využili například k procházce Nerudovou ulicí, návštěvě Karlova mostu či pozorování výměny stráží."
+    },
+    {
+     "t": "p",
+     "h": "Následně jsme zamířili na místo, kam jsme celou tu dobu vlastně směřovali..."
+    },
+    {
+     "t": "p",
+     "h": "Výstava Doteky státnosti byla uspořádána při příležitosti stoletého výročí vzniku Československa v Jízdárně Pražského hradu Vojenským historickým ústavem ve spolupráci s dalšími pořadateli. Jejím cílem je poukázat, že navzdory těžkým časům, které tato země prožila, bylo stále mnoho lidí ochotno za ni bojovat a položit život. Nenechali zvítězit pocity strachu a bezmoci a to je něco, za co bychom jim měli být vděční."
+    },
+    {
+     "t": "p",
+     "h": "Mezi exponáty patřily například i olympijské medaile a dresy českých reprezentantů, nejvyšší státní vyznamenání, návrhy i dřívější podoby státních symbolů, dokumenty týkající se vyhlášení mobilizace v roce 1938, Mnichova či dopisy Milady Horákové ze žaláře."
+    },
+    {
+     "t": "p",
+     "h": "Součástí výstavy byla také produkce krátkých videí, ve kterých jsme mohli sledovat novoroční projevy a sliby prezidentů, přičemž za našimi zády byly zároveň vystaveny výroky hlav České republiky. „Nerozčilujme se otázkami hospodářskými a politickými – problém dneška není jen hospodářský a politický, nýbrž především mravní.“ Tomáš G. Masaryk, 1934."
+    },
+    {
+     "t": "p",
+     "h": "Dalo by se říci, že každý ze studentů, jenž projevil alespoň trochu zájmu o Doteky státnosti, si něco odnesl. Ať už to byl příběh o tom, jak se naším státním symbolem stal dvojocasý lev nebo například odkud se vzala slova „Pravda vítězí“."
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/6/11-3.jpg",
+     "popis": "",
+     "w": 1300,
+     "h": 975
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/6/11-4.jpg",
+     "popis": "",
+     "w": 1800,
+     "h": 1353
+    },
+    {
+     "t": "p",
+     "h": "Po hodině strávené v prostorách výstavy, jsme se vydali zpátky domů."
+    },
+    {
+     "t": "p",
+     "h": "„Obtěžkáni“, teda alespoň doufám, myšlenkami a s promrzlými končetinami."
+    },
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/6/11-5.jpg",
+     "popis": "",
+     "w": 1300,
+     "h": 974
+    }
+   ],
+   "id": "doteky-statnosti-exkurze-druhaku"
+  },
+  {
+   "nazev": "Naše **národní identita**",
+   "podtitul": "",
+   "rubrika": "ÚVAHA",
+   "autor": "Tereza Altmanová (4. A)",
+   "zdroj": "",
+   "spoluprace": "",
+   "podklady": "",
+   "uvodnik": "Národní identita, dle definice je: „Osobité a uvědomělé kulturní a politické společenství, na jehož utváření mají největší vliv společné dějiny a společné území. Jednotlivé národy se vymezují třemi hledisky – kulturně, politicky a psychologicky.“ Tento komplexní pojem vždy hrál a pravděpodobně i vždy bude hrát významnou roli v dějinách jak České republiky, tak ostatních států. Na otázku, proč by tomu tak mělo být, je poněkud až moc jednoduchá odpověď- a to: protože národní identita je právě tou pomyslnou spojnicí mezi státem a jejími obyvateli, a tak propojuje tyto dvě neoddělitelné entity.",
+   "strana": 24,
+   "konec": 25,
+   "bloky": [
+    {
+     "t": "obr",
+     "src": "obrazky/cislo/6/12-1.jpg",
+     "popis": "",
+     "w": 1072,
+     "h": 603
+    },
+    {
+     "t": "p",
+     "h": "<b>Píše se rok 2018, žijeme na místě, kde nás ráno probouzí zpěv ptáků, a ne dunění bomb. Ve svobodné zemi, která nám nebrání vycestovat do zahraničí. I přesto většina českého národa nesdílí lásku ke své rodné vlasti, a když ano, jako důvod udávají spíše sport a vědu, nikoliv demokracii či společenské hodnoty. Co tedy vede český lid k této nelásce a je tento postoj odůvodněný? Ano i ne, aneb všechno nemusí být tak černobílé, jak se může zpočátku zdát.</b>"
+    },
+    {
+     "t": "p",
+     "h": "Pojďme si tedy tuto problematiku rozebrat postupně a z více zorných úhlů. První, co se spoustě lidí vybaví, když se řekne slovo stát, je politika, politický systém a podobné výrazy. My, obyvatelé České republiky, žijeme ve svobodném státě, ale jak říkal i sám T. G. Masaryk – svoboda nutně neznamená demokracii. V popředí zájmu jsou politici, na jejichž účet si jen málokdo bere servítky. Lidem vadí korupce, manipulace a veškeré lži a nepravdy. Avšak můžete se na tyto lidi vůbec hněvat, když prezident naší republiky pálí trenýrky a premiér je trestně stíhanou osobou? Je těžké cítit lásku k národu, když člověk cítí takový disrespekt k těm, kdo jsou v jeho popředí. Na druhou stranu, nebyl náhodou prezident, poslanci i premiér, zvoleni z řad vlastního, svobodného národa?"
+    },
+    {
+     "t": "p",
+     "h": "Co je také dobrým ukazatelem hloubky národní identity, je způsob slavení státních svátků. Přenesme se nyní na chvíli do USA na 4.července nebo do Irska na 17.března. A co uvidíme? Vzduchem vlají vlajky, lidé jsou v ulicích a jsou hrdí. A teď se vraťme zpět k nám, domů, v den prakticky jakéhokoliv svátku. Vlajky byste hledali jen marně a ulice tu sice jsou, ale bez lidí. Ne že bychom to neuměli, být vlastenečtí, například když se jedná o Olympiádu nebo Mistrovství světa v hokeji, pak je projevena trocha hrdosti."
+    },
+    {
+     "t": "p",
+     "h": "Otázkou však zůstává, zda se toto krátkodobé vlastenectví dá vůbec považovat za součást národní identity."
+    },
+    {
+     "t": "p",
+     "h": "Když se vrátíme ke třem hlediskům vymezujícím národ v úvodní definici. Politické a kulturní stránce věci jsme se již věnovali, pak zbývá jen faktor psychologický, který je neméně důležitý. Vzhledem k tomu, že lidská bytost je organismus v mnoha směrech nedokonalý, je zároveň i ovlivnitelný. Asi jeden z nejaktuálnějších problémů světa je globalizace, která určitým způsobem stírá rozdíly mezi jednotlivými kulturami a národy. Tím se ztrácí to, co je jednou ze základních složek národní identity, tedy vědomí, že národ, jehož jsem součástí, je ve svém jádru jedinečný. Někteří lidé hodně apelují na rodinu, vrstevnickou skupinu a školu, které jsou z pohledu psychologie základními skupinami ovlivňujícími naši osobnost. Od útlého věku si vědomě i nevědomě stávají naší součástí, a my je pak předáváme dál. Proto lze hledat odpověď na otázku naší národní identity i v této sféře."
+    },
+    {
+     "t": "p",
+     "h": "Stát bez svých obyvatel je jako dům bez lidí. A protože jsou to právě lidé, kteří dělají z domu domov a ze státu národ, neměli bychom opomíjet všechny ty, kteří v minulosti bojovali, riskovali životy své i svých blízkých, aby vybojovali zem, kde žijeme dnes. Avšak pro nás, kteří nezažili válku ani nadvládu komunismu a zatím celý svůj život trávíme ve víceméně svobodné zemi, je těžké si to vůbec představit, natož mluvit o silném pocitu národní identity. Člověk má tendenci uchylovat se ke svým kořenům, ke svému národu, právě v časech zlých a temných. Národní identita je velmi křehkým celkem a musí se neustále budovat a hýčkat. A fakt, že v této době upadá národní identita většiny obyvatel České republiky, je chmurný. Ale možná by právě toto mohlo být potenciálním impulzem, abychom otevřeli oči a uviděli, jak je naše malá země, plná velkých lidí, nádherná."
+    }
+   ],
+   "id": "nase-narodni-identita"
+  }
+ ]
+}
