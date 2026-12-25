@@ -74,7 +74,7 @@ const jeSekce = a => NAV.some(n => n[0] === a);
 // každé číslo má svoji barvu, na stránkách staršího čísla se web přebarví podle něj
 function prebarvi(c = data.cislo) {
   const p = obarvi(c?.barva, c?.akcent);
-  $('link[rel=icon]')?.setAttribute('href', 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 26"><path fill="${p['--h']}" d="M0 0h26v26H0z"/><g fill="${p['--h-na']}">${ZNAK}</g></svg>`));
+  $('link[rel=icon]')?.setAttribute('href', 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 26"><path fill="${p['--h']}" d="M0 0h26v26H0z"/><g fill="#fff">${ZNAK}</g></svg>`));
 }
 function kostra() {
   const o = data.web.odkazy; prebarvi();
@@ -243,7 +243,7 @@ function strankaCisla(n, c) {
 
 /* ---------- stěna všech článků ---------- */
 function dlazdice(kolik = Infinity) {
-  let i = 0; const b = b => { const p = paleta(b); return `--b:${p['--h']};--t:${p['--h-na']}`; }, h = [];
+  let i = 0; const b = b => { const p = paleta(b); return `--b:${p['--h-tit']}`; }, h = [];
   for (const c of data.cisla) { const sv = b(c.barva);
     for (const k of c.clanky) {
       if (i >= kolik) return h.join(''); const t = esc(bezHvezd(k.nazev));

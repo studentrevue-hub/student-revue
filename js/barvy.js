@@ -26,7 +26,7 @@ export function paleta(hlavni, akcent) {
   const [, C, H] = naLch(naRgb(hlavni)); if (!jeBarva(akcent)) akcent = zLch(.8, .15, (H + 165) % 360);
   const inkoust = '#14161c', na = b => kontrast(b, '#ffffff') >= 3.3 ? '#ffffff' : inkoust;
   return {
-    '--h': hlavni, '--h-na': na(hlavni), '--h-tit': ztmav(hlavni, 3.1), '--namornicka': ztmav(hlavni, 5), '--modra': ztmav(hlavni, 5),
+    '--h': hlavni, '--h-na': '#ffffff', '--h-tit': ztmav(hlavni, 3.1), '--namornicka': ztmav(hlavni, 5), '--modra': ztmav(hlavni, 5),
     '--noc': zLch(.225, Math.min(C, H > 20 && H < 110 ? .035 : .07), H), '--noc2': zLch(.32, Math.min(C, .095), H), '--ledova': zLch(.965, Math.min(C, .013), H), '--linka': zLch(.88, Math.min(C, .025), H), '--seda': zLch(.47, Math.min(C, .025), H),
     '--jantar': akcent, '--ak-na': na(akcent),
   };
