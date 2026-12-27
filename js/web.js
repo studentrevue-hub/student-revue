@@ -1,5 +1,6 @@
 import { obarvi, paleta } from './barvy.js';
 import * as pohyb from './pohyb.js';
+import { SKUPINY, RUBRIKY, nazevRubriky } from './rubriky.js';
 export const $ = (s, k = document) => k.querySelector(s);
 export const $$ = (s, k = document) => [...k.querySelectorAll(s)];
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, z => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[z]));
@@ -270,11 +271,12 @@ let dotaz = { q: '', cislo: '', rubrika: '' };
 function strankaHledani() {
   document.title = 'Hledání v článcích | Student revue';
   const rub = [...new Set(data.cisla.flatMap(c => c.clanky.map(k => k.rubrika)).filter(Boolean))], pocet = new Map(); for (const c of data.cisla) for (const k of c.clanky) pocet.set(k.rubrika, (pocet.get(k.rubrika) || 0) + 1);
-  const casto = rub.sort((a, b) => a.localeCompare(b, 'cs'));
+  const moz = x => `<option ${dotaz.rubrika === x ? 'selected' : ''} value="${esc(x)}">${esc(nazevRubriky(x))} (${pocet.get(x)})</option>`, zname = new Set(RUBRIKY), dalsi = rub.filter(x => !zname.has(x)).sort((a, b) => a.localeCompare(b, 'cs'));
+  const vyber = [...SKUPINY.map(([n, s]) => [n, s.map(x => x.toUpperCase()).filter(x => pocet.has(x))]), ['Ostatní', dalsi]].filter(([, s]) => s.length).map(([n, s]) => `<optgroup label="${n}">${s.map(moz).join('')}</optgroup>`).join('');
   return `<div class="obal podstranka"><h1 class="tit t1 vstup">Hledat <b>v článcích</b></h1>
     <form class="hledani" role="search"><label class="h-pole">${IK.lupa}<input type="search" name="q" placeholder="Název, autor nebo téma" aria-label="Hledat v článcích" autocomplete="off" value="${esc(dotaz.q)}"></label>
     <select name="cislo" aria-label="Číslo"><option value="">Všechna čísla</option>${data.cisla.map(c => `<option value="${c.cislo}" ${dotaz.cislo == c.cislo ? 'selected' : ''}>Číslo ${c.cislo}: ${esc(c.tema)}</option>`).join('')}</select>
-    <select name="rubrika" aria-label="Rubrika"><option value="">Všechny rubriky</option>${casto.map(x => `<option ${dotaz.rubrika === x ? 'selected' : ''} value="${esc(x)}">${esc(hezky(x))} (${pocet.get(x)})</option>`).join('')}</select></form>
+    <select name="rubrika" aria-label="Rubrika"><option value="">Všechny rubriky</option>${vyber}</select></form>
     <p class="meta h-pocet" role="status"></p><ul class="vysledky"></ul></div>`;
 }
 function ozivHledani() {
@@ -286,7 +288,7 @@ function ozivHledani() {
     let r = vse.filter(x => (!dotaz.cislo || x.c.cislo == dotaz.cislo) && (!dotaz.rubrika || x.k.rubrika === dotaz.rubrika));
     if (slova.length) r = r.map(x => ({ x, b: slova.reduce((b, s) => { const p = x.n.includes(s) ? 5 : x.a.includes(s) ? 3 : x.t.includes(s) ? 1 : -99; return b + p; }, 0) })).filter(y => y.b > 0).sort((p, q) => q.b - p.b).map(y => y.x);
     const s = r.length; $('.h-pocet').textContent = s ? `${s} ${s === 1 ? 'článek' : s < 5 ? 'články' : 'článků'}` : 'Nic jsme nenašli. Zkuste kratší slovo nebo jinou rubriku.';
-    v.innerHTML = r.slice(0, kolik).map(({ c, k }) => `<li style="--h-tit:${barvaTitulku(k.barva || c.barva)}"><a href="#/clanek/${c.cislo}/${esc(k.id)}">${k.obr ? `<img src="${adresa(k.obr)}" alt="" loading="lazy">` : '<span class="bez"></span>'}<div><p class="meta">Číslo ${c.cislo}${k.rubrika ? `, ${esc(hezky(k.rubrika))}` : ''}</p><h2 class="tit t3">${titulek(k.nazev)}</h2><p>${esc(k.text)}</p>${k.autor ? `<p class="podpis">${IK.pero}<span>${esc(k.autor)}</span></p>` : ''}</div></a></li>`).join('') + (s > kolik ? '<li class="vic"><button type="button" class="tl">Zobrazit další</button></li>' : '');
+    v.innerHTML = r.slice(0, kolik).map(({ c, k }) => `<li style="--h-tit:${barvaTitulku(k.barva || c.barva)}"><a href="#/clanek/${c.cislo}/${esc(k.id)}">${k.obr ? `<img src="${adresa(k.obr)}" alt="" loading="lazy">` : '<span class="bez"></span>'}<div><p class="meta">Číslo ${c.cislo}${k.rubrika ? `, ${esc(nazevRubriky(k.rubrika))}` : ''}</p><h2 class="tit t3">${titulek(k.nazev)}</h2><p>${esc(k.text)}</p>${k.autor ? `<p class="podpis">${IK.pero}<span>${esc(k.autor)}</span></p>` : ''}</div></a></li>`).join('') + (s > kolik ? '<li class="vic"><button type="button" class="tl">Zobrazit další</button></li>' : '');
   };
   f.oninput = () => { kolik = KROK; hledej(); }; f.onsubmit = e => e.preventDefault();
   v.onclick = e => { if (e.target.closest('.vic button')) { kolik += KROK; hledej(); } };

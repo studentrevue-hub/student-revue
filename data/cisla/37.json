@@ -284,7 +284,7 @@
   {
    "nazev": "Krásy **zimní oblohy**",
    "podtitul": "",
-   "rubrika": "ASTRONOMIE",
+   "rubrika": "VĚDA A TECHNIKA",
    "autor": "Anna Kameníková (2. O)",
    "zdroj": "dokumentární seriál Tajemný Vesmír (2007)",
    "spoluprace": "",
@@ -342,7 +342,7 @@
   {
    "nazev": "Naše třída nejen **v Národním muzeu**",
    "podtitul": "",
-   "rubrika": "2. O V PRAZE",
+   "rubrika": "EXKURZE",
    "autor": "Martin Janeček (2. O)",
    "zdroj": "Barbora Zbořilová (2. O)",
    "spoluprace": "",
@@ -494,7 +494,7 @@
   {
    "nazev": "Pod kapotou **Formule 1**",
    "podtitul": "",
-   "rubrika": "TÉMA",
+   "rubrika": "SPORT",
    "autor": "Anna Grofová (1. A)",
    "zdroj": "autocar.co.nz, isport.blesk.cz",
    "spoluprace": "",
@@ -555,7 +555,7 @@
   {
    "nazev": "Míč v ruce, **národka v srdci**",
    "podtitul": "ANEB CO SE SKRÝVÁ POD POJMEM NÁRODNÍ HÁZENÁ",
-   "rubrika": "TÉMA",
+   "rubrika": "SPORT",
    "autor": "Anna Votočková (2. B)",
    "zdroj": "Anna Votočková (2. B)",
    "spoluprace": "",
@@ -601,7 +601,7 @@
   {
    "nazev": "**Cooldance**",
    "podtitul": "ANEB MÁ TANEČNÍ CESTA",
-   "rubrika": "TÉMA",
+   "rubrika": "SPORT",
    "autor": "Eliška Poláková (1. C)",
    "zdroj": "",
    "spoluprace": "",
@@ -688,7 +688,7 @@
   {
    "nazev": "**Mezi skalami a bažinami**",
    "podtitul": "ANEB ORIENTAČNÍ BĚH VE SVÉ PRAVÉ PODOBĚ",
-   "rubrika": "TÉMA",
+   "rubrika": "SPORT",
    "autor": "Jakub Křováček (7. O)",
    "zdroj": "Jakub Křováček (7. O)",
    "spoluprace": "",
@@ -820,7 +820,7 @@
   {
    "nazev": "**Snowboarding**",
    "podtitul": "SVOBODA NA PRKNĚ I PŘÍBĚH, KTERÝ ZAČAL NÁHODOU. A CO FRČÍ NA NAŠÍ ŠKOLE?",
-   "rubrika": "TÉMA",
+   "rubrika": "SPORT",
    "autor": "Nela Krumpholcová (1. C)",
    "zdroj": "",
    "spoluprace": "",
@@ -895,7 +895,7 @@
   {
    "nazev": "**Norimberk** plný nejistoty",
    "podtitul": "",
-   "rubrika": "TÉMA",
+   "rubrika": "ZÁJEZDY ZA NĚMČINOU",
    "autor": "Alena Gabryšová (3. B)",
    "zdroj": "Alena Gabryšová (3. B)",
    "spoluprace": "",
@@ -944,7 +944,7 @@
   {
    "nazev": "**Do Itálie** za kulturou",
    "podtitul": "ANEB FOCCACIA A ŠPAGETY NA KAŽDÉM ROHU",
-   "rubrika": "ERASMUS+ ITÁLIE",
+   "rubrika": "ERASMUS+",
    "autor": "Kristýna Křováčková (6. O), Anna Votočková (2. B)",
    "zdroj": "Mgr. Lenka Chladová",
    "spoluprace": "",
@@ -1075,7 +1075,7 @@
   {
    "nazev": "**Proszę bilety**",
    "podtitul": "ANEB JAK JSEM SE SEBRAL A VYDAL DO GDAŇSKU",
-   "rubrika": "GDAŇSK S ÓČÉJÁKY",
+   "rubrika": "OLYMPIÁDY A SOUTĚŽE",
    "autor": "Jakub Křováček (7. O)",
    "zdroj": "Jakub Křováček (7. O)",
    "spoluprace": "",
@@ -1257,7 +1257,7 @@
   {
    "nazev": "Rozhovor s Vilémem Veselým",
    "podtitul": "",
-   "rubrika": "PEKÁRNA",
+   "rubrika": "ROZHOVORY",
    "autor": "Andrea Hoffmanová, Kryštof Evan Mertl (1. A)",
    "zdroj": "",
    "spoluprace": "",
@@ -1359,7 +1359,7 @@
   {
    "nazev": "Perličkárna",
    "podtitul": "",
-   "rubrika": "PEKÁRNA",
+   "rubrika": "PERLIČKÁRNA",
    "autor": "Alena Gabryšová (3. B)",
    "zdroj": "",
    "spoluprace": "redakce Student revue",
@@ -1424,7 +1424,7 @@
   {
    "nazev": "**Fotografická soutěž**",
    "podtitul": "",
-   "rubrika": "FOTOGRAFICKÁ SOUTĚŽ",
+   "rubrika": "SOUTĚŽE ČASOPISU",
    "autor": "výběrová komise redakce Student revue",
    "zdroj": "",
    "spoluprace": "",

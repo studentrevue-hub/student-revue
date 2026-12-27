@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Generátor loga a příspěvků | Student revue</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#22345f">
+<link rel="icon" href="obrazky/sr.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="obrazky/ikony/apple.png">
+<link rel="stylesheet" href="css/styl.css">
+<style>
+.gen{padding-block:clamp(1.6rem,4vw,3.4rem) 4rem}
+.gen .tit{margin:.8rem 0 .6rem}
+.gen-uvod{max-width:62ch}
+.zalozky{margin-top:1.8rem}.zalozky span{font-weight:650;font-size:1.1rem;padding:.8rem 1.5rem}
+.gen-dva{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(1.8rem,5vw,5rem);margin-top:1.8rem;align-items:start}
+.plocha-loga{background:var(--ledova);border-radius:var(--r);padding:clamp(1.2rem,3vw,2.4rem)}
+.plocha-loga canvas{display:block;width:100%;height:auto}
+.velke{position:relative;outline:1px solid var(--linka);transition:border-radius .3s var(--ven);overflow:hidden}
+.velke.kruh{border-radius:50%}
+.sachovnice{background:repeating-conic-gradient(#d5d8de 0 25%,#fff 0 50%) 0 0/22px 22px}
+.male{display:flex;gap:1.2rem;align-items:center;margin-top:1.5rem;flex-wrap:wrap}
+.male span{display:block;border-radius:50%;overflow:hidden;flex:none}
+.male p{font-size:.95rem;color:var(--seda);flex:1 1 9rem}
+.gen fieldset{border:0;padding:0;margin:0 0 1.7rem;min-width:0}
+.gen legend,.gen-popis{font-weight:650;padding:0;margin-bottom:.55rem;display:block}
+.volby{display:flex;flex-wrap:wrap;gap:.5rem}
+.volby label{position:relative;cursor:pointer}
+.volby input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.volby label span{display:block;padding:.62rem 1.1rem;border-radius:99px;background:var(--ledova);transition:background .25s,color .25s}
+.volby input:checked+span{background:var(--h-tit);color:#fff}
+.volby input:focus-visible+span{outline:3px solid var(--jantar);outline-offset:3px}
+.gen select{width:100%;height:56px;border:0;border-radius:99px;background:var(--ledova);padding:0 1.3rem;border-right:1.1rem solid transparent;text-overflow:ellipsis}
+.gen input[type=range]{width:100%;accent-color:var(--h-tit);height:32px;margin:0}
+.gen-tl{display:flex;flex-wrap:wrap;gap:.8rem}
+.soubor{position:relative;display:inline-block}.soubor input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}.soubor input:focus-visible+span{outline:3px solid var(--jantar);outline-offset:3px}
+.gen-pozn{font-size:.95rem;color:var(--seda);margin-top:.5rem}
+.velke.pribeh{max-width:62%;margin-inline:auto}
+.gen-stav{min-height:1.6em;margin-top:.9rem;color:var(--seda)}
+@media(max-width:820px){.gen-dva{grid-template-columns:1fr}.plocha-loga .velke{max-width:380px;margin-inline:auto}}
+</style>
+</head>
+<body>
+<main class="obal gen">
+  <a class="zpet" href="./">Web Student revue</a>
+  <h1 class="tit t2">Generátor <b>obrázků</b></h1>
+  <p class="gen-uvod">Logo i příspěvek se řídí nejnovějším číslem na webu. Jakmile vyjde další, změní se samy.</p>
+  <div class="volby zalozky" role="radiogroup" aria-label="Co chcete vytvořit">
+    <label><input type="radio" name="co" value="logo" form="gen" checked><span>Logo SR</span></label>
+    <label><input type="radio" name="co" value="plakat" form="gen"><span>Příspěvek s obálkou</span></label></div>
+  <div class="gen-dva">
+    <div class="plocha-loga">
+      <div class="velke" id="velke"><canvas id="nahled" width="1080" height="1080" role="img" aria-label="Náhled loga"></canvas></div>
+      <div class="male" data-pro="logo"><span><canvas class="mini" width="192" height="192" style="width:96px" aria-hidden="true"></canvas></span><span><canvas class="mini" width="80" height="80" style="width:40px" aria-hidden="true"></canvas></span><p>Takhle bude vypadat jako profilovka po ořezu do kruhu.</p></div>
+    </div>
+    <form id="gen">
+      <p><label class="gen-popis" for="cislo">Číslo časopisu</label><select id="cislo" name="cislo"><option>Načítám…</option></select></p><br>
+      <fieldset data-pro="logo"><legend>Provedení</legend><div class="volby">
+        <label><input type="radio" name="styl" value="barva" checked><span>Barevné pozadí</span></label>
+        <label><input type="radio" name="styl" value="bila"><span>Bílé pozadí</span></label>
+        <label><input type="radio" name="styl" value="pruhledna"><span>Průhledné pozadí</span></label></div></fieldset>
+      <fieldset data-pro="logo"><legend>Tvar obrázku</legend><div class="volby">
+        <label><input type="radio" name="tvar" value="ctverec" checked><span>Čtverec (na sociální sítě)</span></label>
+        <label><input type="radio" name="tvar" value="kruh"><span>Hotový kruh</span></label></div></fieldset>
+      <fieldset data-pro="logo"><legend>Rozměr</legend><div class="volby">
+        <label><input type="radio" name="px" value="512"><span>512 px</span></label>
+        <label><input type="radio" name="px" value="1080" checked><span>1080 px</span></label>
+        <label><input type="radio" name="px" value="2048"><span>2048 px</span></label></div></fieldset>
+      <fieldset data-pro="logo"><label class="gen-popis" for="vel">Velikost písmen SR</label><input type="range" id="vel" name="vel" min="50" max="94" value="76"></fieldset>
+      <fieldset data-pro="plakat" hidden><legend>Formát</legend><div class="volby">
+        <label><input type="radio" name="format" value="1080" checked><span>Čtverec 1 : 1</span></label>
+        <label><input type="radio" name="format" value="1350"><span>Na výšku 4 : 5</span></label>
+        <label><input type="radio" name="format" value="1920"><span>Příběh 9 : 16</span></label></div></fieldset>
+      <fieldset data-pro="plakat" hidden><legend>Pozadí</legend><div class="volby">
+        <label><input type="radio" name="pozadi" value="svetle" checked><span>Světlé</span></label>
+        <label><input type="radio" name="pozadi" value="barva"><span>V barvě čísla</span></label></div></fieldset>
+      <fieldset data-pro="plakat" hidden><legend>Obálka</legend><div class="volby"><span class="soubor"><input type="file" id="vlastni" accept="image/*" aria-label="Vybrat vlastní obrázek obálky"><span class="tl druhe male-tl">Vybrat vlastní obrázek</span></span><button type="button" class="tl druhe" id="zpetObalka" hidden>Vrátit obálku z webu</button></div><p class="gen-pozn">Obálka se bere z webu. Vlastní soubor se hodí, když číslo na webu ještě není nebo chcete co nejostřejší příběh.</p></fieldset>
+      <div class="gen-tl"><button class="tl" type="submit">Stáhnout PNG</button><button class="tl druhe" type="button" id="sdilet" hidden>Sdílet</button></div>
+      <p class="gen-stav" id="stav" role="status"></p>
+    </form>
+  </div>
+</main>
+<script type="module">
+import { obarvi, paleta, jeBarva } from './js/barvy.js';
+const $ = s => document.querySelector(s), f = $('#gen'), stav = $('#stav');
+const nacti = async (c, jak) => { const r = await fetch(c, { cache: 'no-cache', signal: AbortSignal.timeout?.(15000) }); if (!r.ok) throw new Error(c); return r[jak](); };
+// střed písmen a poloměr kruhu, do kterého se celá vejdou (v jednotkách znaku 26 × 26)
+const SX = 14.3, SY = 13.7, R = 13.62;
+let cisla = [], obalky = [], tahy = [], vlastni = null, kresleni = 0;
+const nactene = new Map(), ADRESA = '', ULOZENE = {}; let naWebu = true;
+
+function kresli(platno, v, ctverec) {
+  const n = platno.width, x = platno.getContext('2d'), m = n / 2 * v.vel / 100 / R;
+  x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, n, n);
+  if (v.styl !== 'pruhledna') { x.fillStyle = v.styl === 'barva' ? v.barva : '#ffffff'; if (v.tvar === 'kruh' && !ctverec) { x.beginPath(); x.arc(n / 2, n / 2, n / 2, 0, 7); x.fill(); } else x.fillRect(0, 0, n, n); }
+  x.fillStyle = v.styl === 'barva' ? '#ffffff' : v.tmava;
+  for (const t of tahy) { x.setTransform(m, 0, 0, m, n / 2 + (t.x - SX) * m, n / 2 + (t.y - SY) * m); x.fill(t.p); }
+}
+async function obrazek(blob) {
+  try { return await createImageBitmap(blob); } catch { const i = new Image(); i.src = URL.createObjectURL(blob); await i.decode(); return i; }
+}
+const zTextu = t => new Blob([Uint8Array.from(atob(t), z => z.charCodeAt(0))], { type: 'image/webp' });
+// nejdřív obálka z webu, když to nejde, tak kopie uložená přímo v souboru
+async function obalkaCisla(o) {
+  try { if (!naWebu) throw 0; return await obrazek(await nacti(ADRESA + o.obalka, 'blob')); } catch (e) { const t = ULOZENE[o.cislo]; if (!t) throw e; return obrazek(zTextu(t)); }
+}
+function obalka(v) {
+  if (vlastni) return vlastni;
+  if (!nactene.has(v.cislo)) { const o = obalky.find(z => z.cislo === v.cislo); if (!o) return Promise.reject(new Error('obálka')); const p = obalkaCisla(o); nactene.set(v.cislo, p); p.catch(() => nactene.delete(v.cislo)); }
+  return nactene.get(v.cislo);
+}
+// obálka se stínem uprostřed plochy, stejně jako v dosavadních příspěvcích
+function kresliPlakat(platno, v, o) {
+  const W = platno.width = 1080, H = platno.height = v.vyska, x = platno.getContext('2d'), ow = o.naturalWidth || o.width, oh = o.naturalHeight || o.height;
+  const mw = v.vyska === 1920 ? 800 : v.vyska === 1350 ? 680 : 522, mh = v.vyska === 1920 ? 1240 : v.vyska === 1350 ? 990 : 737;
+  const m = Math.min(mw / ow, mh / oh), w = Math.round(ow * m), h = Math.round(oh * m), l = Math.round((W - w) / 2), t = Math.round((H - h) / 2);
+  x.fillStyle = v.pozadi === 'barva' ? v.barva : '#f4f5fa'; x.fillRect(0, 0, W, H); x.imageSmoothingQuality = 'high';
+  x.save(); x.shadowColor = `rgba(0,0,0,${v.pozadi === 'barva' ? .55 : .46})`; x.shadowBlur = 62 * w / 522; x.shadowOffsetY = 32 * w / 522; x.fillStyle = '#888'; x.fillRect(l, t, w, h); x.restore();
+  x.drawImage(o, l, t, w, h);
+}
+function naplnCisla() {
+  const s = f.co.value === 'plakat' ? obalky : cisla, ted = f.cislo.value, bylo = f.cislo.dataset.prvni;
+  f.cislo.replaceChildren(...s.map((z, i) => new Option(`Číslo ${z.cislo}${i ? '' : ' (aktuální)'}${z.tema ? `: ${z.tema}` : ''}`, z.cislo)));
+  if (bylo && ted !== bylo && s.some(z => String(z.cislo) === ted)) f.cislo.value = ted; // zůstane, co si člověk sám vybral
+  f.cislo.dataset.prvni = String(s[0]?.cislo ?? '');
+}
+function volba() {
+  const n = f.cislo.value, c = cisla.find(z => String(z.cislo) === n) || cisla[0], barva = jeBarva(c?.barva) ? c.barva : '#22345f';
+  return { co: f.co.value, cislo: +n || c?.cislo, akcent: c?.akcent, barva, tmava: paleta(barva)['--h-tit'], styl: f.styl.value, tvar: f.tvar.value, vel: +f.vel.value, px: +f.px.value, vyska: +f.format.value, pozadi: f.pozadi.value };
+}
+async function prekresli() {
+  const v = volba(), k = ++kresleni, p = $('#nahled'); obarvi(v.barva, v.akcent); stav.textContent = '';
+  document.querySelectorAll('[data-pro]').forEach(e => e.hidden = e.dataset.pro !== v.co); $('#zpetObalka').hidden = !vlastni;
+  const plakat = v.co === 'plakat'; f.cislo.disabled = plakat && !!vlastni && v.pozadi !== 'barva';
+  if (plakat) {
+    let o; try { o = await obalka(v); } catch { if (k === kresleni) stav.textContent = 'Obálku z webu se nepodařilo načíst. Zkontrolujte připojení, nebo vyberte vlastní obrázek.'; return; }
+    if (k !== kresleni) return; kresliPlakat(p, v, o);
+  } else { p.width = p.height = 1080; kresli(p, v); }
+  $('#velke').className = `velke${!plakat && v.tvar === 'kruh' ? ' kruh' : ''}${!plakat && v.styl === 'pruhledna' ? ' sachovnice' : ''}${plakat && v.vyska === 1920 ? ' pribeh' : ''}`;
+  p.setAttribute('aria-label', plakat ? 'Náhled příspěvku s obálkou' : 'Náhled loga');
+  if (!plakat) for (const m of document.querySelectorAll('.mini')) { kresli(m, v, true); m.parentElement.className = v.styl === 'pruhledna' ? 'sachovnice' : ''; }
+}
+async function soubor() {
+  const v = volba(), p = document.createElement('canvas'), plakat = v.co === 'plakat';
+  if (plakat) kresliPlakat(p, v, await obalka(v)); else { p.width = p.height = v.px; kresli(p, v); }
+  const b = await new Promise(r => p.toBlob(r, 'image/png')); if (!b) throw new Error('png');
+  const jmeno = plakat ? `student-revue-${vlastni ? 'prispevek' : `prispevek-${v.cislo}`}-1080x${v.vyska}.png` : `student-revue-logo-${v.cislo ?? 'sr'}-${{ barva: 'barevne', bila: 'bile', pruhledna: 'pruhledne' }[v.styl]}${v.tvar === 'kruh' ? '-kruh' : ''}-${v.px}.png`;
+  return new File([b], jmeno, { type: 'image/png' });
+}
+document.querySelector('main').oninput = e => { if (e.target?.type === 'file') return; if (e.target?.name === 'co') naplnCisla(); prekresli(); };
+$('#vlastni').onchange = async e => { const s = e.target.files[0]; e.target.value = ''; if (!s) return; try { vlastni = await obrazek(s); await prekresli(); } catch { stav.textContent = 'Tenhle soubor se nepodařilo otevřít. Vyberte obrázek PNG nebo JPG.'; } };
+$('#zpetObalka').onclick = () => { vlastni = null; prekresli(); };
+f.onsubmit = async e => {
+  e.preventDefault();
+  try { const s = await soubor(), a = document.createElement('a'); a.href = URL.createObjectURL(s); a.download = s.name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 20000); stav.textContent = `Staženo jako ${s.name}`; }
+  catch { stav.textContent = f.co.value === 'plakat' ? 'Příspěvek se nepodařilo vytvořit, chybí obálka.' : 'Obrázek se nepodařilo vytvořit. Zkuste menší rozměr.'; }
+};
+if (navigator.canShare?.({ files: [new File([''], 'a.png', { type: 'image/png' })] })) {
+  $('#sdilet').hidden = false;
+  $('#sdilet').onclick = async () => { try { await navigator.share({ files: [await soubor()] }); } catch (e) { if (e.name !== 'AbortError') stav.textContent = 'Sdílení se nepovedlo, použijte tlačítko Stáhnout PNG.'; } };
+}
+try {
+  const [svg, c, a] = await Promise.all([nacti('obrazky/sr.svg', 'text'), nacti('data/cisla.json', 'json'), nacti('data/archiv.json', 'json')]);
+  tahy = [...new DOMParser().parseFromString(svg, 'image/svg+xml').querySelectorAll('g path')].map(p => { const m = (p.getAttribute('transform') || '').match(/translate\(([-\d.]+)[ ,]+([-\d.]+)/); return { p: new Path2D(p.getAttribute('d')), x: m ? +m[1] : 0, y: m ? +m[2] : 0 }; });
+  cisla = c.sort((x, y) => y.cislo - x.cislo); obalky = a.filter(z => z.cislo && z.obalka).map(z => ({ cislo: z.cislo, tema: z.nazev, obalka: z.obalka })).sort((x, y) => y.cislo - x.cislo);
+  naplnCisla();
+  prekresli();
+} catch { stav.textContent = 'Data z webu se nepodařilo načíst. Zkuste stránku obnovit.'; }
+</script>
+</body>
+</html>

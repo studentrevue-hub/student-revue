@@ -13,7 +13,7 @@
   {
    "nazev": "**Svoboda**",
    "podtitul": "",
-   "rubrika": "FOTO",
+   "rubrika": "FOTOPŘÍLOHA",
    "autor": "",
    "zdroj": "Reuters",
    "spoluprace": "",
@@ -35,7 +35,7 @@
   {
    "nazev": "**České Vánoce** v obrazech 20. století",
    "podtitul": "",
-   "rubrika": "VÁNOCE",
+   "rubrika": "VÁNOCE A SVÁTKY",
    "autor": "Sofie Anna Janebová (2. O)",
    "zdroj": "",
    "spoluprace": "",
@@ -316,7 +316,7 @@
   {
    "nazev": "Interview s **Monikou Frolíkovou**",
    "podtitul": "",
-   "rubrika": "ROZHOVOR",
+   "rubrika": "ROZHOVORY",
    "autor": "Zuzana Nocarová (4. C)",
    "zdroj": "",
    "spoluprace": "",
@@ -437,7 +437,7 @@
   {
    "nazev": "The Looking **Glass**",
    "podtitul": "",
-   "rubrika": "RECENZE",
+   "rubrika": "KNIHY",
    "autor": "Barbora Smolková (2. C)",
    "zdroj": "",
    "spoluprace": "",
@@ -479,7 +479,7 @@
   {
    "nazev": "Beseda s Michaelem **Kocábem**",
    "podtitul": "",
-   "rubrika": "TÉMA",
+   "rubrika": "BESEDY A PŘEDNÁŠKY",
    "autor": "Josef Müller (8. O)",
    "zdroj": "",
    "spoluprace": "",
@@ -543,7 +543,7 @@
   {
    "nazev": "Máme nové **jezírko**",
    "podtitul": "",
-   "rubrika": "NOVINKY",
+   "rubrika": "ZE ŠKOLY",
    "autor": "Kateřina Horáková (3. O)",
    "zdroj": "",
    "spoluprace": "",
@@ -569,7 +569,7 @@
   {
    "nazev": "Velké finále – **BrLoH**",
    "podtitul": "",
-   "rubrika": "NOVINKY",
+   "rubrika": "OLYMPIÁDY A SOUTĚŽE",
    "autor": "",
    "zdroj": "",
    "spoluprace": "",
@@ -595,7 +595,7 @@
   {
    "nazev": "Soutěž o nejlepší **mikropovídku**",
    "podtitul": "",
-   "rubrika": "NOVINKY",
+   "rubrika": "TVŮRČÍ PSANÍ",
    "autor": "",
    "zdroj": "",
    "spoluprace": "",
@@ -614,7 +614,7 @@
   {
    "nazev": "Česko-polská **soutěž**",
    "podtitul": "",
-   "rubrika": "NOVINKY",
+   "rubrika": "OLYMPIÁDY A SOUTĚŽE",
    "autor": "",
    "zdroj": "",
    "spoluprace": "",
@@ -640,7 +640,7 @@
   {
    "nazev": "30 let **svobody**",
    "podtitul": "",
-   "rubrika": "TÉMA",
+   "rubrika": "HISTORIE",
    "autor": "Pavlína Lenghartová (8. O)",
    "zdroj": "",
    "spoluprace": "",
@@ -741,7 +741,7 @@
   {
    "nazev": "Interview s prof. **Janou Sobotkovou**",
    "podtitul": "",
-   "rubrika": "ROZHOVOR",
+   "rubrika": "ROZHOVORY",
    "autor": "Jakub Škvrna (2. A)",
    "zdroj": "",
    "spoluprace": "",
@@ -846,7 +846,7 @@
   {
    "nazev": "Co všechno **umí podzim**",
    "podtitul": "",
-   "rubrika": "ÚVAHA",
+   "rubrika": "ÚVAHY",
    "autor": "Elen Marie Honzáková (5. O)",
    "zdroj": "",
    "spoluprace": "",
@@ -881,7 +881,7 @@
   {
    "nazev": "Na naší škole **Michael Kocáb**",
    "podtitul": "",
-   "rubrika": "ROZHOVOR",
+   "rubrika": "BESEDY A PŘEDNÁŠKY",
    "autor": "Sofie Anna Janebová (2. O)",
    "zdroj": "",
    "spoluprace": "",
@@ -969,7 +969,7 @@
   {
    "nazev": "Případ **mýdlové vůně:** 3. díl",
    "podtitul": "",
-   "rubrika": "LITERATURA",
+   "rubrika": "POVÍDKY",
    "autor": "Sofie Anna Janebová (2. O)",
    "zdroj": "",
    "spoluprace": "",
@@ -1055,7 +1055,7 @@
   {
    "nazev": "**Praha** plná politiky",
    "podtitul": "",
-   "rubrika": "REPORTÁŽ",
+   "rubrika": "EXKURZE",
    "autor": "Šárka Misíková (3. B)",
    "zdroj": "",
    "spoluprace": "",
@@ -1115,7 +1115,7 @@
   {
    "nazev": "Poznávací zájezd: **Drážďany**",
    "podtitul": "",
-   "rubrika": "REPORTÁŽ",
+   "rubrika": "ZÁJEZDY ZA NĚMČINOU",
    "autor": "Jakub Škvrna (2. A)",
    "zdroj": "",
    "spoluprace": "",
@@ -1174,7 +1174,7 @@
   {
    "nazev": "K programu 17. listopadu: **studentská anketa**",
    "podtitul": "",
-   "rubrika": "ANKETA",
+   "rubrika": "HISTORIE",
    "autor": "",
    "zdroj": "",
    "spoluprace": "",
@@ -1237,7 +1237,7 @@
   {
    "nazev": "Co všechno umí **podzim**",
    "podtitul": "Jednoho zcela poklidného nedělního dopoledne",
-   "rubrika": "POVÍDKA",
+   "rubrika": "POVÍDKY",
    "autor": "Soňa Linhartová",
    "zdroj": "",
    "spoluprace": "",

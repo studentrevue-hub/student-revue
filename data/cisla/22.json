@@ -13,7 +13,7 @@
   {
    "nazev": "**Nejistá** sklizeň",
    "podtitul": "",
-   "rubrika": "FOTO",
+   "rubrika": "FOTOPŘÍLOHA",
    "autor": "",
    "zdroj": "Reuters",
    "spoluprace": "",
@@ -35,7 +35,7 @@
   {
    "nazev": "**V co** věřím?",
    "podtitul": "",
-   "rubrika": "TÉMA",
+   "rubrika": "ÚVAHY",
    "autor": "Klára Marková (4. A)",
    "zdroj": "",
    "spoluprace": "",
@@ -70,7 +70,7 @@
   {
    "nazev": "**Čas**",
    "podtitul": "",
-   "rubrika": "ÚVAHA",
+   "rubrika": "ÚVAHY",
    "autor": "Klára Marková (4. A)",
    "zdroj": "",
    "spoluprace": "",
@@ -100,7 +100,7 @@
   {
    "nazev": "Interview s **Eliškou Vizingrovou**",
    "podtitul": "Kolem čeho denně chodíme… Nové nástěnky v prvním patře?",
-   "rubrika": "ROZHOVOR",
+   "rubrika": "ROZHOVORY",
    "autor": "Anna Bačáková (2. A)",
    "zdroj": "",
    "spoluprace": "",
@@ -229,7 +229,7 @@
   {
    "nazev": "Poslední **zvonění**",
    "podtitul": "",
-   "rubrika": "TÉMA",
+   "rubrika": "MATURITA",
    "autor": "",
    "zdroj": "",
    "spoluprace": "",
@@ -265,7 +265,7 @@
   {
    "nazev": "**Báseň**",
    "podtitul": "",
-   "rubrika": "LITERATURA",
+   "rubrika": "POEZIE",
    "autor": "Dan Křístek (2. A)",
    "zdroj": "",
    "spoluprace": "",
@@ -296,7 +296,7 @@
   {
    "nazev": "**Hybridní**",
    "podtitul": "",
-   "rubrika": "GLOSY",
+   "rubrika": "PŘÍRODA",
    "autor": "Tereza Lerchová (1. C)",
    "zdroj": "",
    "spoluprace": "",
@@ -387,7 +387,7 @@
   {
    "nazev": "**Veletržní palác** na poslední chvíli",
    "podtitul": "",
-   "rubrika": "REPORTÁŽ",
+   "rubrika": "EXKURZE",
    "autor": "Alice Knoblochová (6. O)",
    "zdroj": "",
    "spoluprace": "",
@@ -426,7 +426,7 @@
   {
    "nazev": "Alpy očima **studenta**",
    "podtitul": "",
-   "rubrika": "REPORTÁŽ",
+   "rubrika": "LYŽAŘSKÉ KURZY",
    "autor": "Vojtěch Borovský (6. O)",
    "zdroj": "",
    "spoluprace": "",
@@ -465,7 +465,7 @@
   {
    "nazev": "Rozhovor s **Klárou Markovou**",
    "podtitul": "",
-   "rubrika": "ROZHOVOR",
+   "rubrika": "ROZHOVORY",
    "autor": "Karel Schamberger (1. A)",
    "zdroj": "",
    "spoluprace": "",
@@ -598,7 +598,7 @@
   {
    "nazev": "**Sbírka** na pomoc Ukrajině",
    "podtitul": "",
-   "rubrika": "AKCE",
+   "rubrika": "DOBROVOLNICTVÍ A SBÍRKY",
    "autor": "Sofie Anna Janebová (4. O)",
    "zdroj": "",
    "spoluprace": "",
@@ -661,7 +661,7 @@
   {
    "nazev": "Rozhovor s **Danielem Forstem**",
    "podtitul": "",
-   "rubrika": "ROZHOVOR",
+   "rubrika": "ROZHOVORY",
    "autor": "Karel Schamberger (1. A)",
    "zdroj": "",
    "spoluprace": "",
@@ -810,7 +810,7 @@
   {
    "nazev": "Zvláštní, **nemyslíš?**",
    "podtitul": "",
-   "rubrika": "POVÍDKA",
+   "rubrika": "POVÍDKY",
    "autor": "překlad: Alice Knoblochová (6. O)",
    "zdroj": "",
    "spoluprace": "",
@@ -857,7 +857,7 @@
   {
    "nazev": "**Kovidové divadlo** Mladá Boleslav",
    "podtitul": "",
-   "rubrika": "ROZHOVOR",
+   "rubrika": "DIVADLO",
    "autor": "Tereza Hellerová (4. B)",
    "zdroj": "",
    "spoluprace": "",
@@ -1012,7 +1012,7 @@
   {
    "nazev": "Hledám správný **okamžik**",
    "podtitul": "Rozhovor s reprezentantkou v taekwondu",
-   "rubrika": "ROZHOVOR",
+   "rubrika": "ROZHOVORY",
    "autor": "prof. Krupička",
    "zdroj": "",
    "spoluprace": "",

@@ -22,7 +22,7 @@ Tlačítko v hlavičce ho otevře přímo uvnitř webu. Přihlášení může n�
 
 1. V administraci otevři **Číslo a články** a přetáhni tam PDF z Affinity. Přidá se k ostatním, starší čísla zůstanou. Když už číslo na webu je, nahradí se.
 2. Na úvodní stránce je vždy číslo s nejvyšším pořadím. Web se přebarví podle barvy jeho titulků a převezme fotku z předělové strany tématu. Starší čísla mají své články v archivu, každé ve své barvě.
-3. Projdi články, oprav, co nesedí, a vyber hlavní článek.
+3. Projdi články, oprav, co nesedí, a vyber hlavní článek. Rubrika se navrhne podle obsahu článku, ne podle záhlaví strany. Kde si web není jistý, napíše u článku „zkontroluj rubriku“ a vybereš ji z nabídky. Seznam rubrik je v `js/rubriky.js`.
 4. **Zveřejnit**.
 5. V záložce **Soutěže** přidej novou soutěž. Předchozí se sama přesune do archivu.
 

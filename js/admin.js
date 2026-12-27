@@ -1,6 +1,7 @@
 import { $, $$, esc, adresa, nahledy, data, titulek, bezHvezd, prekresli, vycisti, prvniObr } from './web.js';
 import { souhrn } from './souhrn.js';
 import { obarvi, akcentZ, jeBarva } from './barvy.js';
+import { SKUPINY, RUBRIKY, urciRubriku } from './rubriky.js';
 import { Repo, zasifruj, desifruj } from './github.js';
 
 let repo = null, zalozka = 'cislo', upravovany = null, el = null, nacitam = false;
@@ -97,7 +98,7 @@ function nastaveni(r) {
 /* ---------- rám ---------- */
 const ZAL = { cislo: 'Číslo a články', soutez: 'Soutěže', redakce: 'Redakce', aktuality: 'Aktuality', kontakt: 'Kontakt a sítě', pristup: 'Přístup' };
 function kresli() {
-  el.innerHTML = `<div class="admin"><nav class="a-zalozky" aria-label="Administrace">${Object.entries(ZAL).map(([k, t]) => `<button type="button" data-z="${k}" ${k === zalozka ? 'aria-current="true"' : ''}>${t}</button>`).join('')}</nav><div class="a-obsah"></div><div class="a-lista" role="status"></div></div>`;
+  el.innerHTML = `<div class="admin"><nav class="a-zalozky" aria-label="Administrace">${Object.entries(ZAL).map(([k, t]) => `<button type="button" data-z="${k}" ${k === zalozka ? 'aria-current="true"' : ''}>${t}</button>`).join('')}<a href="logo.html" target="_blank">Generátor loga a příspěvků</a></nav><div class="a-obsah"></div><div class="a-lista" role="status"></div></div>`;
   $('.a-zalozky', el).onclick = e => { const b = e.target.closest('button'); if (b) { zalozka = b.dataset.z; upravovany = null; kresli(); scrollTo(0, 0); } };
   ({ cislo: zCislo, soutez: zSoutez, redakce: zRedakce, aktuality: zAktuality, kontakt: zKontakt, pristup: zPristup })[zalozka]($('.a-obsah', el));
   lista();
@@ -164,6 +165,15 @@ function pole(o, [k, popisek, typ = 'text', v = {}], co) {
     $('input', e).onchange = async x => { const s = x.target.files[0]; x.target.value = ''; if (!s) return; try { o[k] = (await novyObrazek(s, typeof v.slozka === 'function' ? v.slozka() : v.slozka, v.jmeno?.(o), v.max)).src; $('.zprava', e).textContent = ''; kr(); zmena(co); } catch (y) { $('.zprava', e).textContent = y.message; } };
     $('button', e).onclick = () => { o[k] = ''; kr(); zmena(co); }; kr(); return e;
   }
+  if (typ === 'rubrika') {
+    const zname = SKUPINY.flatMap(([, r]) => r.map(x => x.toUpperCase())), ted = o[k] || '';
+    const e = prvek(`<div class="a-pole"><label for="${i}">${popisek}</label><select id="${i}"><option value="">Bez rubriky</option>${ted && !zname.includes(ted) ? `<option selected value="${esc(ted)}">${esc(ted)}</option>` : ''}${SKUPINY.map(([n, r]) => `<optgroup label="${n}">${r.map(x => `<option value="${x.toUpperCase()}" ${x.toUpperCase() === ted ? 'selected' : ''}>${x}</option>`).join('')}</optgroup>`).join('')}<option value="*">Napsat jinou…</option></select></div>`);
+    $('select', e).onchange = x => {
+      if (x.target.value !== '*') { o[k] = x.target.value; zmena(co); return; }
+      const n = prvek(`<input id="${i}" type="text" placeholder="Název rubriky">`); n.oninput = () => { o[k] = n.value.trim().toUpperCase(); zmena(co); }; x.target.replaceWith(n); n.focus();
+    };
+    return e;
+  }
   const val = esc(o[k] ?? '');
   const e = prvek(`<div class="a-pole ${v.siroke || typ === 'dlouhy' ? 'siroke' : ''}"><label for="${i}">${popisek}</label>${typ === 'dlouhy' ? `<textarea id="${i}" rows="${v.radky || 4}">${val}</textarea>` : typ === 'vyber' ? `<select id="${i}">${Object.entries(v.moznosti).map(([a, b]) => `<option value="${a}" ${a === o[k] ? 'selected' : ''}>${b}</option>`).join('')}</select>` : `<input id="${i}" type="${typ === 'cislo' ? 'number' : typ}" value="${val}" ${v.ph ? `placeholder="${esc(v.ph)}"` : ''}>`}${v.rada ? `<small>${v.rada}</small>` : ''}</div>`);
   e.lastElementChild.closest('.a-pole').addEventListener('input', x => { o[k] = typ === 'cislo' ? +x.target.value : x.target.value; v.po?.(); zmena(co); });
@@ -217,7 +227,7 @@ function zCislo(m) {
   const s = prvek('<ul class="a-clanky"></ul>');
   const kr = () => s.replaceChildren(...c.clanky.map((k, i) => {
     const o = prvniObr(k), txt = k.bloky.some(b => b.t !== 'obr');
-    const pozor = [!k.autor && txt && 'bez autora', !txt && o && 'jen obrázek', !txt && !o && 'prázdný'].filter(Boolean).join(', ');
+    const pozor = [!RUBRIKY.includes(k.rubrika) && 'zkontroluj rubriku', !k.autor && txt && 'bez autora', !txt && o && 'jen obrázek', !txt && !o && 'prázdný'].filter(Boolean).join(', ');
     const l = prvek(`<li>${o ? `<img src="${adresa(o.src)}" alt="" loading="lazy">` : '<span class="bez"></span>'}<div><b class="tit">${titulek(k.nazev)}</b><span>${esc([k.rubrika, k.autor, k.strana && `str. ${k.strana}`].filter(Boolean).join(', '))}${pozor ? ` <em>${pozor}</em>` : ''}</span></div>
       <label class="hl"><input type="radio" name="hlavni" ${k.id === c.hlavni ? 'checked' : ''}> hlavní</label><span class="akce"><button type="button" data-u>Upravit</button><button type="button" data-s="-1" aria-label="Posunout výš" ${i ? '' : 'disabled'}>↑</button><button type="button" data-s="1" aria-label="Posunout níž" ${i < c.clanky.length - 1 ? '' : 'disabled'}>↓</button><button type="button" class="smaz" data-x>Smazat</button></span></li>`);
     $('input', l).onchange = () => { c.hlavni = k.id; zmena('cislo'); };
@@ -255,6 +265,7 @@ async function importuj(soubor, nahr) {
     const vhodny = c => c.uvodnik && prvniObr(c);
     const nahr2 = v.cislo && (zaklad.some(z => z.cislo === v.cislo) || [...upravena].some(o => o.cislo === v.cislo)) && !smazana.has(v.cislo) ? await otevriCislo(v.cislo) : null;
     const nov = { ...v, hlavni: (r.clanky.find(c => /^TÉMA/.test(c.rubrika) && vhodny(c)) || r.clanky.find(vhodny) || r.clanky[0]).id, clanky: r.clanky };
+    for (const c of r.clanky) c.rubrika = urciRubriku(c);
     if (nahr2) { if (sled.has(nahr2)) sled.set(nov, { ...sled.get(nahr2), zPdf: true }); sled.delete(nahr2); upravena.delete(nahr2); }
     ec = nov; zmena('cislo'); try { await prehled(); } catch {} prekresli(); obarvi(ec.barva, ec.akcent); kresli(); lista(`Našel jsem ${r.clanky.length} článků. Projdi je a zveřejni.`);
   } catch (e) { nahr.classList.remove('bezi'); pr.hidden = true; st.textContent = e.message; console.error(e); }
@@ -263,7 +274,7 @@ async function importuj(soubor, nahr) {
 function zClanek(m, k) {
   const z = prvek('<button type="button" class="a-text zpatky">← Zpět na seznam článků</button>'); z.onclick = () => { upravovany = null; kresli(); }; m.append(z);
   const nahl = prvek('<p class="tit t2 a-nahled-tit"></p>'), kn = () => nahl.innerHTML = titulek(k.nazev); kn(); m.append(nahl);
-  m.append(formular(k, [['nazev', 'Titulek', 'text', { siroke: true, rada: 'Část mezi dvojicemi hvězdiček bude tučně modrá: Jak se jede **do Brna!**', po: kn }], ['podtitul', 'Podtitulek', 'text', { siroke: true }], ['rubrika', 'Rubrika'], ['autor', 'Autor'], ['zdroj', 'Foto (ikona foťáku)'], ['spoluprace', 'Spolupráce'], ['podklady', 'Zdroje informací'], ['strana', 'Strana v časopise'], ['uvodnik', 'Úvodník', 'dlouhy', { radky: 4 }]], 'cislo'));
+  m.append(formular(k, [['nazev', 'Titulek', 'text', { siroke: true, rada: 'Část mezi dvojicemi hvězdiček bude tučně modrá: Jak se jede **do Brna!**', po: kn }], ['podtitul', 'Podtitulek', 'text', { siroke: true }], ['rubrika', 'Rubrika podle obsahu', 'rubrika'], ['autor', 'Autor'], ['zdroj', 'Foto (ikona foťáku)'], ['spoluprace', 'Spolupráce'], ['podklady', 'Zdroje informací'], ['strana', 'Strana v časopise'], ['uvodnik', 'Úvodník', 'dlouhy', { radky: 4 }]], 'cislo'));
   const e = prvek(`<div class="a-editor"><div class="listek" role="toolbar" aria-label="Úpravy textu"><button type="button" data-p="bold"><b>Tučně</b></button><button type="button" data-p="italic"><i>Kurzíva</i></button><button type="button" data-p="H3">Mezititulek</button><button type="button" data-p="P">Odstavec</button><button type="button" data-p="ul">Odrážky</button><button type="button" data-p="hl">Hláška</button><label>Vložit obrázek<input type="file" accept="image/*" hidden></label></div><div class="plocha telo" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Text článku"></div></div>`);
   const pl = $('.plocha', e);
   const fig = b => { const f = prvek(`<figure contenteditable="false"><img src="${adresa(b.src)}" alt=""><div class="fa"><input value="${esc(b.popis)}" placeholder="Popisek" aria-label="Popisek"><label><input type="radio" name="uvodka"> úvodní</label><button type="button" data-f="-1" aria-label="Posunout výš">↑</button><button type="button" data-f="1" aria-label="Posunout níž">↓</button><button type="button" class="smaz" data-f="x">Smazat</button></div></figure>`); f.blok = b; $('input[type=radio]', f).checked = prvniObr(k)?.src === b.src; return f; };

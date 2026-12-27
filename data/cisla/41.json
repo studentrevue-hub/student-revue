@@ -107,7 +107,7 @@
   {
    "nazev": "Pátrání po padlých **a zapomenutých**",
    "podtitul": "",
-   "rubrika": "ADAPTAČNÍ POBYT",
+   "rubrika": "HISTORIE",
    "autor": "Alena Gabryšová (4. B)",
    "zdroj": "Mgr. Petr Dostál, Alena Gabryšová (4. B)",
    "spoluprace": "",
@@ -152,7 +152,7 @@
   {
    "nazev": "**Primáni** ve Smržovce",
    "podtitul": "",
-   "rubrika": "ADAPTAČNÍ POBYT",
+   "rubrika": "ADAPTAČNÍ POBYTY",
    "autor": "Lada Růžičková, Zuzana Vostrá (1. O)",
    "zdroj": "Lada Růžičková, Zuzana Vostrá (1. O)",
    "spoluprace": "",
@@ -333,7 +333,7 @@
   {
    "nazev": "Těžký batoh, **lehká mysl**",
    "podtitul": "ANEB EXPEDICE K JEZERU MILADA",
-   "rubrika": "TÉMA",
+   "rubrika": "DOFE",
    "autor": "Anna Grofová, Kryštof Evan Mertl (2. A)",
    "zdroj": "Mgr. Vladěna Floriánová",
    "spoluprace": "",
@@ -402,7 +402,7 @@
   {
    "nazev": "Dofáci **na Pálavě**",
    "podtitul": "",
-   "rubrika": "TÉMA",
+   "rubrika": "DOFE",
    "autor": "Kristýna Křováčková (7. O)",
    "zdroj": "Linda Vernerová (7. O)",
    "spoluprace": "",
@@ -462,7 +462,7 @@
   {
    "nazev": "**Hallo, Buongiorno** nebo snad Grüezi?",
    "podtitul": "",
-   "rubrika": "TÉMA",
+   "rubrika": "ZÁJEZDY ZA NĚMČINOU",
    "autor": "Anna Kindlová, Anna Votočková (3. B)",
    "zdroj": "Anna Kindlová, Anna Votočková (3. B), učitelský doprovod",
    "spoluprace": "",
@@ -558,7 +558,7 @@
   {
    "nazev": "**Kurz němčiny** pro pokročilé",
    "podtitul": "ANEB DRUHÁ ČÁST ERASMU S IGS BETRZDORF-KIRCHEN",
-   "rubrika": "TÉMA",
+   "rubrika": "ERASMUS+",
    "autor": "účastníci programu Erasmus+",
    "zdroj": "účastníci programu Erasmus+",
    "spoluprace": "",
@@ -666,7 +666,7 @@
   {
    "nazev": "Velká cena Španělska **poprvé v Madridu**",
    "podtitul": "",
-   "rubrika": "TÉMA",
+   "rubrika": "SPORT",
    "autor": "Šimon Faldík (1. O)",
    "zdroj": "F1sport.cz, F1news.cz",
    "spoluprace": "",
@@ -715,7 +715,7 @@
   {
    "nazev": "Po kolejích **až na konec Evropy**",
    "podtitul": "1. DÍL: VSTŘÍC NOVÝM DOBRODRUŽSTVÍM",
-   "rubrika": "CESTOVATELSKÝ SERIÁL",
+   "rubrika": "CESTOVÁNÍ",
    "autor": "Jakub Křováček (8. O)",
    "zdroj": "Jakub Křováček (8. O)",
    "spoluprace": "",
@@ -849,7 +849,7 @@
   {
    "nazev": "**Smrt není konec,** ale casting",
    "podtitul": "",
-   "rubrika": "RECENZE",
+   "rubrika": "DIVADLO",
    "autor": "Tereza Šamšová (2. A)",
    "zdroj": "Městské divadlo Mladá Boleslav",
    "spoluprace": "",
@@ -899,7 +899,7 @@
   {
    "nazev": "Má smysl číst knihu, **když máme AI?**",
    "podtitul": "",
-   "rubrika": "UMĚLÁ INTELIGENCE",
+   "rubrika": "VĚDA A TECHNIKA",
    "autor": "Dita Vaverková (2. A), PhDr. Ladislav Futtera, Ph.D.",
    "zdroj": "generováno umělou inteligencí",
    "spoluprace": "",
@@ -1143,7 +1143,7 @@
   {
    "nazev": "Rozhovor s Mgr. Evou Vyskočilovou",
    "podtitul": "",
-   "rubrika": "PEKÁRNA",
+   "rubrika": "ROZHOVORY",
    "autor": "Anna Grofová (2. A)",
    "zdroj": "",
    "spoluprace": "",
@@ -1269,7 +1269,7 @@
   {
    "nazev": "Rozhovor s Mgr. Kateřinou Sukovou",
    "podtitul": "",
-   "rubrika": "PEKÁRNA",
+   "rubrika": "ROZHOVORY",
    "autor": "Karla Kružíková (1. O)",
    "zdroj": "",
    "spoluprace": "",
@@ -1383,7 +1383,7 @@
   {
    "nazev": "Perličkárna",
    "podtitul": "",
-   "rubrika": "PEKÁRNA",
+   "rubrika": "PERLIČKÁRNA",
    "autor": "Alena Gabryšová (4. B)",
    "zdroj": "",
    "spoluprace": "redakce Student revue",

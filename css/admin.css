@@ -12,8 +12,8 @@
 .admin textarea{resize:vertical}
 .admin :is(input,textarea,select):focus-visible,.a-vstup input:focus-visible{outline:3px solid var(--jantar);outline-offset:0;border-color:var(--namornicka)}
 .a-zalozky{display:flex;gap:.2rem;overflow-x:auto;background:var(--ledova);padding:0 max(var(--okraj),calc((100vw - 1080px)/2));position:sticky;top:var(--hl);z-index:10}
-.a-zalozky button{border:0;background:none;padding:.95rem 1.05rem;font-weight:600;white-space:nowrap;color:var(--namornicka)}
-.a-zalozky button:hover{background:var(--linka)}
+.a-zalozky button,.a-zalozky a{border:0;background:none;text-decoration:none;padding:.95rem 1.05rem;font-weight:600;white-space:nowrap;color:var(--namornicka)}
+.a-zalozky button:hover,.a-zalozky a:hover{background:var(--linka)}
 .a-zalozky [aria-current]{background:var(--namornicka)!important;color:#fff}
 .a-obsah{width:min(100% - 2*var(--okraj),1080px);margin:2rem auto 0}
 .a-oddil{margin-bottom:3rem}
