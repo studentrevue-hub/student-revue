@@ -1,4 +1,4 @@
-import { $, $$, esc, adresa, nahledy, data, titulek, bezHvezd, prekresli, vycisti, prvniObr } from './web.js';
+import { $, $$, esc, adresa, nahledy, data, titulek, bezHvezd, prekresli, vycisti, prvniObr, posunNa } from './web.js';
 import { souhrn } from './souhrn.js';
 import { obarvi, akcentZ, jeBarva } from './barvy.js';
 import { SKUPINY, RUBRIKY, urciRubriku } from './rubriky.js';
@@ -198,7 +198,7 @@ function seznam(arr, { popis, nazev, nova, pridat, co = 'web', nahoru = false })
       return d;
     }));
   };
-  e.lastElementChild.onclick = () => { const o = nova(); nahoru ? arr.unshift(o) : arr.push(o); zmena(co); kr(o); (nahoru ? m.firstElementChild : m.lastElementChild).scrollIntoView({ block: 'center' }); };
+  e.lastElementChild.onclick = () => { const o = nova(); nahoru ? arr.unshift(o) : arr.push(o); zmena(co); kr(o); posunNa(nahoru ? m.firstElementChild : m.lastElementChild, 'auto', true); };
   kr(); return e;
 }
 const oddil = (m, nadpis, popis, ...co) => { const s = prvek(`<section class="a-oddil"><h2>${nadpis}</h2>${popis ? `<p>${popis}</p>` : ''}</section>`); s.append(...co); m.append(s); };
@@ -300,7 +300,7 @@ function zClanek(m, k) {
   pl.addEventListener('input', sber);
   pl.addEventListener('paste', x => { if (x.target.closest('figure')) return; x.preventDefault(); const t = x.clipboardData.getData('text/plain'); document.execCommand('insertHTML', false, t.split(/\n\s*\n/).map(o => `<p>${esc(o.replace(/\s*\n\s*/g, ' '))}</p>`).join('')); });
   pl.addEventListener('change', x => { if (x.target.type === 'radio') { k.uvodka = x.target.closest('figure').blok.src; zmena('cislo'); } });
-  pl.addEventListener('click', x => { const b = x.target.closest('[data-f]'); if (!b) return; const f = b.closest('figure'); if (b.dataset.f === 'x') f.remove(); else if (b.dataset.f === '-1') f.previousElementSibling?.before(f); else f.nextElementSibling?.after(f); sber(); f.isConnected && f.scrollIntoView({ block: 'nearest' }); });
+  pl.addEventListener('click', x => { const b = x.target.closest('[data-f]'); if (!b) return; const f = b.closest('figure'); if (b.dataset.f === 'x') f.remove(); else if (b.dataset.f === '-1') f.previousElementSibling?.before(f); else f.nextElementSibling?.after(f); sber(); f.isConnected && posunNa(f, 'auto', true); });
   $('.listek', e).onmousedown = x => { if (x.target.closest('button')) x.preventDefault(); };
   $('.listek', e).onclick = x => { const p = x.target.closest('button')?.dataset.p; if (!p) return; pl.focus(); if (p === 'hl') { const v = getSelection(); let u = v.rangeCount && pl.contains(v.anchorNode) ? v.anchorNode : null; while (u && u.parentNode !== pl) u = u.parentNode; const q = hlaska({ h: '„Citát“', kdo: 'Kdo a kdy' }); u ? u.after(q) : pl.append(q); } else if (p === 'ul') document.execCommand('insertUnorderedList'); else if (/^[HP]/.test(p)) document.execCommand('formatBlock', false, p); else { document.execCommand('styleWithCSS', false, false); document.execCommand(p); } sber(); };
   $('.listek input', e).onchange = async x => { const s = x.target.files[0]; x.target.value = ''; if (!s) return; try { const o = await novyObrazek(s, `cislo/${ec.cislo || 'nove'}`); const f = fig({ t: 'obr', popis: '', ...o }); const v = getSelection(); let u = v.rangeCount && pl.contains(v.anchorNode) ? v.anchorNode : null; while (u && u.parentNode !== pl) u = u.parentNode; u ? u.after(f) : pl.append(f); sber(); } catch (y) { lista(y.message); } };

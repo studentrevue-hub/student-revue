@@ -347,7 +347,7 @@ function efekt(sekce) {
 /* ---------- směrování ---------- */
 const pozice = {}; let posledni = null;
 export async function smeruj() {
-  if (location.hash === '#obsah') { $('#obsah').focus(); return; }
+  if (location.hash === '#obsah') { const o = $('#obsah'); o.focus({ preventScroll: true }); posunNa(o); return; }
   const adr = location.hash, cil = decodeURIComponent(adr.replace(/^#\/?/, '')), casti = cil.split('/'), a = casti[0], m = $('#obsah'), z = zpetny, odkud = posledni;
   // odkaz na článek: #/clanek/číslo/název, starší odkazy bez čísla vedou do nejnovějšího
   const cis = a === 'clanek' ? (casti[2] !== undefined ? casti[1] : data.cislo?.cislo) : a === 'cislo' ? casti[1] : null, b = a === 'clanek' ? casti[2] ?? casti[1] : casti[1];
@@ -384,13 +384,18 @@ export async function smeruj() {
   const t = document.startViewTransition(() => { prekresli(); if (jeClanek && a !== 'clanek') { cilova = kartaObr(odkud.slice(7)); if (cilova) { cilova.closest('.cl').classList.add('vid'); cilova.style.viewTransitionName = 'uvodka'; } } });
   t.ready.catch(() => {}); t.finished.catch(() => {}).then(() => { if (cilova) cilova.style.viewTransitionName = ''; });
 }
+// Posouvá se jen okno webu. scrollIntoView by ve vloženém webu posunul i okolní stránku Google Sites a hlavička by zmizela.
+export function posunNa(e, behavior = 'auto', stred = false) {
+  const r = e.getBoundingClientRect(), hl = $('#hlava')?.offsetHeight || 0;
+  scrollTo({ top: scrollY + r.top - (stred ? Math.max(hl, (innerHeight - r.height) / 2) : hl - 1), behavior });
+}
 function skoc(sekce, plynule) {
   const b = plynule && !pohyb.klid.matches ? 'smooth' : 'auto'; if (!sekce) return scrollTo({ top: 0, behavior: b });
   const e = document.getElementById(sekce); if (!e) return;
   // daleké skoky přes připnuté části by plynule trvaly dlouho, místo toho se obraz prolne
-  if (plynule && Math.abs(e.getBoundingClientRect().top) > innerHeight * 2.2 && document.startViewTransition && !pohyb.klid.matches) { const t = document.startViewTransition(() => { e.scrollIntoView(); pohyb.odkryj(document); }); t.ready.catch(() => {}); t.finished.catch(() => {}); return void setTimeout(() => e.scrollIntoView(), 600); }
-  e.scrollIntoView({ behavior: b });
-  if (!plynule) setTimeout(() => { if (Math.abs(e.getBoundingClientRect().top) < innerHeight * 2) e.scrollIntoView(); }, 350);
+  if (plynule && Math.abs(e.getBoundingClientRect().top) > innerHeight * 2.2 && document.startViewTransition && !pohyb.klid.matches) { const t = document.startViewTransition(() => { posunNa(e); pohyb.odkryj(document); }); t.ready.catch(() => {}); t.finished.catch(() => {}); return void setTimeout(() => posunNa(e), 600); }
+  posunNa(e, b);
+  if (!plynule) setTimeout(() => { if (Math.abs(e.getBoundingClientRect().top) < innerHeight * 2) posunNa(e); }, 350);
 }
 let zpetny = false, klik = 0, navrat = null;
 function ozivUvod() {
