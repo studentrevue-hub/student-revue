@@ -297,5 +297,14 @@
   ],
   "mapa": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2542.3425734116986!2d14.903895877797654!3d50.416088671585655!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470955b9a6e1dcf1%3A0x9c598a8a9dfd43d2!2sGymn%C3%A1zium%20Dr.%20Josefa%20Peka%C5%99e!5e0!3m2!1scs!2scz!4v1761651635187!5m2!1scs!2scz"
  },
- "vlastniAktuality": []
+ "vlastniAktuality": [
+  {
+   "datum": "31. 12. 2026",
+   "nadpis": "Redakce časopisu Student revue Vám přeje vše nejlepší do nového roku 2027!",
+   "text": "Přejeme Vám mnoho úspěchů, hodně kreativity a nespočet nezapomenutelných zážitků v novém roce 2027!\n\nVaše redakce Student revue",
+   "obrazek": "obrazky/vlastni/redakce-casopisu-student-revue-vam-preje-vse-nejlepsi-do-nov-mybg4h07.jpg",
+   "tlacitko": "",
+   "tlacitkoOdkaz": ""
+  }
+ ]
 }
